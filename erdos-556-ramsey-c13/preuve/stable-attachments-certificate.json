@@ -1,0 +1,76 @@
+{
+  "blue_gap_checks": {
+    "common_triplet_profiles_without_gaps": 84,
+    "disjoint_low_degree_profiles_with_gaps": 1260,
+    "distinct_triplet_profiles_with_gaps": 102256,
+    "pairs_incompatible_with_two_copies_of_common_triplet": 33
+  },
+  "green_path_endpoint_checks_by_length": {
+    "8": 1308,
+    "9": 1461
+  },
+  "hall_worst_case_set_sizes": {
+    "length_10_from_unique_w": [
+      3,
+      4,
+      4,
+      4,
+      5
+    ],
+    "length_10_inside_group": [
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "length_6_in_large_group": [
+      4,
+      4,
+      4
+    ],
+    "length_8_inside_group": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "two_distinct_cross_representatives": [
+      3,
+      3
+    ]
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable-attachments.v1",
+  "seven_clique_blue_gap_checks": {
+    "common_quadruplet_profiles_without_gaps": 35,
+    "distinct_quadruplet_profiles_with_gaps": 73780,
+    "pairs_incompatible_with_three_copies_of_common_quadruplet": 15
+  },
+  "stability_budgets": {
+    "exterior_vertices_available": 21,
+    "stable_17_pairs_after_deletion": [
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "stable_18_pairs_after_deletion": [
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        9
+      ]
+    ]
+  }
+}

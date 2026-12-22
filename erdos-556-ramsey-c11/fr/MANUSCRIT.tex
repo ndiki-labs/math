@@ -1,0 +1,237 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,calc,fancyvrb}
+\usepackage[unicode,hidelinks]{hyperref}
+\renewcommand{\abstractname}{Résumé}
+\renewcommand{\refname}{Références}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\raggedbottom
+\setlength{\parskip}{2pt plus 0.5pt}
+\setlength{\emergencystretch}{2em}
+
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\newcommand{\symrightarrow}{\ensuremath{\rightarrow}}
+\newcommand{\symlangle}{\ensuremath{\langle}}
+\newcommand{\symrangle}{\ensuremath{\rangle}}
+\newcommand{\symexists}{\ensuremath{\exists}}
+\newcommand{\symwedge}{\ensuremath{\wedge}}
+\newcommand{\symforall}{\ensuremath{\forall}}
+\newcommand{\symneg}{\ensuremath{\neg}}
+\newcommand{\symnine}{\ensuremath{{}_9}}
+\DefineVerbatimEnvironment{LeanBox}{Verbatim}{fontsize=\footnotesize,commandchars=\\\{\}}
+
+\hypersetup{pdftitle={Le nombre de Ramsey à trois couleurs du cycle de longueur onze},pdfauthor={Christian Hissibini},pdflang={fr}}
+\title{\bfseries Le nombre de Ramsey à trois couleurs du cycle de longueur onze}
+\author{Christian Hissibini\\[2pt]\small NDIKI Labs}
+\date{1er décembre 2026 · Révision du 22 décembre 2026\\\small Prépublication · Relecture indépendante en attente}
+\begin{document}
+\maketitle
+\begin{abstract}
+Nous démontrons l'égalité \(R_3(C_{11})=41\). Un coloriage en quatre blocs de dix sommets donne la borne inférieure. Pour la borne supérieure, nous établissons d'abord que chaque graphe de couleur d'un éventuel contre-exemple a un nombre d'indépendance au plus 16. Nous réduisons la couleur la plus dense à un grand bloc, puis à un sous-graphe induit dense minimal. Des contraintes de chemins et d'attaches permettent d'exclure les dernières configurations par des vérifications finies exactes. La preuve consolidée en Lean~4 vérifie les deux bornes dans \texttt{RamseyC11.ramseyNumber41} avec les trois seuls axiomes usuels. Les sources Lean, les vérificateurs déterministes et leurs sorties de référence accompagnent le manuscrit.
+
+\end{abstract}
+
+\section{Énoncé et borne inférieure}\label{uxe9noncuxe9-et-borne-infuxe9rieure}
+
+On note \(R_3(C_\ell)\) le plus petit \(N\) tel que tout coloriage des arêtes de \(K_N\) avec trois couleurs contienne un cycle simple monochromatique de longueur \(\ell\). La conjecture attribuée à Bondy et Erdős, répertoriée comme le \href{https://www.erdosproblems.com/556}{problème d'Erdős nº 556}, affirme que \(R_3(C_\ell)\le4\ell-3\) pour \(\ell\ge4\), avec égalité pour les longueurs impaires.
+
+Faudree, Schelten et Schiermeyer \hyperref[ref-fss]{{[}1{]}} ont établi \(R_3(C_7)=25\) en 2003. Dans la section 6.3.1 de sa synthèse d'avril 2026, Radziszowski \hyperref[ref-radziszowski]{{[}2{]}} identifie \(C_9\) comme le premier cas impair ouvert. Un manuscrit distinct de l'auteur \hyperref[ref-hissibini-c9]{{[}3{]}} établit \(R_3(C_9)=33\) en Lean 4. Nous traitons ici la longueur impaire suivante, \(\ell=11\).
+
+\textbf{Théorème.} \(R_3(C_{11})=41\). Tout coloriage des arêtes de \(K_{41}\) en trois couleurs contient un \(C_{11}\) monochromatique, et il existe un coloriage de \(K_{40}\) qui l'évite. \hyperref[uxe9noncuxe9-formel]{Énoncé quantifié}
+
+Partitionnons \(K_{40}\) en quatre ensembles \(A_1,\ldots,A_4\) de dix sommets. Colorions en rouge les arêtes internes, en bleu les coupes \(A_1:A_2\) et \(A_3:A_4\), et en vert la coupe \((A_1\cup A_2):(A_3\cup A_4)\). Les composantes rouges ont ordre dix. Le bleu et le vert sont bipartis. Aucune couleur ne contient de \(C_{11}\).
+
+\section{Indépendance dans les graphes de couleur}\label{induxe9pendance-dans-les-graphes-de-couleur}
+
+Supposons qu'un 3-coloriage de \(K_{41}\) évite le \(C_{11}\) monochromatique. Considérons un stable rouge. Son coloriage induit n'utilise que le bleu et le vert. Le théorème 2 de Nikiforov et Schelp \hyperref[ref-nikiforov-schelp]{{[}4{]}} s'applique aux ordres 18 et 17 avec les paramètres \(4/11\) et \(5/11\), tous deux au plus \(\lfloor 11/2\rfloor/11\). Après retrait d'un sommet, on obtient deux cliques bleues séparées par une coupe verte complète. Les tailles sont \(7+10\) ou \(8+9\) à l'ordre 18, et \(6+10\), \(7+9\) ou \(8+8\) à l'ordre 17.
+
+Un chemin vert de longueur neuf interdit les attaches vertes d'un même sommet aux deux côtés de la coupe. Dans une clique bleue d'ordre \(11-j\), des arêtes formant une forêt de chemins peuvent être prolongées en cycle hamiltonien. Si \(j\) arêtes de cette forêt possèdent des sommets d'insertion distincts, on obtient un \(C_{11}\) bleu. Cette interdiction contrôle les voisinages bleus des sommets extérieurs.
+
+Vers chaque côté \(D\) d'ordre 8, 9 ou 10, on écarte au plus \(10-|D|\) sommets exceptionnels. Dans le reste, l'union des voisinages bleus d'une paire a taille au plus quatre, et chaque triplet contient une paire dont l'union a taille au plus trois. Dans le groupe qui évite le vert vers \(D\), les intersections rouges fournissent donc les connecteurs requis par Hall. On répartit 21 sommets extérieurs selon le côté qu'ils évitent en vert. Les chemins rouges internes aux groupes et entre eux empêchent toute arête rouge sur ces 21 sommets. Cela contredit \(R(C_{11},C_{11})=21\), établi par Bondy et Erdős \hyperref[ref-bondy-erdos]{{[}5{]}}. Cela exclut le stable de taille 18 et le noyau \(8+8\) du stable de taille 17. Détail des connecteurs (\texttt{fr/GUIDE.md})
+
+À l'ordre 17, la réinsertion du sommet distingué donne deux types. Dans le type régulier \(7+10\), la coupe verte est complète, privée d'une arête ou privée d'une étoile centrée du grand côté, dont le centre conserve au moins deux voisins verts. Dans le type \(7+9\), la coupe est verte complète et le sommet spécial a au moins six voisins bleus dans le petit côté et huit dans le grand. Quatre insertions bleues dans \(K_7\) donnent un \(C_{11}\). Dans le type régulier, quatre voisinages bleus de taille au moins quatre forcent un quadruplet commun. Dans le type spécial, le sommet distingué fournit une insertion, et trois voisinages de taille au moins trois forcent un triplet commun.
+
+Le couplage des attaches et des arêtes extérieures exclut les profils communs et le cas \(7+9\) à peu de fortes attaches. Le cas régulier clairsemé se ferme suivant la taille de l'union des voisinages bleus dans \(K_7\), soit au plus quatre, cinq, six ou sept. Les forêts d'insertion réduisent les profils possibles, puis les connecteurs rouges et les arêtes extérieures excluent les profils restants. On obtient \(\alpha(G_c)\le16\) pour chaque couleur \(c\). Certificats de la borne d'indépendance (\texttt{fr/GUIDE.md})
+
+\section{Le bloc dense}\label{le-bloc-dense}
+
+Une couleur la plus dense donne un graphe \(G\) de 41 sommets avec au moins \(\lceil820/3\rceil=274\) arêtes, sans \(C_{11}\) et avec \(\alpha(G)\le16\). Posons \(f(s)=\operatorname{ex}(s,C_{11})\), avec \(f(0)=0\). Le théorème 1 de Füredi et Gunderson \hyperref[ref-furedi-gunderson]{{[}6{]}} donne \(\binom{s}{2}\) jusqu'à 10, \(45+\binom{s-9}{2}\) de 11 à 17 et \(\lfloor s^2/4\rfloor\) à partir de 18.
+
+Les arêtes se répartissent entre les blocs, en comptant les ponts comme des blocs d'ordre deux. La somme des ordres diminués de un est au plus 40. Le programme dynamique donne au plus 273 arêtes si tous les blocs ont ordre au plus 30. Un plus grand bloc \(B\) a donc ordre \(b\ge31\). Recoller les autres blocs en un sommet préserve leurs arêtes et confine chaque cycle à un bloc. Le graphe obtenu a au plus \(42-b\) sommets, donc \(e(B)\ge274-f(42-b)\).
+
+Par maximalité du bloc, chaque composante extérieure a au plus un sommet d'attache dans \(B\). Si \(B\) est biparti d'ordre 32, ses deux côtés ont taille 16 et tout sommet extérieur agrandit l'un des deux en un stable de taille 17. À l'ordre 31, les tailles sont 16 et 15. Chaque sommet extérieur a un voisin dans le grand côté, faute de quoi il formerait avec lui un stable de taille 17. Tous les sommets extérieurs évitent donc le petit côté. Deux sommets extérieurs non adjacents formeraient avec ce côté de taille 15 un stable de taille 17. Les dix sommets extérieurs forment ainsi une clique. Comme ils appartiennent à une même composante, leur attache commune dans \(B\) forme avec eux un \(K_{11}\). Un bloc biparti plus grand contredit directement \(\alpha\le16\).
+
+À l'ordre 31, la borne de Kopylov \hyperref[ref-kopylov]{{[}7{]}} donne une circonférence d'au moins onze. Les 228 arêtes requises dépassent le seuil de 226 de Brandt \hyperref[ref-brandt]{{[}8{]}} pour les graphes non bipartis et forcent un \(C_{11}\).
+
+Les vérifications suivantes excluent les noyaux bipartis induits d'ordre au moins 29 munis des chemins prescrits. Pour les ordres 32 à 39, les retraits à degré minimal forcent une transition bipartie qu'on peut agrandir, ou une configuration courte exclue au réattachement. Il reste \(b=40,41\), avec des seuils de 273 et 274 arêtes. La réduction à l'ordre 39 utilise le théorème 2.2 de Füredi, Kostochka, Luo et Verstraëte \hyperref[ref-fklv]{{[}9{]}} et la borne de circonférence de Dirac \hyperref[ref-dirac]{{[}10{]}}. Réductions par ordre (\texttt{fr/GUIDE.md})
+
+\section{Bicliques induites et grandes cliques}\label{bicliques-induites-et-grandes-cliques}
+
+À l'ordre 40, les plafonds des restes bipartis et l'exclusion de \(K_{6,6}\) induit suivent des deux lemmes sur le bloc dense. À l'ordre 41, la même méthode à deux couches exclut \(K_{7,7}\). Une arête interne à un côté fermerait un chemin alterné de longueur dix, de sorte que tout \(K_{7,7}\) est induit. Deux lemmes sur le bloc dense (\texttt{fr/LEMMAS.md}) · Certificat du pivot (\texttt{proof/evidence/block40-41-pivot-certificate.json})
+
+À partir d'un \(K_{5,5}\) induit, on choisit un noyau induit biparti d'ordre maximal, de degré minimal au moins deux, avec les longueurs \(2,4,6,8\) d'un même côté et \(3,5,7,9\) entre côtés. Son ordre est au plus 28. La maximalité et ces chemins contraignent la coupe vers le complément. En couplant les défauts de la coupe aux attaches par le \(K_{5,5}\) de départ, le calcul exclut tous les noyaux à l'ordre 40. À l'ordre 41, les 1 676 profils aux tailles de noyau 14 à 19 donnent les plafonds \(270,271,272,269,267,264\), tous inférieurs à 274. Les deux blocs sont donc sans \(K_{5,5}\) induit. Couplage des rectangles (\texttt{fr/GUIDE.md}) · Certificat à l'ordre 41 (\texttt{proof/evidence/block41-k55-certificate.json})
+
+Les longueurs d'oreilles et les budgets excluent \(K_9\). Un \(K_8\) devrait alors avoir une oreille de longueur trois. Le spectre de chemins impose une même paire d'ancres aux oreilles successives et donne \(28+5t\) arêtes pour \(t\) oreilles. Les chemins extérieurs les plus courts et les budgets interdisent une oreille seule comme une famille d'oreilles. Les deux blocs ont donc un nombre de clique au plus sept. Certificat des grandes cliques (\texttt{proof/evidence/block40-41-k8-certificate.json})
+
+\section{La borne héréditaire}\label{la-borne-huxe9ruxe9ditaire}
+
+Les sous-graphes induits de \(B\) héritent de l'absence de \(C_{11}\), de \(K_{5,5}\) induit et de \(K_8\), ainsi que de \(\alpha\le16\). Posons \(T(20)=91\), puis ajoutons neuf de 21 à 30, dix aux ordres 31 et 32, et huit de 33 à 41. On obtient \(T(32)=201\), \(T(40)=265\) et \(T(41)=273\).
+
+À l'ordre 20, le théorème de Brandt \hyperref[ref-brandt]{{[}8{]}} donne un plafond de 91 arêtes pour les graphes non bipartis de circonférence au moins onze. Si la circonférence est au plus dix, le budget par blocs fondé sur la borne de Kopylov \hyperref[ref-kopylov]{{[}7{]}} donne le même plafond. Dans les graphes bipartis, chaque côté a taille au plus 16. Tout quintuplet d'un côté a au plus quatre voisins communs, d'où une borne sur la somme des \(\binom{d(v)}5\) du côté opposé. À nombre d'arêtes donné, le minimum de cette somme prend des degrés consécutifs. Le calcul dans les deux orientations donne un plafond au plus \(T(n)\).
+
+Si la borne héréditaire échoue, prenons \(H\) d'ordre minimal \(n\) qui la contredit. On a \(\delta(H)\ge T(n)-T(n-1)+1\). Une séparation de taille \(s\le2\) donnerait deux sous-graphes induits propres de tailles \(a,c\ge\delta(H)+1\) et \(a+c=n+s\). La somme des plafonds \(f\) ou \(T\) de ces deux côtés est inférieure à \(T(n)+1\). Donc \(H\) est 3-connexe. Le nombre d'arêtes dépasse \(5(n-1)\), d'où une circonférence au moins onze par le théorème d'Erdős et Gallai \hyperref[ref-erdos-gallai]{{[}11{]}}. Le théorème 1.7 de Brandt, Faudree et Goddard \hyperref[ref-bfg]{{[}12{]}} élimine les ordres 21 à 28 et 31. Il reste les douze ordres \(\{29,30,32,33,\ldots,41\}\). Table héréditaire (\texttt{proof/evidence/block40-41-pivot-certificate.json})
+
+Pour un ensemble \(S\) dont le complément a au moins vingt sommets, la minimalité donne
+
+\[
+e(S)+e(S,H-S)\ge T(n)+1-T(n-|S|).
+\]
+
+Pour les compléments plus petits, on remplace le dernier terme par \(f(n-|S|)\). On couple ce budget à \(2e(S)+e(S,H-S)\ge |S|\delta(H)\).
+
+\section{Exclusion des graphes minimaux}\label{exclusion-des-graphes-minimaux}
+
+Si \(H\) est sans triangle, les bornes sur son degré minimal aux ordres 29 et 32 valent respectivement 10 et 11, toutes deux strictement supérieures à \(n/3\). Le théorème de Brandt, énoncé par Brandt, Faudree et Goddard (théorème 1.8 \hyperref[ref-bfg]{{[}12{]}}), donne des cycles de toutes les longueurs de 4 à \(\min\{2(n-\alpha(H)),n\}\), au moins 26 et 32 respectivement. Il y a donc un \(C_{11}\). Audit des deux ordres (\texttt{fr/AUDIT.md})
+
+Aux autres ordres sans triangle, un plus court cycle impair de longueur \(g\) est sans corde et chaque sommet extérieur y a au plus deux voisins. En comptant la coupe, on obtient \(\delta(H)g\le2n\). La maille neuf ne subsiste qu'à l'ordre 41, où au moins 31 sommets ont deux attaches et forment un stable. À maille sept, les doubles attaches se regroupent selon leurs arcs de longueur deux. Les budgets d'arêtes internes et de coupe donnent au plus 222 arêtes à l'ordre 41. À maille cinq, on traite deux pentagones disjoints, puis un seul pentagone avec un reste biparti ou non biparti. Ce dernier cas requiert à l'ordre 41 au moins 197 arêtes dans un reste plafonné à 196. Vérifications sans triangle (\texttt{fr/GUIDE.md})
+
+\subsection{Cas des cliques et vérifications finies}\label{cas-des-cliques-et-vuxe9rifications-finies}
+
+Avec triangle, on fixe une clique maximale \(Q\) de taille 7, 6, 5, 4 ou 3. Les oreilles de longueurs \(12-|Q|,\ldots,10\) ferment un \(C_{11}\) par un chemin complémentaire dans \(Q\). La coupe et les séparateurs de couches forcent des oreilles courtes ou excluent leur absence. Les vérificateurs énumèrent les cordes et les attaches dans les petits sous-graphes retenus par la preuve. Pour un tel ensemble \(S\), le masque d'un sommet extérieur représente ses voisins dans \(S\). Un chemin de longueur neuf entre deux sommets de ce masque formerait un \(C_{11}\) avec les deux attaches. De même, un chemin de longueur \(d\) dans \(H-S\) entre deux sommets extérieurs distincts interdit un chemin de longueur \(9-d\) dans \(S\) entre leurs sommets d'attache respectifs, pour \(1\le d\le8\). Les plafonds sur les tailles des masques et les bornes sur les voisinages extérieurs disjoints contredisent les contraintes de coupe ou de degré. Détail des cas et des exclusions (\texttt{fr/GUIDE.md})
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5714}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.4286}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(\omega(H)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Décomptes intermédiaires par longueur d'oreille
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+7 & Longueur 4. 5 693 configurations sur dix sommets. \\
+6 & Longueurs 5 et 4. 350 347 et 84 176 configurations. \\
+5 & Longueurs 6, 5 et 4. 12, 741 060 et 17 971 configurations après filtrage des cordes. \\
+4 & Longueurs 7 à 4. 350, 2 364, 100 217 et 3 049 configurations après filtrage des cordes. \\
+3 & Longueurs 8 à 4. 14 568, 2 375, 484 020, 6 479 et 331 configurations après filtrage des cordes. Le certificat traite aussi l'absence de ces oreilles. \\
+\end{longtable}
+}
+
+Les décomptes concernent les étapes indiquées dans les cinq certificats. Le guide expose la couverture des cas et le traitement de l'absence des oreilles prescrites.
+
+Le graphe minimal est ainsi exclu. Les plafonds 265 et 273 contredisent les seuils 273 et 274 des blocs d'ordres 40 et 41. Le coloriage à quatre blocs donne la borne opposée et donc \(R_3(C_{11})=41\).
+
+\section{Reproduction et relecture}\label{reproduction-et-relecture}
+
+Lean 4.34.1 vérifie les deux bornes et les analyses finies de cas. La formalisation utilise les bibliothèques fournies avec Lean et les modules nécessaires du développement sur \(C_9\). Elle démontre les bornes sur les graphes et les cycles qu'elle utilise. Les vérificateurs de l'argument écrit peuvent être rejoués séparément. La relecture mathématique indépendante reste à mener.
+
+Extraire l'archive et conserver les deux dossiers voisins pour que Lean trouve les modules de \(C_9\). Depuis leur répertoire parent, avec Python 3.10 ou plus récent et la version de Lean indiquée dans \texttt{lean-toolchain}, exécuter les commandes suivantes.
+
+\begin{LeanBox}
+cd erdos-556-ramsey-c11/lean-consolidated
+python3 -B replay.py --jobs 1
+\end{LeanBox}
+
+\begin{LeanBox}
+RamseyC11.ramseyNumber41 : RamseyC11.IsRamseyNumber 41
+'RamseyC11.ramseyNumber41' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{LeanBox}
+
+La preuve consolidée comporte 50 fichiers de \(C_{11}\) et 38 fichiers partagés de \(C_9\). Ces sources ne contiennent ni \texttt{sorry} ni \texttt{native\_decide}. Pour le plus grand module, le pilote exige au moins 72~Gio de mémoire disponible, même avec un seul processus.
+
+Le dossier de relecture contient le guide, les deux lemmes sur le bloc dense, l'audit, les 33 vérificateurs de l'argument principal et leurs sorties de référence. Depuis le dossier \texttt{erdos-556-ramsey-c11/}, utiliser Python 3.10 ou plus récent, avec les assertions activées, et un compilateur C++20.
+
+\begin{LeanBox}
+cd proof
+python3 -B replay.py --integrity-only
+python3 -B replay.py
+\end{LeanBox}
+
+La première commande contrôle les empreintes SHA-256. La seconde rejoue les 33 vérificateurs principaux et compare leurs sorties octet par octet aux JSON de référence. Les 33 comparaisons ont été reproduites. Instructions (\texttt{fr/README.md}) · Audit (\texttt{fr/AUDIT.md})
+
+L'audit indique les hypothèses des théorèmes externes, la couverture aux ordres 29 et 32 et les dépendances des vérifications finies. Le rejeu vérifie les calculs rapportés. La preuve écrite justifie les réductions vers les cas énumérés et les déductions tirées des sorties.
+
+\section*{Méthodologie de recherche et déclaration des outils}\label{muxe9thodologie-de-recherche-et-duxe9claration-des-outils}
+
+Episteme a conduit l'exploration de la preuve sous la direction de l'auteur. Episteme-R, son moteur de raisonnement, a coordonné les réductions et leurs vérifications exactes. L'une d'elles a réfuté un plafond préliminaire de 156 arêtes à l'ordre 28. En identifiant un sommet de \(K_{13,13}\) à un sommet de \(K_3\), on obtient 172 arêtes, un nombre d'indépendance de 14 et aucun \(C_{11}\). Ce témoin a motivé l'exclusion du \(K_{5,5}\) induit à la section 4.
+
+OpenAI Codex a servi d'interface en langage naturel pour relayer les instructions de l'auteur et a aidé à rédiger des résumés. D'autres modèles de langage ont fourni des retours informels sur des pistes intermédiaires. Les modèles de langage externes n'ont exercé aucune autorité épistémique dans la preuve. Episteme-R a assemblé la preuve formelle à partir des réductions et reçu les verdicts du Formaliseur mathématique d'Episteme. Le noyau de Lean vérifie le théorème indépendamment des outils d'exploration. L'auteur assume la responsabilité du manuscrit et de ses conclusions.
+
+\clearpage\appendix\section{Énoncé formel}\label{uxe9noncuxe9-formel}
+
+Les définitions suivantes sont extraites de \texttt{RamseyC11/LowerBound/Part01.lean}.
+
+\begin{LeanBox}
+abbrev EdgeColouring := RamseyC9.EdgeColouring
+-- RamseyC9.EdgeColouring n = Fin n \symrightarrow{} Fin n \symrightarrow{} Fin 3
+
+abbrev next (i : Fin 11) : Fin 11 := FourBlock.next i
+-- (FourBlock.next i).val = (i.val + 1) % 11, pour i : Fin 11
+
+def MonochromaticC11 (colour : EdgeColouring n) : Prop :=
+  \symexists{} vertices : Fin 11 \symrightarrow{} Fin n, Function.Injective vertices \symwedge{}
+    \symexists{} c : Fin 3, \symforall{} i, colour (vertices i) (vertices (next i)) = c
+
+def HasRamseyProperty (n : Nat) : Prop :=
+  \symforall{} colour : EdgeColouring n, (\symforall{} u v, colour u v = colour v u) \symrightarrow{} MonochromaticC11 colour
+
+def IsRamseyNumber (n : Nat) : Prop :=
+  HasRamseyProperty n \symwedge{} \symforall{} m < n, \symneg{} HasRamseyProperty m
+\end{LeanBox}
+
+La symétrie représente les coloriages des arêtes non orientées du graphe complet. Le successeur est calculé modulo onze. L'injectivité et l'arête de fermeture donnent exactement un cycle simple monochromatique de longueur onze.
+
+Pour un entier positif \(n\), posons \(V_n=\{0,\ldots,n-1\}\), \(I=\{0,\ldots,10\}\) et \(\mathcal C=\{0,1,2\}\). Soit \(E_n\) l'ensemble des paires non ordonnées de sommets distincts de \(V_n\). Un coloriage est une fonction \(c:E_n\to\mathcal C\).
+
+La propriété \(P_{11}(n)\) signifie que, pour tout coloriage \(c\), il existe une injection \(v:I\to V_n\) et une couleur \(a\in\mathcal C\) telles que
+
+\[
+c\bigl(\{v(i),v((i+1)\bmod 11)\}\bigr)=a
+\qquad\text{pour tout }i\in I.
+\]
+
+L'injection impose onze sommets distincts. L'arête pour \(i=10\) ferme le cycle. La couleur des cordes est libre. Le théorème affirme \(P_{11}(41)\) et \(\neg P_{11}(40)\). En restreignant le coloriage de \(K_{40}\) à moins de sommets, on obtient \(\neg P_{11}(n)\) pour tout entier positif \(n<41\).
+
+\clearpage\section*{Références}\label{ruxe9fuxe9rences}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item\label{ref-fss}
+  R. J. Faudree, A. Schelten et I. Schiermeyer, \emph{The Ramsey number \(r(C_7,C_7,C_7)\)}. Discuss. Math. Graph Theory \textbf{23} (2003), 141--158. \href{https://doi.org/10.7151/DMGT.1191}{doi:10.7151/DMGT.1191}.
+\item\label{ref-radziszowski}
+  S. P. Radziszowski, \emph{Small Ramsey numbers}. Electron. J. Combin., synthèse DS1.18 (24 avril 2026). \href{https://doi.org/10.37236/21}{doi:10.37236/21}.
+\item\label{ref-hissibini-c9}
+  C. Hissibini, \emph{The three-colour Ramsey number of the 9-cycle}. Manuscrit et formalisation en Lean 4, novembre 2026. \href{https://doi.org/10.5281/zenodo.25518912}{doi:10.5281/zenodo.25518912}.
+\item\label{ref-nikiforov-schelp}
+  V. Nikiforov et R. H. Schelp, \emph{Cycles and stability}. J. Combin. Theory Ser. B \textbf{98} (2008), 69--84. \href{https://doi.org/10.1016/j.jctb.2007.05.001}{doi:10.1016/j.jctb.2007.05.001}. \href{https://arxiv.org/abs/math/0602627}{Version intégrale}.
+\item\label{ref-bondy-erdos}
+  J. A. Bondy et P. Erdős, \emph{Ramsey numbers for cycles in graphs}. J. Combin. Theory Ser. B \textbf{14} (1973), 46--54. \href{https://doi.org/10.1016/S0095-8956(73)80005-X}{doi:10.1016/S0095-8956(73)80005-X}.
+\item\label{ref-furedi-gunderson}
+  Z. Füredi et D. S. Gunderson, \emph{Extremal numbers for odd cycles}. Combin. Probab. Comput. \textbf{24} (2015), 641--645. \href{https://doi.org/10.1017/S0963548314000601}{doi:10.1017/S0963548314000601}.
+\item\label{ref-kopylov}
+  G. N. Kopylov, \emph{On maximal paths and cycles in a graph}. Dokl. Akad. Nauk SSSR \textbf{234} (1977), 19--21. \href{https://www.mathnet.ru/eng/dan40958}{Math-Net.Ru}.
+\item\label{ref-brandt}
+  S. Brandt, \emph{A sufficient condition for all short cycles}. Discrete Appl. Math. \textbf{79} (1997), 63--66. \href{https://doi.org/10.1016/S0166-218X(97)00032-2}{doi:10.1016/S0166-218X(97)00032-2}.
+\item\label{ref-fklv}
+  Z. Füredi, A. Kostochka, R. Luo et J. Verstraëte, \emph{Stability in the Erdős--Gallai Theorem on cycles and paths, II}. \href{https://arxiv.org/abs/1704.02866v1}{arXiv:1704.02866v1} (2017).
+\item\label{ref-dirac}
+  G. A. Dirac, \emph{Some theorems on abstract graphs}. Proc. London Math. Soc. (3) \textbf{2} (1952), 69--81. \href{https://doi.org/10.1112/plms/s3-2.1.69}{doi:10.1112/plms/s3-2.1.69}.
+\item\label{ref-erdos-gallai}
+  P. Erdős et T. Gallai, \emph{On maximal paths and circuits of graphs}. Acta Math. Acad. Sci. Hungar. \textbf{10} (1959), 337--356. \href{https://doi.org/10.1007/BF02024498}{doi:10.1007/BF02024498}.
+\item\label{ref-bfg}
+  S. Brandt, R. J. Faudree et W. Goddard, \emph{Weakly pancyclic graphs}. J. Graph Theory \textbf{27} (1998), 141--176. \href{https://doi.org/10.1002/\%28SICI\%291097-0118\%28199803\%2927\%3A3\%3C141\%3A\%3AAID-JGT3\%3E3.0.CO\%3B2-O}{{\footnotesize doi:10.1002/(SICI)1097-0118(199803)27:3<141::AID-JGT3>3.0.CO;2-O}}.
+\end{enumerate}
+\end{document}

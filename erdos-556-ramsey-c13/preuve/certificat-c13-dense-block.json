@@ -1,0 +1,211 @@
+{
+  "authored_by": "EPISTEME",
+  "source_sha256": "9b3df05cc873f86aa6e7d9f3f4b71849cb30627358783180a3da6dfab683abff",
+  "replay": {
+    "max_order_at_most_35_cap": 378,
+    "needed": 392,
+    "one_colour_witness": {
+      "edges": 392,
+      "independence_number": 20,
+      "order": 49
+    },
+    "rows": [
+      {
+        "bipartitions": [
+          [
+            17,
+            19
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "block_min": 323,
+        "brandt_cap": 307,
+        "circumference_min": 22,
+        "high_odd_girth_cap": 168,
+        "order": 36,
+        "outside_cap": 69,
+        "short_circumference_cap": 195
+      },
+      {
+        "bipartitions": [
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "block_min": 325,
+        "brandt_cap": 325,
+        "circumference_min": 22,
+        "high_odd_girth_cap": 180,
+        "order": 37,
+        "outside_cap": 67,
+        "short_circumference_cap": 201
+      },
+      {
+        "bipartitions": [
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "block_min": 326,
+        "brandt_cap": 343,
+        "circumference_min": 21,
+        "high_odd_girth_cap": 193,
+        "order": 38,
+        "outside_cap": 66,
+        "short_circumference_cap": 207
+      },
+      {
+        "bipartitions": [
+          [
+            19,
+            20
+          ]
+        ],
+        "block_min": 337,
+        "brandt_cap": 362,
+        "circumference_min": 22,
+        "high_odd_girth_cap": 207,
+        "order": 39,
+        "outside_cap": 55,
+        "short_circumference_cap": 213
+      },
+      {
+        "bipartitions": [
+          [
+            20,
+            20
+          ]
+        ],
+        "block_min": 347,
+        "brandt_cap": 381,
+        "circumference_min": 22,
+        "high_odd_girth_cap": 221,
+        "order": 40,
+        "outside_cap": 45,
+        "short_circumference_cap": 219
+      },
+      {
+        "bipartitions": [],
+        "block_min": 356,
+        "brandt_cap": 401,
+        "circumference_min": 21,
+        "high_odd_girth_cap": 236,
+        "order": 41,
+        "outside_cap": 36,
+        "short_circumference_cap": 225
+      },
+      {
+        "bipartitions": [],
+        "block_min": 364,
+        "brandt_cap": 421,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 251,
+        "order": 42,
+        "outside_cap": 28,
+        "short_circumference_cap": 231
+      },
+      {
+        "bipartitions": [],
+        "block_min": 371,
+        "brandt_cap": 442,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 267,
+        "order": 43,
+        "outside_cap": 21,
+        "short_circumference_cap": 237
+      },
+      {
+        "bipartitions": [],
+        "block_min": 377,
+        "brandt_cap": 463,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 283,
+        "order": 44,
+        "outside_cap": 15,
+        "short_circumference_cap": 243
+      },
+      {
+        "bipartitions": [],
+        "block_min": 382,
+        "brandt_cap": 485,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 300,
+        "order": 45,
+        "outside_cap": 10,
+        "short_circumference_cap": 249
+      },
+      {
+        "bipartitions": [],
+        "block_min": 386,
+        "brandt_cap": 507,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 317,
+        "order": 46,
+        "outside_cap": 6,
+        "short_circumference_cap": 255
+      },
+      {
+        "bipartitions": [],
+        "block_min": 389,
+        "brandt_cap": 530,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 335,
+        "order": 47,
+        "outside_cap": 3,
+        "short_circumference_cap": 261
+      },
+      {
+        "bipartitions": [],
+        "block_min": 391,
+        "brandt_cap": 553,
+        "circumference_min": 20,
+        "high_odd_girth_cap": 353,
+        "order": 48,
+        "outside_cap": 1,
+        "short_circumference_cap": 267
+      },
+      {
+        "bipartitions": [],
+        "block_min": 392,
+        "brandt_cap": 577,
+        "circumference_min": 18,
+        "high_odd_girth_cap": 372,
+        "order": 49,
+        "outside_cap": 0,
+        "short_circumference_cap": 273
+      }
+    ],
+    "without_order_12_at_36_cap": 63,
+    "without_order_12_at_37_cap": 59
+  },
+  "reported_integer_assignments": [
+    [],
+    [],
+    [],
+    [
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        17
+      ]
+    ],
+    []
+  ],
+  "graph_implication_validated_by_this_projection": false
+}

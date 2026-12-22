@@ -1,0 +1,366 @@
+{
+  "schema_version": "ramsey-c11-source-layout-v1",
+  "author": "Christian Hissibini",
+  "entry": "RamseyC11",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "layout": "consolidated-50",
+  "role": "CURRENT_CONSOLIDATED",
+  "c11_source_count": 50,
+  "shared_c9_source_count": 38,
+  "sources": {
+    "RamseyC11": {
+      "file": "RamseyC11.lean",
+      "sha256": "8619e4d9f93c7daa8b44a2ca742fabef680b22f18aa76979139f6585a50c1fbf"
+    },
+    "RamseyC11.AlternatingCore.Part01": {
+      "file": "RamseyC11/AlternatingCore/Part01.lean",
+      "sha256": "9a644c7f1a723c967061f98c43e387ce4f69b16399660cb4f3bdeda9c5179a38"
+    },
+    "RamseyC11.BlockBounds.Part01": {
+      "file": "RamseyC11/BlockBounds/Part01.lean",
+      "sha256": "2492c41c202867d98c58fc9daed8d92be9f715d60fda0e6b293e796a3b377ead"
+    },
+    "RamseyC11.CliqueEarChecking": {
+      "file": "RamseyC11/CliqueEarChecking.lean",
+      "sha256": "60d3b1abaa8f11f3c7c0d8aacda536a47653a326d04074dbe5c75ce80ec1982a"
+    },
+    "RamseyC11.CliqueEarEncoding": {
+      "file": "RamseyC11/CliqueEarEncoding.lean",
+      "sha256": "2afaf0eeb95b90100deb61cec2393153fc89794ed9e5716cb4ec62a4ef0a9b49"
+    },
+    "RamseyC11.ColourStability.Part01": {
+      "file": "RamseyC11/ColourStability/Part01.lean",
+      "sha256": "7d525bc8b9879ec94e0cb508c7cfedc1c62c65563fa4a9bd47ba48f7a3bede93"
+    },
+    "RamseyC11.EightEdgeEars.Part01": {
+      "file": "RamseyC11/EightEdgeEars/Part01.lean",
+      "sha256": "eddab0c2bd9ab277bd1068796d1c998f51c6f0520b87bbda7a6ea0042e4a7b72"
+    },
+    "RamseyC11.EightEdgeEars.Part02": {
+      "file": "RamseyC11/EightEdgeEars/Part02.lean",
+      "sha256": "d2c018661037115b5cc17046a287c99ab4bd98f949e943f8a15214c0548b39e9"
+    },
+    "RamseyC11.EightEdgeEars.Part03": {
+      "file": "RamseyC11/EightEdgeEars/Part03.lean",
+      "sha256": "9946ae87b362fbde655ee53ff8cfac391d8359dd291e5d701d6453e2fbde6c0a"
+    },
+    "RamseyC11.EightEdgeEars.Part04": {
+      "file": "RamseyC11/EightEdgeEars/Part04.lean",
+      "sha256": "a09bc43690f71a15b817520471a709e30a47d88775c6f88d85dac1276317671d"
+    },
+    "RamseyC11.EightEdgeEars.Part05": {
+      "file": "RamseyC11/EightEdgeEars/Part05.lean",
+      "sha256": "ce426d5b67868468cacd19e525ae79d2c50a8dc414026c751a3fd6c23553e8e3"
+    },
+    "RamseyC11.EightEdgeEars.Part06": {
+      "file": "RamseyC11/EightEdgeEars/Part06.lean",
+      "sha256": "2ed9022c9d927eb275eed4937c592bdf23ea4dea2ad5044d4b9adabd94dea58d"
+    },
+    "RamseyC11.EightEdgeEars.Part07": {
+      "file": "RamseyC11/EightEdgeEars/Part07.lean",
+      "sha256": "1895e3288bdb24bbad11d655338aade2e38b3f5df6da29b846e8730b62dff5fb"
+    },
+    "RamseyC11.EightEdgeEars.Part08": {
+      "file": "RamseyC11/EightEdgeEars/Part08.lean",
+      "sha256": "6c49172b832d6401c9fbaa393ab1a0e50a415eb637aa1b307b134c1ca803ba6b"
+    },
+    "RamseyC11.EightEdgeEars.Part09": {
+      "file": "RamseyC11/EightEdgeEars/Part09.lean",
+      "sha256": "33404f85d2d3d708f237184b51736766fceda6e2da455e272ad9415477554024"
+    },
+    "RamseyC11.EightEdgeEars.Part10": {
+      "file": "RamseyC11/EightEdgeEars/Part10.lean",
+      "sha256": "3e01c23dfebd380070d1ef5e349014d18d00ae18d3ddc30cc4ccac9d5c18f4e2"
+    },
+    "RamseyC11.EightEdgeEars.Part11": {
+      "file": "RamseyC11/EightEdgeEars/Part11.lean",
+      "sha256": "9585f72c4fc1f704375f2667306ec4a7a0069cca4d3ef5510b3693f6be09d340"
+    },
+    "RamseyC11.FiveClique.Part01": {
+      "file": "RamseyC11/FiveClique/Part01.lean",
+      "sha256": "61ff7ba2b599a64e91e47b591ca48bb1aad4ac47611c95f3e8dd0163e7d04f50"
+    },
+    "RamseyC11.FiveClique.Part02": {
+      "file": "RamseyC11/FiveClique/Part02.lean",
+      "sha256": "e1fe0f23aa5538c9e1fa8f2f7f19bcfa45408213210cc7bc8aa3537aafe7a83e"
+    },
+    "RamseyC11.FourClique.Part01": {
+      "file": "RamseyC11/FourClique/Part01.lean",
+      "sha256": "fff847353791fc3331dc1e21c3ac63be8b6e1a19e8afbf8610ab81fcbf6b036a"
+    },
+    "RamseyC11.FourClique.Part02": {
+      "file": "RamseyC11/FourClique/Part02.lean",
+      "sha256": "4132d0758937e000051542547cd37c7a77860894c3ea6c4663fcd8aa7b155983"
+    },
+    "RamseyC11.FourClique.Part03": {
+      "file": "RamseyC11/FourClique/Part03.lean",
+      "sha256": "2ec85bc47549361c509b11354d1d47c28dfb5f4c4be2dfde61f0c53ff30ce4db"
+    },
+    "RamseyC11.FourClique.Part04": {
+      "file": "RamseyC11/FourClique/Part04.lean",
+      "sha256": "aae5f8dd6e13f77cd606fc5cc31844e569beb0a3dea0f5849189178e117a02d1"
+    },
+    "RamseyC11.FourClique.Part05": {
+      "file": "RamseyC11/FourClique/Part05.lean",
+      "sha256": "5ab13d001911f3a64e428801fcae3ba6ac6dafc72c56eaece5b78e0cf4a09086"
+    },
+    "RamseyC11.FourClique.Part06": {
+      "file": "RamseyC11/FourClique/Part06.lean",
+      "sha256": "f41a80148530384320db016989a40c9eca3966b2d719958996f69e761fef686f"
+    },
+    "RamseyC11.FourClique.Part07": {
+      "file": "RamseyC11/FourClique/Part07.lean",
+      "sha256": "032c1bb87c8326a81e9be1fbf5533f1789ecafbad95ec305f4c46b42f4732f9a"
+    },
+    "RamseyC11.FourClique.Part08": {
+      "file": "RamseyC11/FourClique/Part08.lean",
+      "sha256": "9e551bc276fbe626b6cd570dda94f841f7a2df7c4267b7aaab3a7c67bd37b7ab"
+    },
+    "RamseyC11.FourClique.Part09": {
+      "file": "RamseyC11/FourClique/Part09.lean",
+      "sha256": "d8f5561c5e5e2c40751b5a5ca5ef0ea0d37d1bf54f044e56f4f6bbef64bec269"
+    },
+    "RamseyC11.FourClique.Part10": {
+      "file": "RamseyC11/FourClique/Part10.lean",
+      "sha256": "61f25372fbb3c5eaf518421921643eb8754517f87c5eb785dd3328e5c1331158"
+    },
+    "RamseyC11.FourClique.Part11": {
+      "file": "RamseyC11/FourClique/Part11.lean",
+      "sha256": "e9f27c377cd8a2d97748dab9b8e2f93e98cca95022c5cb7cc11d83a2c6e98097"
+    },
+    "RamseyC11.FourClique.Part12": {
+      "file": "RamseyC11/FourClique/Part12.lean",
+      "sha256": "b82d4f38c12de557634f7308b846dec431ddfac2d476cf04fc60894af7d340a0"
+    },
+    "RamseyC11.FourClique.Part13": {
+      "file": "RamseyC11/FourClique/Part13.lean",
+      "sha256": "bedc9b9e3185f60a409e0496dcd414f68914108df6fa98878ec8e87082b9482d"
+    },
+    "RamseyC11.Hereditary.Part01": {
+      "file": "RamseyC11/Hereditary/Part01.lean",
+      "sha256": "1f50990453ada75d1fbab3f27d65c06ec8cde1b891fb8f5c87840689fda9b1a1"
+    },
+    "RamseyC11.Independence.Part01": {
+      "file": "RamseyC11/Independence/Part01.lean",
+      "sha256": "cc62f06dfc4f84f3ec40d2e26e57c655e73815294bf3e16b56bc6d742838270a"
+    },
+    "RamseyC11.K5EarCertificate": {
+      "file": "RamseyC11/K5EarCertificate.lean",
+      "sha256": "2a47a82ae73dab1a774d132a19a2452f87f3c31745eea9c5bfe2ff3692440096"
+    },
+    "RamseyC11.LowerBound.Part01": {
+      "file": "RamseyC11/LowerBound/Part01.lean",
+      "sha256": "f90ac74d87a74f34e84edfcc0558b6fa529b9c2c0de521e244646621b7eeb3fd"
+    },
+    "RamseyC11.SevenClique.Part01": {
+      "file": "RamseyC11/SevenClique/Part01.lean",
+      "sha256": "22c2a6705673c67cc3cbe4097c8bc18ad71c48ddda300004a9d56b0ff8a50dcd"
+    },
+    "RamseyC11.SevenEdgeEars.Part01": {
+      "file": "RamseyC11/SevenEdgeEars/Part01.lean",
+      "sha256": "4ee0612522bfb6870b9effbece9441c4ea3655bce8b9a076cafc28801e91b2ac"
+    },
+    "RamseyC11.SevenEdgeEars.Part02": {
+      "file": "RamseyC11/SevenEdgeEars/Part02.lean",
+      "sha256": "cfd3ff136f797e2af448545cea5473eae1209d8ae9d2763821763a12e5cdd67e"
+    },
+    "RamseyC11.SevenEdgeEars.Part03": {
+      "file": "RamseyC11/SevenEdgeEars/Part03.lean",
+      "sha256": "11f7ff8a36ef2a5038b9fb15d4f569056af330912025bdc802591ed679eb2796"
+    },
+    "RamseyC11.SevenEdgeEars.Part04": {
+      "file": "RamseyC11/SevenEdgeEars/Part04.lean",
+      "sha256": "1ee281aee42155cc1ca53bc406c3cef2f298c0e3e2f96cb09fe403479c9f1c27"
+    },
+    "RamseyC11.SevenEdgeEars.Part05": {
+      "file": "RamseyC11/SevenEdgeEars/Part05.lean",
+      "sha256": "be987a6ee543525cec7b2bc9716c44cbcc95e4fa2cfb8e8953af58529fc491b5"
+    },
+    "RamseyC11.SevenEdgeEars.Part06": {
+      "file": "RamseyC11/SevenEdgeEars/Part06.lean",
+      "sha256": "2f3485becc066d1d44636f95ed8747ac7c6d3d152a68ca19227d039bfb2fa2f5"
+    },
+    "RamseyC11.SevenEdgeEars.Part07": {
+      "file": "RamseyC11/SevenEdgeEars/Part07.lean",
+      "sha256": "81dae079b2fd46fe5acd3005f7763651b753c06fe7b002ada4dc155f9b75f13e"
+    },
+    "RamseyC11.SevenEdgeEars.Part08": {
+      "file": "RamseyC11/SevenEdgeEars/Part08.lean",
+      "sha256": "a1802adcf20a3b91a38eece94902c915e15c6da9e3a733477c33dd3953e232bc"
+    },
+    "RamseyC11.ShortTriangleEars.Part01": {
+      "file": "RamseyC11/ShortTriangleEars/Part01.lean",
+      "sha256": "d89afd734830d84cfaa8cf3666f0b31ee92304acff5cd3dd05f5cc50872b6f57"
+    },
+    "RamseyC11.SixClique.Part01": {
+      "file": "RamseyC11/SixClique/Part01.lean",
+      "sha256": "c44ee8531c6aa11c7fbaed4e3eca45008828a9676335daa864d46a3dc3d124d5"
+    },
+    "RamseyC11.TriangleExclusionGrouped": {
+      "file": "RamseyC11/TriangleExclusionGrouped.lean",
+      "sha256": "6e5a0cb40168d9893bd1e8b369db68ed5632b047594a6ee56cbbbf83ba61ae10"
+    },
+    "RamseyC11.TriangleFree.Part01": {
+      "file": "RamseyC11/TriangleFree/Part01.lean",
+      "sha256": "557355f5efe4dd7e1b6719c5806cf050775bc0dd047dcda7abb129a16921c787"
+    },
+    "RamseyC11.TriangleSevenEarLifts": {
+      "file": "RamseyC11/TriangleSevenEarLifts.lean",
+      "sha256": "34041c582fe454cd8a0500ec1dd25be8977d4c2a47259148af8c4ea28b4acbdc"
+    }
+  },
+  "shared_c9_sources": {
+    "RamseyC9.BlockBudget": {
+      "file": "RamseyC9/BlockBudget.lean",
+      "sha256": "55699f91d3b7321c24e67c6b25c3fe4b77d00e4983ad06a23c68d0831b59afa2"
+    },
+    "RamseyC9.BlockDecomposition": {
+      "file": "RamseyC9/BlockDecomposition.lean",
+      "sha256": "df6bf1bfec86f555bbd2beb580c8973a36710e65ac3780fa54fcf2cdf8029872"
+    },
+    "RamseyC9.BlockReduction": {
+      "file": "RamseyC9/BlockReduction.lean",
+      "sha256": "a2cde9b1f5e49eb0c4ffbeaa4fce1a6f94bd478aae4f08871a5794e43f0479a6"
+    },
+    "RamseyC9.BrandtNine": {
+      "file": "RamseyC9/BrandtNine.lean",
+      "sha256": "8974cc355caed52c16bfd0a1f9ef0b47d38db96b03c5088d25cc4650ca53036d"
+    },
+    "RamseyC9.CliqueAttachmentChecks": {
+      "file": "RamseyC9/CliqueAttachmentChecks.lean",
+      "sha256": "250b83296915d5ec24c78a4422f5617772813a9a7f75ddf300653e5b8c882015"
+    },
+    "RamseyC9.CliqueAttachments": {
+      "file": "RamseyC9/CliqueAttachments.lean",
+      "sha256": "33957f113b121322d1f255b3085b5547f4e9bbe303e91eb8502c828132a15993"
+    },
+    "RamseyC9.ColourGraphs": {
+      "file": "RamseyC9/ColourGraphs.lean",
+      "sha256": "d8d5df528e72f85f8e72058734e8ee59b246575a1f496d81cd9ed77442b5f32e"
+    },
+    "RamseyC9.CutBounds": {
+      "file": "RamseyC9/CutBounds.lean",
+      "sha256": "ade44b162aeeba87c56e4c4a32ff00a3984aa926c274c04a39e9fc0635771840"
+    },
+    "RamseyC9.Cycle10Core": {
+      "file": "RamseyC9/Cycle10Core.lean",
+      "sha256": "0915761b39c64dd55feb7dd41d055dcce36207b25f63003581defbeaa376f4a8"
+    },
+    "RamseyC9.Cycle10Stability": {
+      "file": "RamseyC9/Cycle10Stability.lean",
+      "sha256": "85760f8dd846674f18a5530148a337a91edd352838aec07b4747a9162a1c1337"
+    },
+    "RamseyC9.DegreePeeling": {
+      "file": "RamseyC9/DegreePeeling.lean",
+      "sha256": "63dc16eab4d77c7cba3714d8871b275e27ce0a7adf5040bdb649452cda85e6d2"
+    },
+    "RamseyC9.DenseBlock": {
+      "file": "RamseyC9/DenseBlock.lean",
+      "sha256": "57d32c24c19c30705ae6f1b0e8b7e146564d062bf2d279ed4d36c9567bc5b3a6"
+    },
+    "RamseyC9.DensityReduction": {
+      "file": "RamseyC9/DensityReduction.lean",
+      "sha256": "0362938a9b48678b9dac687cd4cba02f1f016040c6f7c5c781d4158ecc6b87a0"
+    },
+    "RamseyC9.Independence": {
+      "file": "RamseyC9/Independence.lean",
+      "sha256": "32df8bab6fb3f92c682689a9c01638e7d5bc82cae110325e903872ca6915d444"
+    },
+    "RamseyC9.IndependentMultipartite": {
+      "file": "RamseyC9/IndependentMultipartite.lean",
+      "sha256": "025f292d70c7a0af3450509611358968c4d7abfbe7c7e643b0bb869fb9dcfca2"
+    },
+    "RamseyC9.K4Exclusion": {
+      "file": "RamseyC9/K4Exclusion.lean",
+      "sha256": "b56bf8bf2964a50dfb32032a112cded2992849959e76d545d9f3692ec022dd87"
+    },
+    "RamseyC9.K5EarKernels": {
+      "file": "RamseyC9/K5EarKernels.lean",
+      "sha256": "91bc3226c5cf95b81a92dba7e52cb5d4df93bfaf9aac7545a601ceb01731084e"
+    },
+    "RamseyC9.K5Exclusion": {
+      "file": "RamseyC9/K5Exclusion.lean",
+      "sha256": "ad92657cea14b3b501fe1277b0abb5d3177432e7c797e2388a0da649d73b25c2"
+    },
+    "RamseyC9.KopylovNine": {
+      "file": "RamseyC9/KopylovNine.lean",
+      "sha256": "bfa920e0e9b850a2711a80c4fc1be312b83a50c5c49925f164175dc35551c5fc"
+    },
+    "RamseyC9.LongCycle13": {
+      "file": "RamseyC9/LongCycle13.lean",
+      "sha256": "f5ceadc7a0853612b1069176af78ec8f5b8c9e65c23280a9b12db427ade3a9fd"
+    },
+    "RamseyC9.LongCycleBlocks13": {
+      "file": "RamseyC9/LongCycleBlocks13.lean",
+      "sha256": "bc88d4d382331d1c4e8da3fb10e4343ed094967e0ca9d3764f2bde8fd60531c1"
+    },
+    "RamseyC9.LongCycleSaturation": {
+      "file": "RamseyC9/LongCycleSaturation.lean",
+      "sha256": "04d624098f956581912baf80739d0275791d7c1d09364f5714428bce70007bb5"
+    },
+    "RamseyC9.LowerBound": {
+      "file": "RamseyC9/LowerBound.lean",
+      "sha256": "82d8f88a1ce3317ad7330f5bf608bfb713ca0554c93f162ab28638c1c59ea1fd"
+    },
+    "RamseyC9.MinimalDensity": {
+      "file": "RamseyC9/MinimalDensity.lean",
+      "sha256": "e2823c437e1aa8704a33d2f3aab1401bfec8c1dacd02bdddaeae0634f9bee758"
+    },
+    "RamseyC9.Paths": {
+      "file": "RamseyC9/Paths.lean",
+      "sha256": "6cffb67174af18fbd0d10005f6a117a2b83a722dd72b4db061025fd17fbfb1e8"
+    },
+    "RamseyC9.ShortCircumference": {
+      "file": "RamseyC9/ShortCircumference.lean",
+      "sha256": "f7cddb2160d871d103d84236ea9c5ca1d09128985b9825a4aa6e62d25ce5b0c7"
+    },
+    "RamseyC9.SixRedPaths": {
+      "file": "RamseyC9/SixRedPaths.lean",
+      "sha256": "86941316a7ee09dfe95e57233ac87cc347ba7c47c9a7c969526d632ed914b26e"
+    },
+    "RamseyC9.SmallCycleExclusion": {
+      "file": "RamseyC9/SmallCycleExclusion.lean",
+      "sha256": "7f2b9b26a7adad43e1aaae1652eb75ac1907d3f77581f4398df884ca7bf39698"
+    },
+    "RamseyC9.Stable13Closure": {
+      "file": "RamseyC9/Stable13Closure.lean",
+      "sha256": "7671a9dd65d158fe75235cb952ba772331ff50388c68f95bf83808c4155e50ac"
+    },
+    "RamseyC9.Stable13Models": {
+      "file": "RamseyC9/Stable13Models.lean",
+      "sha256": "56f66883e2d7fe3b23ff9ba5c038cc30966b33dbb414260b8d418c4eb610b0c5"
+    },
+    "RamseyC9.Stable13Reduction": {
+      "file": "RamseyC9/Stable13Reduction.lean",
+      "sha256": "8a2b43ae71ec4a6c7392fb96722f0346894f51e72aca1f17a7d538e5532f13dd"
+    },
+    "RamseyC9.Stable13Star": {
+      "file": "RamseyC9/Stable13Star.lean",
+      "sha256": "175788dd8a063b01d3323aba1eccc4d2121fe132dbed7a80d458edcf8e5c0e42"
+    },
+    "RamseyC9.Stable14": {
+      "file": "RamseyC9/Stable14.lean",
+      "sha256": "7c2e8c4451ab70c57b9a1c6c20f5a9a66145e2c38a28288d58e3a8445632b869"
+    },
+    "RamseyC9.Stable15": {
+      "file": "RamseyC9/Stable15.lean",
+      "sha256": "b01b1242c991270af2cf7e846a5e5bd7685fe568ee595f8bb1d42849affb4412"
+    },
+    "RamseyC9.StableExterior": {
+      "file": "RamseyC9/StableExterior.lean",
+      "sha256": "cbcedc1c588191a472fb2c03783a34641d900e4f601140f16ee117ee4be56c90"
+    },
+    "RamseyC9.Statement": {
+      "file": "RamseyC9/Statement.lean",
+      "sha256": "5491a5c10e2e394dc1699e57595a8c5a093c8281a0e903e24b438b9abb2f5d10"
+    },
+    "RamseyC9.TriangleFreeExclusion": {
+      "file": "RamseyC9/TriangleFreeExclusion.lean",
+      "sha256": "736fd2ff2c26b66aad5c03be4b7359c7f2af5dd6d7d19624be7ff85903bb6b0a"
+    },
+    "RamseyC9.UpperBound": {
+      "file": "RamseyC9/UpperBound.lean",
+      "sha256": "847d8940b016b6fd2cba3f1dadb05cfd46811473dbe8d18293b4ce589352290b"
+    }
+  }
+}

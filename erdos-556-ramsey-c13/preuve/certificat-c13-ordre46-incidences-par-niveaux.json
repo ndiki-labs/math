@@ -1,0 +1,174 @@
+{
+  "authored_by": "EPISTEME",
+  "order": 46,
+  "floor": 386,
+  "clique": 3,
+  "excluded": [
+    {
+      "length": 11,
+      "marked": 0,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 1,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 2,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 3,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 4,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 5,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 6,
+      "ceiling": 385
+    },
+    {
+      "length": 11,
+      "marked": 7,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 8,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 9,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 10,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 11,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 12,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 13,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 14,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 15,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 16,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 17,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 18,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 19,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 20,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 21,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 22,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 23,
+      "ceiling": 384
+    },
+    {
+      "length": 11,
+      "marked": 24,
+      "ceiling": 384
+    },
+    {
+      "length": 12,
+      "marked": 0,
+      "ceiling": 366
+    },
+    {
+      "length": 12,
+      "marked": 1,
+      "ceiling": 367
+    },
+    {
+      "length": 12,
+      "marked": 2,
+      "ceiling": 368
+    },
+    {
+      "length": 12,
+      "marked": 3,
+      "ceiling": 369
+    },
+    {
+      "length": 12,
+      "marked": 14,
+      "ceiling": 369
+    },
+    {
+      "length": 12,
+      "marked": 15,
+      "ceiling": 369
+    },
+    {
+      "length": 12,
+      "marked": 16,
+      "ceiling": 369
+    },
+    {
+      "length": 12,
+      "marked": 17,
+      "ceiling": 385
+    }
+  ],
+  "residual": []
+}

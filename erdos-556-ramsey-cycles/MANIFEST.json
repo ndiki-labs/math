@@ -1,0 +1,215 @@
+{
+  "author": "Christian Hissibini",
+  "affiliation": "NDIKI Labs",
+  "doi": "10.5281/zenodo.25523638",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "sha256": "d5023bc5597c675e647e543dcdad0da5c1c3a2ce0773b144b12ca9582a86e742"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "2a0b25e4a035ef5c657bdfe8e6065af1de73548845cef2d0911e8e07107aa93a"
+    },
+    {
+      "path": "MANUSCRIPT.pdf",
+      "sha256": "7bec2f2e0f7d52d0161d0a1e77a9892a541a60b93b97a5c8da3ccc4e32940a3b"
+    },
+    {
+      "path": "MANUSCRIPT.tex",
+      "sha256": "2635aa7936286d972a6c6da6ae5ece1bb225a4eb1f6a6dfba0fc24358cde1623"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "6f83342e71d05f750d2fa9e878101d24cd731c2f9d0ed08fad6930ccd072ff99"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f8045ccf1c69171c2c2dc67e84e034e99cca3d40c4664899c6c19b9941e94464"
+    },
+    {
+      "path": "REFERENCES.md",
+      "sha256": "8175b2880a0bc239f4755c6450cfd6573af6c6f468fc74b7bea80f9bea20250e"
+    },
+    {
+      "path": "fr/AUDIT.md",
+      "sha256": "4f61c475c455679d6b71159b02e9687efdbcf03a69ed6304435661c01a149346"
+    },
+    {
+      "path": "fr/MANUSCRIT.pdf",
+      "sha256": "d7124028861a03a793d1bef2c28d1a645bc8c7fc1304de60830793f3b8bae32e"
+    },
+    {
+      "path": "fr/MANUSCRIT.tex",
+      "sha256": "22f4684b3dd6b21ba811799a6dfbb40c2d6306d67b8c39b1a293365652ca2baf"
+    },
+    {
+      "path": "fr/README.md",
+      "sha256": "db4201516a236c24ddb10db56c48c12551d2985bdd09250be080f96e3aaae353"
+    },
+    {
+      "path": "lean/GUIDE.en.md",
+      "sha256": "149733c71f9033633c45090eced55e5664e002c0cf44b6a41eb7dddc64d0e5e4"
+    },
+    {
+      "path": "lean/GUIDE.md",
+      "sha256": "980b7bde3dc385b76dac94c3efd6b46a08340e24704a731af0428175a9a9914f"
+    },
+    {
+      "path": "lean/SHA256SUMS",
+      "sha256": "a23707943ba73e1ea2a3d9f290264cc7574053242d407d2be80281b48d166152"
+    },
+    {
+      "path": "lean/Verify556.lean",
+      "sha256": "58005b6c3c0b5271e34414fc2132bc97f6eb190a5b195512f59dafba31abd6ea"
+    },
+    {
+      "path": "lean/Verify556.log",
+      "sha256": "dd56aacc0ccc73010c054456af975461b047fad0e2877168195d7405f7898eca"
+    },
+    {
+      "path": "lean/result.json",
+      "sha256": "76d766b07ce25330eba8efb100ef2cb733c7344804353f4c87cd76eca550ecfc"
+    },
+    {
+      "path": "lean/sources-lean-556.tar.gz",
+      "sha256": "abad9a46f9bb79d7bef80ee4af9c273c7c0bd9cb93e9a860a8082e3f515f07d5"
+    },
+    {
+      "path": "lean/src/Erdos556/RamseyBridge.lean",
+      "sha256": "31aed63ffe00643633e03e19936b0b2393f3bd6665150f67938cf23f85806417"
+    },
+    {
+      "path": "lean/src/Erdos556/Statement.lean",
+      "sha256": "19ab0bcc9fb01fd5cb9fe7778af17a3ff59e5c8e0b59279ded6dfcef8c4e9ee2"
+    },
+    {
+      "path": "lean/src/Erdos556External/CoupledOddBand291.lean",
+      "sha256": "de61d8cc9f1418f3bf2635f8043dc986e7bfc3d509d4afce323dba4903795085"
+    },
+    {
+      "path": "lean/src/Erdos556External/EvenVariableCycle291.lean",
+      "sha256": "32cd613a25c6369cb82275a3c5ab01e5c64ed962ca287ce4dbb98b92cb8c1fa7"
+    },
+    {
+      "path": "lean/src/Erdos556External/MasterKnownCases.lean",
+      "sha256": "1b1e30f76e23cb7884a09f685d67419c9cefb8c7bd646430cc1411f681ca2c1a"
+    },
+    {
+      "path": "lean/src/Erdos556External/MasterTail582.lean",
+      "sha256": "d37b349eac3ccc0567e73e69723cb9b75ef76f5b9941e1c868d27223fd66fda1"
+    },
+    {
+      "path": "lean/src/Erdos556External/OddTwoColourStability.lean",
+      "sha256": "1a9edc8b28c34bff41acf7b8cdcae3fbbe4788d8f24c44762c6ae855eadcf08d"
+    },
+    {
+      "path": "lean/src/ExactOddTypes.lean",
+      "sha256": "d77767945c0b21070f28c173a4e67f5c2f483bad976b16cdfcfa98fcd57d0dcc"
+    },
+    {
+      "path": "lean/src/ExactTypes.lean",
+      "sha256": "e75d2c18b4337fe9d4f46371ebfbaa4fbc11771e66be53ce9419c691261d0f9a"
+    },
+    {
+      "path": "lean/src/MasterScopeR180.lean",
+      "sha256": "d9b930cc7ec3a52bc2bbb986c64f525f21fbf007cc24a6a99cc398b68d37d698"
+    },
+    {
+      "path": "lean/src/OddExact556.lean",
+      "sha256": "7d98a84553db66fba20249330a3d45181081888a569039ee938d787f94f93211"
+    },
+    {
+      "path": "lean/src/OddLower556.lean",
+      "sha256": "2ed5fd669f14cf002a37aea94b6ab726670439841f1371100699865306297f5e"
+    },
+    {
+      "path": "lean/src/SmallStableCap.lean",
+      "sha256": "b78aa85e17725e17ae157a6d2603faa40c7e4b6bdf80ee903631223ef0775cc4"
+    },
+    {
+      "path": "lean/verification.json",
+      "sha256": "c6346e1f3ea37813d7d5e73f7765a17404b26b9a253267d6b9625b1f698247e0"
+    },
+    {
+      "path": "licenses/LeanSearchClient.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/Qq.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/aesop.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/batteries.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/importGraph.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/mathlib.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "licenses/plausible.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/proofwidgets.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/trureturing.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "proof/COUVERTURE.md",
+      "sha256": "207b39a3147f3a0aeaa3fe372ddafc6f5d6f1ce2a02180536557573fa26419f4"
+    },
+    {
+      "path": "proof/PREUVE.md",
+      "sha256": "8782a357b789eba1f02d4817c30f473a03df526005dfab16be9d47c8f01bfd55"
+    },
+    {
+      "path": "proof/PROOF-GUIDE.md",
+      "sha256": "68cc1938806558a93adad1dadac245fdbf49b7d472c5c01fc757bbfa48cff9ed"
+    },
+    {
+      "path": "proof/notes/common-lemmas.md",
+      "sha256": "f82728fd05d0c17a3cfab3e01cecd6c6a53c2b233583d5d7523bdc56184d8fa4"
+    },
+    {
+      "path": "proof/notes/cuts.md",
+      "sha256": "b96262052eea1881456e5075f6c636dea83cc61ea8556e6eb54f1b2b32f81d65"
+    },
+    {
+      "path": "proof/notes/detours.md",
+      "sha256": "dc6c12bcf61a9fe16ccccd8c5a8835227c53843c997f94552246abe9874ce510"
+    },
+    {
+      "path": "proof/notes/four-cycle-count.md",
+      "sha256": "dc41ed487dd1cb15625387f34f0b795892e633eded4de405cc05a3cc8977125e"
+    },
+    {
+      "path": "proof/notes/layers.md",
+      "sha256": "11bd326aefe50509e62a57480cd1b55db6f062c54271de50a26b8b23002cf7be"
+    },
+    {
+      "path": "proof/notes/threshold-116.md",
+      "sha256": "1fa52b3a67b8f9234a7fdce391fee47174478b031e038138346d3c2365f7c870"
+    },
+    {
+      "path": "proof/notes/transport.md",
+      "sha256": "b259edeab436e27a2bd6c80c078815005998b6eef02b3c67352ea10e6f0c3b67"
+    },
+    {
+      "path": "proof/notes/uniform-odd.md",
+      "sha256": "05f10002f4bd924ac6e6121692db6aacd7ae9eaf5d2860ed421706d3f0cb7236"
+    }
+  ]
+}

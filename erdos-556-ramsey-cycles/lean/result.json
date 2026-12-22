@@ -1,0 +1,104 @@
+{
+  "started": "2026-12-22T10:29:21.250586+00:00",
+  "mode": "source",
+  "manifest": "4856b55c3095120a7cf1ebd85402c0fd7dd2a5b05c0a0bac725a74d6c2288b9b",
+  "tool": {
+    "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "sha256": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554"
+  },
+  "jobs": 4,
+  "memory_mib": 81920,
+  "resume": true,
+  "trust": 0,
+  "compiled": 3,
+  "resumed": 9765,
+  "modules": 9768,
+  "checks": {
+    "ExactTypes": {
+      "exit_code": 0,
+      "log_sha256": "226d12d9bfb31da653ff6f52ebe70946863e66934345e7c47d90721927c54acf",
+      "wall_seconds": 7.497,
+      "axioms": {
+        "Erdos556External.MasterScopeR180.master": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos556External.MasterScopeR180.annexA": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos556External.MasterScopeR180.least_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExactOddTypes": {
+      "exit_code": 0,
+      "log_sha256": "84d753a098f2f72e8fe57629127a0c4daaeecf46cff3d33478650d0d8c5135b0",
+      "wall_seconds": 7.34,
+      "axioms": {
+        "Erdos556External.OddEquality.odd_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Verify556": {
+      "exit_code": 0,
+      "log_sha256": "dd56aacc0ccc73010c054456af975461b047fad0e2877168195d7405f7898eca",
+      "wall_seconds": 7.436,
+      "axioms": {
+        "Erdos556External.MasterScopeR180.master": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos556External.MasterScopeR180.annexA": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos556External.MasterScopeR180.least_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos556External.OddEquality.odd_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReplayMasterScopeR180": {
+      "exit_code": 0,
+      "log_sha256": "fa885c43444f30c679ade22db8cb22bab22ecf5c24eb231573d3bfe9af6b9d0a",
+      "wall_seconds": 9.029
+    },
+    "LocalOddReplay": {
+      "exit_code": 0,
+      "log_sha256": "2a7e3da0737b2e96f7d1696f062f33085ac17dfcdb395673afecf4b8281467be",
+      "wall_seconds": 8.232
+    },
+    "Dependencies": {
+      "exit_code": 0,
+      "log_sha256": "492aac0b096fd1530a030b92019f3257ecff6276f912b5d44aa74f0f5557562b",
+      "wall_seconds": 192.136,
+      "declarations": 691080
+    }
+  },
+  "module_records_sha256": "3e7e9fd1c9312f25387157eb1e918f3b007e9dce3d38796936e6ed4535034d85",
+  "roots": [
+    "Erdos556External.MasterScopeR180.master",
+    "Erdos556External.MasterScopeR180.annexA",
+    "Erdos556External.MasterScopeR180.least_order",
+    "Erdos556External.OddEquality.odd_exact"
+  ],
+  "state": "SOURCE_PASSED",
+  "completed": "2026-12-22T10:35:27.804209+00:00"
+}

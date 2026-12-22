@@ -1,0 +1,260 @@
+{
+  "bipartite_order_nineteen_profiles": [
+    {
+      "defect_cap": 6,
+      "edge_disjoint_paths_length_nine": 8,
+      "parts": [
+        10,
+        9
+      ]
+    },
+    {
+      "defect_cap": 4,
+      "edge_disjoint_paths_length_nine": 7,
+      "parts": [
+        11,
+        8
+      ]
+    },
+    {
+      "defect_cap": 0,
+      "edge_disjoint_paths_length_nine": 1,
+      "parts": [
+        12,
+        7
+      ]
+    }
+  ],
+  "block_order": 38,
+  "peeling": [
+    {
+      "brandt_cap": 343,
+      "edge_floor": 268,
+      "erdos_gallai_cap": 185,
+      "order": 38,
+      "short_circumference_cap": 181
+    },
+    {
+      "brandt_cap": 325,
+      "edge_floor": 255,
+      "erdos_gallai_cap": 180,
+      "order": 37,
+      "short_circumference_cap": 180
+    },
+    {
+      "brandt_cap": 307,
+      "edge_floor": 243,
+      "erdos_gallai_cap": 175,
+      "order": 36,
+      "short_circumference_cap": 171
+    },
+    {
+      "brandt_cap": 290,
+      "edge_floor": 231,
+      "erdos_gallai_cap": 170,
+      "order": 35,
+      "short_circumference_cap": 163
+    },
+    {
+      "brandt_cap": 273,
+      "edge_floor": 219,
+      "erdos_gallai_cap": 165,
+      "order": 34,
+      "short_circumference_cap": 156
+    },
+    {
+      "brandt_cap": 257,
+      "edge_floor": 208,
+      "erdos_gallai_cap": 160,
+      "order": 33,
+      "short_circumference_cap": 150
+    },
+    {
+      "brandt_cap": 241,
+      "edge_floor": 197,
+      "erdos_gallai_cap": 155,
+      "order": 32,
+      "short_circumference_cap": 145
+    },
+    {
+      "brandt_cap": 226,
+      "edge_floor": 186,
+      "erdos_gallai_cap": 150,
+      "order": 31,
+      "short_circumference_cap": 141
+    },
+    {
+      "brandt_cap": 211,
+      "edge_floor": 176,
+      "erdos_gallai_cap": 145,
+      "order": 30,
+      "short_circumference_cap": 138
+    },
+    {
+      "brandt_cap": 197,
+      "edge_floor": 166,
+      "erdos_gallai_cap": 140,
+      "order": 29,
+      "short_circumference_cap": 136
+    },
+    {
+      "brandt_cap": 183,
+      "edge_floor": 156,
+      "erdos_gallai_cap": 135,
+      "order": 28,
+      "short_circumference_cap": 135
+    },
+    {
+      "brandt_cap": 170,
+      "edge_floor": 147,
+      "erdos_gallai_cap": 130,
+      "order": 27,
+      "short_circumference_cap": 126
+    },
+    {
+      "brandt_cap": 157,
+      "edge_floor": 138,
+      "erdos_gallai_cap": 125,
+      "order": 26,
+      "short_circumference_cap": 118
+    },
+    {
+      "brandt_cap": 145,
+      "edge_floor": 129,
+      "erdos_gallai_cap": 120,
+      "order": 25,
+      "short_circumference_cap": 111
+    },
+    {
+      "brandt_cap": 133,
+      "edge_floor": 121,
+      "erdos_gallai_cap": 115,
+      "order": 24,
+      "short_circumference_cap": 105
+    },
+    {
+      "brandt_cap": 122,
+      "edge_floor": 113,
+      "erdos_gallai_cap": 110,
+      "order": 23,
+      "short_circumference_cap": 100
+    },
+    {
+      "brandt_cap": 111,
+      "edge_floor": 105,
+      "erdos_gallai_cap": 105,
+      "order": 22,
+      "short_circumference_cap": 96
+    },
+    {
+      "brandt_cap": 101,
+      "edge_floor": 98,
+      "erdos_gallai_cap": 100,
+      "order": 21,
+      "short_circumference_cap": 93
+    },
+    {
+      "brandt_cap": 91,
+      "edge_floor": 91,
+      "erdos_gallai_cap": 95,
+      "order": 20,
+      "short_circumference_cap": 91
+    },
+    {
+      "brandt_cap": 82,
+      "edge_floor": 84,
+      "erdos_gallai_cap": 90,
+      "order": 19,
+      "short_circumference_cap": 90
+    }
+  ],
+  "remaining_first_bipartite_transition_orders": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "remaining_largest_block_orders": [
+    38,
+    39,
+    40,
+    41
+  ],
+  "schema_version": "episteme.research.erdos-556-c11-block38-peeling.v1",
+  "short_block_reinsertion": {
+    "defect_at_reinserted_degree_two": 1,
+    "defect_budget": 6,
+    "nonedge_degree_sum_floor": 11,
+    "short_path_families": {
+      "4": [
+        [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          0,
+          6,
+          7,
+          8,
+          1
+        ]
+      ],
+      "5": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          7,
+          8,
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  "short_circumference_order_nineteen_profiles": [
+    {
+      "blocks": [
+        10,
+        10
+      ],
+      "components": 1,
+      "edge_cap": 90
+    }
+  ],
+  "short_circumference_order_twenty_profiles": [
+    {
+      "blocks": [
+        2,
+        10,
+        10
+      ],
+      "components": 1,
+      "edge_cap": 91
+    }
+  ],
+  "short_circumference_order_twenty_two_witness_blocks": [
+    4,
+    10,
+    10
+  ]
+}

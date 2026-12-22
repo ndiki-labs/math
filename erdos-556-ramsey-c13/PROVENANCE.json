@@ -1,0 +1,1277 @@
+{
+  "date": "2026-12-12",
+  "status": "TECHNICAL_SUPPLEMENT",
+  "scientific_source": "C13 written proof and computational references, 12 December 2026",
+  "original_frozen_sources": "UNCHANGED",
+  "files": [
+    {
+      "path": "preuve/C11-STABLES.md",
+      "source_sha256": "2053f82f09da02fa2b75386cda0f38cdecf962eaffca980df06c962a250c183e",
+      "changed": true,
+      "prepared_sha256": "7597482b668165fdec0e838665c702b4f8b35cb398ffa1e6aa9ece8f2d348a09",
+      "disposition": "Replace an unresolved background hyperlink by an explicit historical reference; preserve the displayed proof"
+    },
+    {
+      "path": "preuve/C13-BIPARTITE37-39.md",
+      "source_sha256": "b962fa7440cbd1cd68ea37a909b75a815d10d55f596181480ff59f9c515eaf58",
+      "changed": false,
+      "prepared_sha256": "b962fa7440cbd1cd68ea37a909b75a815d10d55f596181480ff59f9c515eaf58"
+    },
+    {
+      "path": "preuve/C13-BLOCK36-BRIDGES.md",
+      "source_sha256": "df0feb71345832727a32083f863eeeeb3ddf21c32ef9680334c572ea4766602a",
+      "changed": false,
+      "prepared_sha256": "df0feb71345832727a32083f863eeeeb3ddf21c32ef9680334c572ea4766602a"
+    },
+    {
+      "path": "preuve/C13-BLOCK36-THREE-COLOURS.md",
+      "source_sha256": "353e9a215e0eccea4bcc4bfd5aa1d5ed18d8931f9155725154ceda676ae4db32",
+      "changed": false,
+      "prepared_sha256": "353e9a215e0eccea4bcc4bfd5aa1d5ed18d8931f9155725154ceda676ae4db32"
+    },
+    {
+      "path": "preuve/C13-CLIQUE10-ET-CYCLES-DISJOINTS.md",
+      "source_sha256": "8f947692524701f81e86b6f63eb995cf1d383a5b8492927e5d9c0124dff62bc5",
+      "changed": false,
+      "prepared_sha256": "8f947692524701f81e86b6f63eb995cf1d383a5b8492927e5d9c0124dff62bc5"
+    },
+    {
+      "path": "preuve/C13-CLIQUE11-ET-PENTAGONE.md",
+      "source_sha256": "102e22e1b58781b39cd30e3f94758d63c749ce02cd6a87c6f58be2b2075ef96a",
+      "changed": false,
+      "prepared_sha256": "102e22e1b58781b39cd30e3f94758d63c749ce02cd6a87c6f58be2b2075ef96a"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-BLOCS-ET-OREILLES.md",
+      "source_sha256": "5585c74ebb18aaee2a0dbf25f6d19027e2ca492f49f9bf7145b6594dd5ae5650",
+      "changed": false,
+      "prepared_sha256": "5585c74ebb18aaee2a0dbf25f6d19027e2ca492f49f9bf7145b6594dd5ae5650"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-COEUR-ET-CHEMINS-INTERNES.md",
+      "source_sha256": "72b908c7d8cc56b940eb655a679a4b274d6dd8d31b41b78a1643b1cdd11f782d",
+      "changed": false,
+      "prepared_sha256": "72b908c7d8cc56b940eb655a679a4b274d6dd8d31b41b78a1643b1cdd11f782d"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-COEUR-SANS-ATTACHES.md",
+      "source_sha256": "ac05d7abe21c1034a3dff223062d0e9ecfa6f638d6a1c970736c87979ca33872",
+      "changed": false,
+      "prepared_sha256": "ac05d7abe21c1034a3dff223062d0e9ecfa6f638d6a1c970736c87979ca33872"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-COMPOSANTES-MARQUEES.md",
+      "source_sha256": "530893fd62435355e3e78022de05e5a450909e13e635e4868df7e8c23d090b44",
+      "changed": false,
+      "prepared_sha256": "530893fd62435355e3e78022de05e5a450909e13e635e4868df7e8c23d090b44"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-DERNIERE-COUPE.md",
+      "source_sha256": "9dc4cbee1324a27c4e26a632303155e93d6b0f0a1c7842cfe06281b7eb08ce53",
+      "changed": false,
+      "prepared_sha256": "9dc4cbee1324a27c4e26a632303155e93d6b0f0a1c7842cfe06281b7eb08ce53"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-DERNIERS-ORDRES.md",
+      "source_sha256": "f0be699c218ad5a7ab77d0193f51e47b319e7bb467d756dd3c41b8db17577ac6",
+      "changed": false,
+      "prepared_sha256": "f0be699c218ad5a7ab77d0193f51e47b319e7bb467d756dd3c41b8db17577ac6"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-EXCEDENT-DES-ATTACHES.md",
+      "source_sha256": "00d60f1f1a93fb490a446e7777dcfda94685a4991f3f7d6f5c1d8445313a08d6",
+      "changed": false,
+      "prepared_sha256": "00d60f1f1a93fb490a446e7777dcfda94685a4991f3f7d6f5c1d8445313a08d6"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-ORDRE45-CORDES-ET-ATTACHES.md",
+      "source_sha256": "57bdd38ae2baf44182f79c0d2336d96b96177adbad32f249132b410eec4d8a1c",
+      "changed": false,
+      "prepared_sha256": "57bdd38ae2baf44182f79c0d2336d96b96177adbad32f249132b410eec4d8a1c"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-ORDRE46-CORDES-ET-ATTACHES.md",
+      "source_sha256": "1bb60fac2579cb7e2d53471902c0dbcfade280842a8fe3c945284dbcf98e88f6",
+      "changed": false,
+      "prepared_sha256": "1bb60fac2579cb7e2d53471902c0dbcfade280842a8fe3c945284dbcf98e88f6"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-RESTE-ET-CHEMINS-PRESCRITS.md",
+      "source_sha256": "10d8300d51351c76b19ade55d6242345565a5aff3235156638bbeb70b627ec0b",
+      "changed": false,
+      "prepared_sha256": "10d8300d51351c76b19ade55d6242345565a5aff3235156638bbeb70b627ec0b"
+    },
+    {
+      "path": "preuve/C13-CLIQUE6-RETOURS-DANS-LE-RESTE.md",
+      "source_sha256": "6160c3d539a20701bcce8b409c7bd540850a1005254a3115089ac9d13b55aafb",
+      "changed": true,
+      "prepared_sha256": "15e31738373bbd70f8080130fee31eddd76565f3a280df98ff1670df075b65ed",
+      "prior_selection_sha256": "6160c3d539a20701bcce8b409c7bd540850a1005254a3115089ac9d13b55aafb",
+      "disposition": "Repair lost mathematical delimiters and operators, preserving the recorded bounds. Editorial review pending."
+    },
+    {
+      "path": "preuve/C13-CLIQUE7-OREILLES-ET-COEUR-BIPARTI.md",
+      "source_sha256": "88b92cc7738d694e0535d41a6ce86183e90a42d843acdd9d98100bfe5cb4e7c0",
+      "changed": false,
+      "prepared_sha256": "88b92cc7738d694e0535d41a6ce86183e90a42d843acdd9d98100bfe5cb4e7c0"
+    },
+    {
+      "path": "preuve/C13-CLIQUE8-OREILLES-ET-ATTACHES-TRIPLES.md",
+      "source_sha256": "e9eafa658266cfefa2389598dc75bbf34c4e7678f5c6c1574946073538bd51de",
+      "changed": false,
+      "prepared_sha256": "e9eafa658266cfefa2389598dc75bbf34c4e7678f5c6c1574946073538bd51de"
+    },
+    {
+      "path": "preuve/C13-CLIQUE9-COUPE-ET-OREILLES.md",
+      "source_sha256": "90335477d8941b58d3be9b5abf6b3d4fe81ec68fb88bdfbcc8a9d9c6615f4eca",
+      "changed": false,
+      "prepared_sha256": "90335477d8941b58d3be9b5abf6b3d4fe81ec68fb88bdfbcc8a9d9c6615f4eca"
+    },
+    {
+      "path": "preuve/C13-COUPLAGE-TROIS-COULEURS.md",
+      "source_sha256": "1873e3cc07cbe791b667c9c74c02e7b32dba129b9b5781879630722fb0f5607f",
+      "changed": true,
+      "prepared_sha256": "05c52b0063db2e62f6fa142dc89aed8528b158a03c03f9c8ebf6281c278b62ae",
+      "disposition": "Correct a spacing command only; inequalities unchanged"
+    },
+    {
+      "path": "preuve/C13-DENSE-BLOCK.md",
+      "source_sha256": "bdb011465a467e45489fa88082a85f6a9934b49c5f3bf603e61841c8e21432a9",
+      "changed": false,
+      "prepared_sha256": "bdb011465a467e45489fa88082a85f6a9934b49c5f3bf603e61841c8e21432a9"
+    },
+    {
+      "path": "preuve/C13-K3-ORDRE45-COEUR-ET-ANCRES.md",
+      "source_sha256": "d9327b836b0c3bef26e59a9c525de1d5fa4e839c92970a4c50dafdd5ad285bb3",
+      "changed": false,
+      "prepared_sha256": "d9327b836b0c3bef26e59a9c525de1d5fa4e839c92970a4c50dafdd5ad285bb3"
+    },
+    {
+      "path": "preuve/C13-K3-ORDRE45-CORDES-FIXEES.md",
+      "source_sha256": "27b950836163855dce84446e2ad9ff1f478a63a85ac73cac5bc9174e784027be",
+      "changed": false,
+      "prepared_sha256": "27b950836163855dce84446e2ad9ff1f478a63a85ac73cac5bc9174e784027be"
+    },
+    {
+      "path": "preuve/C13-K3-ORDRE45-MARQUES-ET-TURAN.md",
+      "source_sha256": "879f04905511e751ea01eda5f316022f903ff8e04139da1e9f7aa8934300df5b",
+      "changed": false,
+      "prepared_sha256": "879f04905511e751ea01eda5f316022f903ff8e04139da1e9f7aa8934300df5b"
+    },
+    {
+      "path": "preuve/C13-K3-ORDRE45-ROUTES-ET-VOISINAGES.md",
+      "source_sha256": "ac8c76565748e98d4d323b3634eec700e0fd66c110d69f620406616103f8f0b2",
+      "changed": false,
+      "prepared_sha256": "ac8c76565748e98d4d323b3634eec700e0fd66c110d69f620406616103f8f0b2"
+    },
+    {
+      "path": "preuve/C13-K4-ORDRE45-TROIS-COMPOSANTES.md",
+      "source_sha256": "944b56ce6f7f29c9e206e503bdcc5f20ea281a880e4f265e7e7e8633d5289eca",
+      "changed": false,
+      "prepared_sha256": "944b56ce6f7f29c9e206e503bdcc5f20ea281a880e4f265e7e7e8633d5289eca"
+    },
+    {
+      "path": "preuve/C13-K5-ORDRE43-COLONNES.md",
+      "source_sha256": "072f192d3e9c94370b34647f949241b4857758b22d1e990b55e379953e519826",
+      "changed": false,
+      "prepared_sha256": "072f192d3e9c94370b34647f949241b4857758b22d1e990b55e379953e519826"
+    },
+    {
+      "path": "preuve/C13-K5-ORDRE45-COEUR-VIDE.md",
+      "source_sha256": "e27bca27ba66f26c19b9e2db048129cd014b50fceff35dd4b0fed707fa855711",
+      "changed": false,
+      "prepared_sha256": "e27bca27ba66f26c19b9e2db048129cd014b50fceff35dd4b0fed707fa855711"
+    },
+    {
+      "path": "preuve/C13-MAILLE11-BLOC-COUVRANT.md",
+      "source_sha256": "a39cb260170b1371132270b3b4d9ec450a2e048aff700da455386d5944d81838",
+      "changed": false,
+      "prepared_sha256": "a39cb260170b1371132270b3b4d9ec450a2e048aff700da455386d5944d81838"
+    },
+    {
+      "path": "preuve/C13-MAILLE9-ORDRE49.md",
+      "source_sha256": "bfdfe8fc47bce83f00cfea8b8f8fd7aafc6788b455f0647c0236aad8e4854ee1",
+      "changed": false,
+      "prepared_sha256": "bfdfe8fc47bce83f00cfea8b8f8fd7aafc6788b455f0647c0236aad8e4854ee1"
+    },
+    {
+      "path": "preuve/C13-MAILLES7-5-COUPES.md",
+      "source_sha256": "b1be5ec89b0c1868d1de55b5b35caa7706e6a41daea7a7241c4f535e14682176",
+      "changed": false,
+      "prepared_sha256": "b1be5ec89b0c1868d1de55b5b35caa7706e6a41daea7a7241c4f535e14682176"
+    },
+    {
+      "path": "preuve/C13-NONBIPARTITE37.md",
+      "source_sha256": "50aa35b7f44fb002bddff0b74549397281ca0fbd6cc4a197c1edc3cf8e9e1aaf",
+      "changed": false,
+      "prepared_sha256": "50aa35b7f44fb002bddff0b74549397281ca0fbd6cc4a197c1edc3cf8e9e1aaf"
+    },
+    {
+      "path": "preuve/C13-NOYAU-9-11.md",
+      "source_sha256": "0763bf2e4334f87a6566f7811c6b33cdcc003732144359020b086a974edb0f9f",
+      "changed": false,
+      "prepared_sha256": "0763bf2e4334f87a6566f7811c6b33cdcc003732144359020b086a974edb0f9f"
+    },
+    {
+      "path": "preuve/C13-NOYAU-9-12.md",
+      "source_sha256": "8c350fa87021d639e36f84f58058291721bc13fac398be8a1a902dad11a2817d",
+      "changed": false,
+      "prepared_sha256": "8c350fa87021d639e36f84f58058291721bc13fac398be8a1a902dad11a2817d"
+    },
+    {
+      "path": "preuve/C13-ORDRE43-ET-ANCRES-K9.md",
+      "source_sha256": "3e56eae151b15edf1d918ffdacda6594f625db7c1e4d210dcc90526f666c06ea",
+      "changed": false,
+      "prepared_sha256": "3e56eae151b15edf1d918ffdacda6594f625db7c1e4d210dcc90526f666c06ea"
+    },
+    {
+      "path": "preuve/C13-ORDRE44-ANCRAGES-COMMUNS.md",
+      "source_sha256": "041019b6ae794ce54e97a45815286f8c2918f415fb82bdd6fcc0a3238f3e9b04",
+      "changed": false,
+      "prepared_sha256": "041019b6ae794ce54e97a45815286f8c2918f415fb82bdd6fcc0a3238f3e9b04"
+    },
+    {
+      "path": "preuve/C13-ORDRE44-CHEMINS.md",
+      "source_sha256": "71d7e004a6551c7d2cdc659a23966d897870f3ab0bc09b159c5bdb4bd5eb1539",
+      "changed": false,
+      "prepared_sha256": "71d7e004a6551c7d2cdc659a23966d897870f3ab0bc09b159c5bdb4bd5eb1539"
+    },
+    {
+      "path": "preuve/C13-ORDRE44-INCIDENCES-ET-COLONNES.md",
+      "source_sha256": "28b9f8b7d959abce889669e9c66aab045bae33bc5520c3c76113946959db9482",
+      "changed": false,
+      "prepared_sha256": "28b9f8b7d959abce889669e9c66aab045bae33bc5520c3c76113946959db9482"
+    },
+    {
+      "path": "preuve/C13-ORDRE45-ANCRAGES-COMMUNS.md",
+      "source_sha256": "71fc99f102d3190d81436b7e9592b4ea5dafac7684871a93905ac58b0f85b214",
+      "changed": false,
+      "prepared_sha256": "71fc99f102d3190d81436b7e9592b4ea5dafac7684871a93905ac58b0f85b214"
+    },
+    {
+      "path": "preuve/C13-ORDRE45-COUPES.md",
+      "source_sha256": "3c450ab4bce18a470310c4e08e57ac0784df767facd846d068c939aee6138600",
+      "changed": false,
+      "prepared_sha256": "3c450ab4bce18a470310c4e08e57ac0784df767facd846d068c939aee6138600"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-CLIQUES4-ET5.md",
+      "source_sha256": "73fa7c5efddda817aa8ed30bffae43a38b0029243b92df95937a0112b290edb2",
+      "changed": false,
+      "prepared_sha256": "73fa7c5efddda817aa8ed30bffae43a38b0029243b92df95937a0112b290edb2"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-COUPE-COEUR-VIDE.md",
+      "source_sha256": "e1d56fd03b599c66a65927a69bbcd7e157cc8e1ea62e69e53b1c7ab5b2ea4605",
+      "changed": false,
+      "prepared_sha256": "e1d56fd03b599c66a65927a69bbcd7e157cc8e1ea62e69e53b1c7ab5b2ea4605"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-COUPLAGE.md",
+      "source_sha256": "a439684ff3a7be8a60c14a7aac25aea1eac6ab648825d806d84be15e610140c6",
+      "changed": false,
+      "prepared_sha256": "a439684ff3a7be8a60c14a7aac25aea1eac6ab648825d806d84be15e610140c6"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-INCIDENCES-PAR-NIVEAUX.md",
+      "source_sha256": "2087611b8df22ec33c8a9841e99b3bdfe776d40904cc2db31f053918c47c8660",
+      "changed": false,
+      "prepared_sha256": "2087611b8df22ec33c8a9841e99b3bdfe776d40904cc2db31f053918c47c8660"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-MOTIFS-ANCRAGES-FIXES.md",
+      "source_sha256": "6b3444fe80f6979ff008fcebc566a58cb0404e63e24c4dd35aa6c156256322a4",
+      "changed": false,
+      "prepared_sha256": "6b3444fe80f6979ff008fcebc566a58cb0404e63e24c4dd35aa6c156256322a4"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-RETOURS-VERS-MARQUES.md",
+      "source_sha256": "3f2544ec90311fe30e9b50d45edb66d49a7954ce2c2df1bb7d3f83271e668d23",
+      "changed": false,
+      "prepared_sha256": "3f2544ec90311fe30e9b50d45edb66d49a7954ce2c2df1bb7d3f83271e668d23"
+    },
+    {
+      "path": "preuve/C13-ORDRE46-ROUTES-ET-ANCRES.md",
+      "source_sha256": "026a30c001040909deeecb7fbbabab444a3a157462ec5781debeeb1b530c070e",
+      "changed": false,
+      "prepared_sha256": "026a30c001040909deeecb7fbbabab444a3a157462ec5781debeeb1b530c070e"
+    },
+    {
+      "path": "preuve/C13-ORDRE47-COUPLAGE.md",
+      "source_sha256": "661bb61d237135aeb32597ba16574c89a6ed47363636c249f01457fa193ca516",
+      "changed": false,
+      "prepared_sha256": "661bb61d237135aeb32597ba16574c89a6ed47363636c249f01457fa193ca516"
+    },
+    {
+      "path": "preuve/C13-ORDRE47-INCIDENCES-ET-VOISINS.md",
+      "source_sha256": "2140c7b0144385308d170c46e05171024b160575db1a0c21a2de84d923cf08af",
+      "changed": false,
+      "prepared_sha256": "2140c7b0144385308d170c46e05171024b160575db1a0c21a2de84d923cf08af"
+    },
+    {
+      "path": "preuve/C13-ORDRE47-PETITES-CLIQUES-CONTACTS-ET-CORDES.md",
+      "source_sha256": "23c592dc2b25810665040ee8c508220b93fb3db03a8fdaf04e9578247d5ca219",
+      "changed": false,
+      "prepared_sha256": "23c592dc2b25810665040ee8c508220b93fb3db03a8fdaf04e9578247d5ca219"
+    },
+    {
+      "path": "preuve/C13-ORDRE47-RETOURS-ET-COLONNES.md",
+      "source_sha256": "fb2f89e87c8c613c9443ea0a7f8f90011ab2dc34b1b8839d3a0e5697b9579dc7",
+      "changed": false,
+      "prepared_sha256": "fb2f89e87c8c613c9443ea0a7f8f90011ab2dc34b1b8839d3a0e5697b9579dc7"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-CHEMINS-PRESCRITS.md",
+      "source_sha256": "9c613a3036fce112a348663fbcf30cbed49befeebf73ed2b58aa778d3a881411",
+      "changed": false,
+      "prepared_sha256": "9c613a3036fce112a348663fbcf30cbed49befeebf73ed2b58aa778d3a881411"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-COUPLAGE.md",
+      "source_sha256": "b0f0f7a7b74966d8adcc89f39464f434611f73d2748b55f114deb514bc73ead1",
+      "changed": false,
+      "prepared_sha256": "b0f0f7a7b74966d8adcc89f39464f434611f73d2748b55f114deb514bc73ead1"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-DEUX-PENTAGONES.md",
+      "source_sha256": "137c88b3f60ad41308626ee700300197bf37d9ac8f13298e5d85d6ab70fcb6fb",
+      "changed": false,
+      "prepared_sha256": "137c88b3f60ad41308626ee700300197bf37d9ac8f13298e5d85d6ab70fcb6fb"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-SUITES.md",
+      "source_sha256": "e29df61352bc6abfabf6f1d1c63296f017a58c4daf27f4bfbec5f0245ea2228b",
+      "changed": false,
+      "prepared_sha256": "e29df61352bc6abfabf6f1d1c63296f017a58c4daf27f4bfbec5f0245ea2228b"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-TRIANGLE-ORDRE49-K5-RETOURS.md",
+      "source_sha256": "7c87315c94a38d26cb85c2f56c8ffb8f67da8ca16dbf33e00b7c1c026599f8e2",
+      "changed": false,
+      "prepared_sha256": "7c87315c94a38d26cb85c2f56c8ffb8f67da8ca16dbf33e00b7c1c026599f8e2"
+    },
+    {
+      "path": "preuve/C13-ORDRE48-TRIPLETS.md",
+      "source_sha256": "ab3345339731c49f21b0e502c87dbe4af39c1decd08f1f8e4b5bea77ea074204",
+      "changed": false,
+      "prepared_sha256": "ab3345339731c49f21b0e502c87dbe4af39c1decd08f1f8e4b5bea77ea074204"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-ANCRE-COMMUNE.md",
+      "source_sha256": "5df0f8b59e57df970200c2ceaf69c0ed6a97ddc506b77c34bf680e83dccb38dc",
+      "changed": true,
+      "prepared_sha256": "f153b3550419803ef2aea29e813f5677e355487a86c697413c711644251a66e3",
+      "prior_selection_sha256": "5df0f8b59e57df970200c2ceaf69c0ed6a97ddc506b77c34bf680e83dccb38dc",
+      "disposition": "Repair lost mathematical delimiters and operators, preserving the recorded bounds. Editorial review pending."
+    },
+    {
+      "path": "preuve/C13-ORDRE49-CHEMINS-ET-STABLES.md",
+      "source_sha256": "179b93d7ed91094902fc6df384fa57d39679b8f17331e430361e66040db44e20",
+      "changed": false,
+      "prepared_sha256": "179b93d7ed91094902fc6df384fa57d39679b8f17331e430361e66040db44e20"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-CORDES-PAR-GROUPES.md",
+      "source_sha256": "8c2a5d2c8cdd2ec35e0ff945ed1c96d44ef27de6331a1a6ee5b25188dd2fd780",
+      "changed": false,
+      "prepared_sha256": "8c2a5d2c8cdd2ec35e0ff945ed1c96d44ef27de6331a1a6ee5b25188dd2fd780"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-COUPES-ET-FENETRES.md",
+      "source_sha256": "2acb18b48762f1aa7b1412eb2e1b619117f1509fe8cf9d277bd1d8b8f9824394",
+      "changed": false,
+      "prepared_sha256": "2acb18b48762f1aa7b1412eb2e1b619117f1509fe8cf9d277bd1d8b8f9824394"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-COUPES-EXTREMES.md",
+      "source_sha256": "a40fadc90e86ed680798c9b7b5c1ecdae7cf19c0a0a60c6f9ecafb9fb6d95621",
+      "changed": false,
+      "prepared_sha256": "a40fadc90e86ed680798c9b7b5c1ecdae7cf19c0a0a60c6f9ecafb9fb6d95621"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-COUPES-INTERMEDIAIRES.md",
+      "source_sha256": "b34dfb09caccfd2348d676f2b632e3d1746be02f954fe197660a7cd42a0acc44",
+      "changed": false,
+      "prepared_sha256": "b34dfb09caccfd2348d676f2b632e3d1746be02f954fe197660a7cd42a0acc44"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-COUPES-MIXTES.md",
+      "source_sha256": "5ab4c18b1418290baf33a81e71d44323e7411527ef14299862dec05a49f79658",
+      "changed": false,
+      "prepared_sha256": "5ab4c18b1418290baf33a81e71d44323e7411527ef14299862dec05a49f79658"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-DERNIERS-COUPLES-INTERMEDIAIRES.md",
+      "source_sha256": "0d16584590215fea06b6fbfbe491f72e4a145448d5e33e72587ea2e664ca05d6",
+      "changed": false,
+      "prepared_sha256": "0d16584590215fea06b6fbfbe491f72e4a145448d5e33e72587ea2e664ca05d6"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-DEUX-PENTAGONES-ANCRES.md",
+      "source_sha256": "e4a89e21e7b9074a7234e0acc31c29551650bfa6ffc1b3711c1ace33307cd78f",
+      "changed": false,
+      "prepared_sha256": "e4a89e21e7b9074a7234e0acc31c29551650bfa6ffc1b3711c1ace33307cd78f"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-FENETRES-COUPE-UNIQUE.md",
+      "source_sha256": "797004c852d849370ccb4d4008cfe47a4fe591a220359a58b0bb684864e5969d",
+      "changed": false,
+      "prepared_sha256": "797004c852d849370ccb4d4008cfe47a4fe591a220359a58b0bb684864e5969d"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-MARQUE-FIXEE.md",
+      "source_sha256": "68776a6dd74b1880d69902e408e571829815b5ee78c3435b1c5e96f110c0b83d",
+      "changed": true,
+      "prepared_sha256": "57908f2d086f1447137da8fe675194301851d4fd916424cf9b8311cbf9b6e2e2",
+      "prior_selection_sha256": "68776a6dd74b1880d69902e408e571829815b5ee78c3435b1c5e96f110c0b83d",
+      "disposition": "Repair lost mathematical delimiters and operators, preserving the recorded bounds. Editorial review pending."
+    },
+    {
+      "path": "preuve/C13-ORDRE49-QUATRE-PENTAGONES.md",
+      "source_sha256": "b5b4e05a797ac193ed881f2d63b1615ea94850afbbd2370d496c1ce800b3740f",
+      "changed": false,
+      "prepared_sha256": "b5b4e05a797ac193ed881f2d63b1615ea94850afbbd2370d496c1ce800b3740f"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-QUATRE-POSITIONS.md",
+      "source_sha256": "4e64cc7e73ffeb508b29afc63a0f58937112689685b151bb741c9768786dcb47",
+      "changed": false,
+      "prepared_sha256": "4e64cc7e73ffeb508b29afc63a0f58937112689685b151bb741c9768786dcb47"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-TRIANGLE-CORDES-JOINTES.md",
+      "source_sha256": "21d3f11cd0403356179394a97f37b5e6fee174dc81b3c66f5c4b2c30ba8d4e71",
+      "changed": false,
+      "prepared_sha256": "21d3f11cd0403356179394a97f37b5e6fee174dc81b3c66f5c4b2c30ba8d4e71"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-TRIANGLE-HAUTS-SUPPORTS.md",
+      "source_sha256": "83adb315ac071129ef96fc515a758851663eb2ba327754233993cf0b25b9013b",
+      "changed": true,
+      "prepared_sha256": "fcc21d6bc1401511370d261b5f723567a8e0be0ae0fa2b77ad87d2c74da375a8",
+      "prior_selection_sha256": "83adb315ac071129ef96fc515a758851663eb2ba327754233993cf0b25b9013b",
+      "disposition": "Repair lost mathematical delimiters and operators, preserving the recorded bounds. Editorial review pending."
+    },
+    {
+      "path": "preuve/C13-ORDRE49-TRIANGLES-DE-COUPES.md",
+      "source_sha256": "89f24dfe672a6bff8e283d08d40f69c7cb3480c7c5e1f5dc0970b498551a06be",
+      "changed": false,
+      "prepared_sha256": "89f24dfe672a6bff8e283d08d40f69c7cb3480c7c5e1f5dc0970b498551a06be"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-TROIS-PENTAGONES-FENETRES.md",
+      "source_sha256": "a69283c0e689c7d2229fd99e9128d0f5631dc930b0361abd83a2a3fed1cee112",
+      "changed": false,
+      "prepared_sha256": "a69283c0e689c7d2229fd99e9128d0f5631dc930b0361abd83a2a3fed1cee112"
+    },
+    {
+      "path": "preuve/C13-ORDRE49-VOISINAGES-DISJOINTS.md",
+      "source_sha256": "1789750229f9deccf50204504d4ca186edbd1e9a52ad1280d751e5ca99b9f7b9",
+      "changed": false,
+      "prepared_sha256": "1789750229f9deccf50204504d4ca186edbd1e9a52ad1280d751e5ca99b9f7b9"
+    },
+    {
+      "path": "preuve/C13-ORDRES48-49-BUDGETS.md",
+      "source_sha256": "51c97cc39ccede43530ed7f6bcb3ea7370794fed59374a0c4c4966ba4a6e898d",
+      "changed": false,
+      "prepared_sha256": "51c97cc39ccede43530ed7f6bcb3ea7370794fed59374a0c4c4966ba4a6e898d"
+    },
+    {
+      "path": "preuve/C13-PENTAGONES-41-42-ET-CLIQUES.md",
+      "source_sha256": "899e308192894565747dcae564ef32a5ccd384b688bc57a6b9785659c18d3a2c",
+      "changed": false,
+      "prepared_sha256": "899e308192894565747dcae564ef32a5ccd384b688bc57a6b9785659c18d3a2c"
+    },
+    {
+      "path": "preuve/C13-PENTAGONES-ORDRE44.md",
+      "source_sha256": "960aec01e0c0c77594d51cea99fc1ecb6fe8961c2744491f985fe8f5e1fbb31f",
+      "changed": false,
+      "prepared_sha256": "960aec01e0c0c77594d51cea99fc1ecb6fe8961c2744491f985fe8f5e1fbb31f"
+    },
+    {
+      "path": "preuve/C13-PETITES-CLIQUES-ATTACHES-ET-COEUR.md",
+      "source_sha256": "0f8a8e47ea3487771a957e7e28b33f79fe90ad115964912e2c38e5b521fc3965",
+      "changed": false,
+      "prepared_sha256": "0f8a8e47ea3487771a957e7e28b33f79fe90ad115964912e2c38e5b521fc3965"
+    },
+    {
+      "path": "preuve/C13-PETITES-CLIQUES-OREILLES-LONGUES.md",
+      "source_sha256": "a438af63c34c7894e33fa5d69e4224d25277d114ef35d147facbd8f39f6a69fc",
+      "changed": true,
+      "prepared_sha256": "261d6147512b48ae6f713362e8acf1d03a00ede01a8b190fe718971d943ef640",
+      "disposition": "Make the external-path/full-ear convention explicit; inequalities unchanged"
+    },
+    {
+      "path": "preuve/C13-PETITES-CLIQUES-RETOURS-COUPLES.md",
+      "source_sha256": "36ba6e5488ebbda49ad6f36f74b1099a8076fdecbee59c833da345040fb3f79e",
+      "changed": false,
+      "prepared_sha256": "36ba6e5488ebbda49ad6f36f74b1099a8076fdecbee59c833da345040fb3f79e"
+    },
+    {
+      "path": "preuve/C13-W0-ALTERNATING.md",
+      "source_sha256": "8853bd7b8fb2a486966c5e3bb03aec57bfe1e747514399f2f8146aede426eb60",
+      "changed": false,
+      "prepared_sha256": "8853bd7b8fb2a486966c5e3bb03aec57bfe1e747514399f2f8146aede426eb60"
+    },
+    {
+      "path": "preuve/C13-W0-TWO-TYPES.md",
+      "source_sha256": "735c181a28aab8789fa78e100b8d87ffb20aa4dd4a1ea5dcc68203f4d58c6ace",
+      "changed": false,
+      "prepared_sha256": "735c181a28aab8789fa78e100b8d87ffb20aa4dd4a1ea5dcc68203f4d58c6ace"
+    },
+    {
+      "path": "preuve/IMPAIRS-BLOC2-GAINS-STRUCTURELS.md",
+      "source_sha256": "a3d90bdc4a2248e9dc4024f3b60e88b5c69ee2f24a899786c68af43031c93746",
+      "changed": true,
+      "prepared_sha256": "b547a7177298518bed93fa5f5d7674c624e6a99382a2996ef9c56c345f687a94",
+      "disposition": "Keep the C13 section verbatim; omit the unrelated C91 section and its unresolved historical link"
+    },
+    {
+      "path": "preuve/IMPAIRS-BORDS-RESTE-COURT-ET-ATTACHES.md",
+      "source_sha256": "cd18f4635c459734873d789cd50052edb79369a099579af24c7524f7cdf7af3a",
+      "changed": true,
+      "prepared_sha256": "c83e1185c530dac2a657edf71270497efd9e225a9df8547adf66c1a2a8f58319",
+      "disposition": "Keep the C13 section verbatim; omit the unrelated C91 section and its unresolved historical link"
+    },
+    {
+      "path": "preuve/c13-bloc36-temoins-cordes.json",
+      "source_sha256": "e35824613f3f1e25875e9ab808804c19764a4eb5932d6e1c0a6496496881877d",
+      "changed": false,
+      "prepared_sha256": "e35824613f3f1e25875e9ab808804c19764a4eb5932d6e1c0a6496496881877d"
+    },
+    {
+      "path": "preuve/certificat-c13-48-triangle-49-k5-retours.json",
+      "source_sha256": "4cc5ecafa3018d9b36f968d7184045465057eca4eac50adcbaad0f246621f25a",
+      "changed": false,
+      "prepared_sha256": "4cc5ecafa3018d9b36f968d7184045465057eca4eac50adcbaad0f246621f25a"
+    },
+    {
+      "path": "preuve/certificat-c13-bloc36.json",
+      "source_sha256": "28115cc220ff88752a7e6830e8a043db1bfc68133665ff31425d70dc4c698826",
+      "changed": true,
+      "prepared_sha256": "15b1d75d54e4334580ffb30ae1d001e1ec28b1ccf6acedc186bab72fe4b1edaf",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-coeurs-neuf-chemins.json",
+      "source_sha256": "218eb7cdb9ef6cfef4de2f9ab8ffac49f34bbf52733a23364e99445bcc9f5e90",
+      "changed": false,
+      "prepared_sha256": "218eb7cdb9ef6cfef4de2f9ab8ffac49f34bbf52733a23364e99445bcc9f5e90"
+    },
+    {
+      "path": "preuve/certificat-c13-couplage-trois-couleurs.json",
+      "source_sha256": "cbb256fc34716557b525338ab4ae201609d1f87e08abecd4d01ea9bebe7e0b20",
+      "changed": true,
+      "prepared_sha256": "aab99088cd2c4772a2ff566f79526a1af4fd4debae01e711bf5eca1e0d5e137d",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-dense-block.json",
+      "source_sha256": "9b3df05cc873f86aa6e7d9f3f4b71849cb30627358783180a3da6dfab683abff",
+      "changed": true,
+      "prepared_sha256": "d59dcd5cd6b9071769aeb22ef01ca501840acdb90611fe23b3dcf33f1ea09a31",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-fenetre-27-coupe2.json",
+      "source_sha256": "5676482bc904f19b4938c91dbe3e61707ae0862993de93c3c741ca734a409590",
+      "changed": false,
+      "prepared_sha256": "5676482bc904f19b4938c91dbe3e61707ae0862993de93c3c741ca734a409590"
+    },
+    {
+      "path": "preuve/certificat-c13-noyau-9-11.json",
+      "source_sha256": "db1162322e3b2fc3346415e10cce05c7e037ae0b1b8996667fa478c6ffe2611d",
+      "changed": true,
+      "prepared_sha256": "2c63eaf0d40e67f4a6f1b5dd896cfee231566665a0abf5ef9f3ddbf0c609e555",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-noyau-9-12.json",
+      "source_sha256": "8043d5dbc016443cabe0c0cedff83e16576536cda4348089f09cefdf2671f09b",
+      "changed": true,
+      "prepared_sha256": "d3d4dc08d3151fb62d6df74a2a7f5a04d2c17b8e66e1cfcf710584a75f07d1f1",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre37-39.json",
+      "source_sha256": "16f1f8cacd668b686d9330cb3b840f67b13344f0fe26d593f71cc2b7919f54ff",
+      "changed": true,
+      "prepared_sha256": "7d71edf9c99072950dbd5f572220c17ef392637bb216d2a34ee386d1e8626b6d",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre46-incidences-par-niveaux.json",
+      "source_sha256": "72fbf1f02b64676e76d549fe3c599de681f38e4b638bc6cb19a53b467664fbb6",
+      "changed": false,
+      "prepared_sha256": "72fbf1f02b64676e76d549fe3c599de681f38e4b638bc6cb19a53b467664fbb6"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre47-incidences-et-voisins.json",
+      "source_sha256": "186048d385239eceb056aeb2f74e090e10bcb07949fe5b4df0fbb42d0e7436b7",
+      "changed": false,
+      "prepared_sha256": "186048d385239eceb056aeb2f74e090e10bcb07949fe5b4df0fbb42d0e7436b7"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre47-petites-cliques-contacts-et-cordes.json",
+      "source_sha256": "567f24f3b544606ba0192035aa4a90ab3a71df01a3b1ccd574788020be24a889",
+      "changed": false,
+      "prepared_sha256": "567f24f3b544606ba0192035aa4a90ab3a71df01a3b1ccd574788020be24a889"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre47-retours-et-colonnes.json",
+      "source_sha256": "a566853b727feb6420e702952c4ab7ae09f2d8e95e490a12a9fa5cf861e72e94",
+      "changed": false,
+      "prepared_sha256": "a566853b727feb6420e702952c4ab7ae09f2d8e95e490a12a9fa5cf861e72e94"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre49-ancre-commune.json",
+      "source_sha256": "8a879d1ed5ebd8c1d3aec3d1bc220382d706e47e5d5480271e749d6634b8fdaa",
+      "changed": false,
+      "prepared_sha256": "8a879d1ed5ebd8c1d3aec3d1bc220382d706e47e5d5480271e749d6634b8fdaa"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre49-cordes-par-groupes.json",
+      "source_sha256": "0396ba2aa25a0014355868b46e4568333d84fbb4bdfbd59b980979a009afba3c",
+      "changed": false,
+      "prepared_sha256": "0396ba2aa25a0014355868b46e4568333d84fbb4bdfbd59b980979a009afba3c"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre49-marque-fixee.json",
+      "source_sha256": "82970978bbb6f7398531d2b2c0d8e99cd620c894025dddc9682ab18210d9daa8",
+      "changed": false,
+      "prepared_sha256": "82970978bbb6f7398531d2b2c0d8e99cd620c894025dddc9682ab18210d9daa8"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre49-triangle-cordes-jointes.json",
+      "source_sha256": "b1bbf09a8cebc5269da4ae8ffb22b717c0ad7f9f4f87602bb9fd2acc05cfe9c9",
+      "changed": false,
+      "prepared_sha256": "b1bbf09a8cebc5269da4ae8ffb22b717c0ad7f9f4f87602bb9fd2acc05cfe9c9"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre49-triangle-hauts-supports.json",
+      "source_sha256": "84d99b23333a86881add5bc9d4f4c92eeb6491cee282d2478870bfc78be302ed",
+      "changed": false,
+      "prepared_sha256": "84d99b23333a86881add5bc9d4f4c92eeb6491cee282d2478870bfc78be302ed"
+    },
+    {
+      "path": "preuve/certificat-c13-ordres48-49-budgets.json",
+      "source_sha256": "52de1b793b273e6864ae344011113e1056befcfad2f0b9c58065773cd16879fa",
+      "changed": false,
+      "prepared_sha256": "52de1b793b273e6864ae344011113e1056befcfad2f0b9c58065773cd16879fa"
+    },
+    {
+      "path": "preuve/certificat-c13-pontage36.json",
+      "source_sha256": "a3f57f36629559106fdbe8e66ec6477e236347e9bc3693968510b9dcdbbcee46",
+      "changed": true,
+      "prepared_sha256": "c4883888dce87721d4445703fd2cde78bb9c844540ea4d941ccfc0407c3f0ded",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/certificat-c13-trois-pentagones-fenetres.json",
+      "source_sha256": "da604c39d7ba61c7a7c45ae4b97cf350eac43c6b4f39b10f1699e2a97984debe",
+      "changed": false,
+      "prepared_sha256": "da604c39d7ba61c7a7c45ae4b97cf350eac43c6b4f39b10f1699e2a97984debe"
+    },
+    {
+      "path": "preuve/certificat-c13-w0.json",
+      "source_sha256": "4271080dba25bede3a29e153dbe3f9fb626e09565323a0c2784161aaca0c4845",
+      "changed": true,
+      "prepared_sha256": "95d09c1ebefd478d199b6bd7bb47d738d8c775004ee4cdfc0dba2a5db22f9d25",
+      "disposition": "Retain exact replay data and reported integer assignments; exclude private run metadata, receipts and internal symbolic-assembly records"
+    },
+    {
+      "path": "preuve/stable-attachments-certificate.json",
+      "source_sha256": "e5096aff33d8ec06d02b0625c61c7f2b4db8ed3a204a86ddd1ff83c3edcf6f4b",
+      "changed": false,
+      "prepared_sha256": "e5096aff33d8ec06d02b0625c61c7f2b4db8ed3a204a86ddd1ff83c3edcf6f4b"
+    },
+    {
+      "path": "preuve/verifier-c13-49-coupes-et-fenetres.py",
+      "source_sha256": "3dfe78e73d80e779942fcbc11d981a4488bdd91f59e44408e5803979c1f6b055",
+      "changed": false,
+      "prepared_sha256": "3dfe78e73d80e779942fcbc11d981a4488bdd91f59e44408e5803979c1f6b055"
+    },
+    {
+      "path": "preuve/verifier-c13-49-coupes-extremes.py",
+      "source_sha256": "faf46373060d0fd308e7cdcb243da8abaf96ef7c30c3490e7c1f38c256f3dd4a",
+      "changed": false,
+      "prepared_sha256": "faf46373060d0fd308e7cdcb243da8abaf96ef7c30c3490e7c1f38c256f3dd4a"
+    },
+    {
+      "path": "preuve/verifier-c13-49-coupes-intermediaires.py",
+      "source_sha256": "10230f0925308cded8143119a0ae5197f7ea6862ad5a4dddf102aec99407ea65",
+      "changed": false,
+      "prepared_sha256": "10230f0925308cded8143119a0ae5197f7ea6862ad5a4dddf102aec99407ea65"
+    },
+    {
+      "path": "preuve/verifier-c13-49-derniers-couples-intermediaires.py",
+      "source_sha256": "73ae6058075fd9652a04b625af9af381f875dd6b18a9339b95f9641c993c134c",
+      "changed": false,
+      "prepared_sha256": "73ae6058075fd9652a04b625af9af381f875dd6b18a9339b95f9641c993c134c"
+    },
+    {
+      "path": "preuve/verifier-c13-49-deux-pentagones-ancres.py",
+      "source_sha256": "badfa086539066c6462161c70c8a0b31ab34fcee7edc9ac611e5ee48e625ff0c",
+      "changed": false,
+      "prepared_sha256": "badfa086539066c6462161c70c8a0b31ab34fcee7edc9ac611e5ee48e625ff0c"
+    },
+    {
+      "path": "preuve/verifier-c13-49-fenetres-coupe-unique.py",
+      "source_sha256": "7e3db0d586f19e5c44338fe83221c41f4f3c3782cef72fb35c9c7bdd2c6bc1bd",
+      "changed": false,
+      "prepared_sha256": "7e3db0d586f19e5c44338fe83221c41f4f3c3782cef72fb35c9c7bdd2c6bc1bd"
+    },
+    {
+      "path": "preuve/verifier-c13-49-quatre-pentagones.py",
+      "source_sha256": "4368e43042d5deb44f00bfd6331caefcf02e28cab8a11bf52ee6d8702ceba505",
+      "changed": false,
+      "prepared_sha256": "4368e43042d5deb44f00bfd6331caefcf02e28cab8a11bf52ee6d8702ceba505"
+    },
+    {
+      "path": "preuve/verifier-c13-49-quatre-positions.py",
+      "source_sha256": "0f9bf895f1b50e142fc1f021db1afc5eba75df1e183861ca9bb87684ad23b3b8",
+      "changed": false,
+      "prepared_sha256": "0f9bf895f1b50e142fc1f021db1afc5eba75df1e183861ca9bb87684ad23b3b8"
+    },
+    {
+      "path": "preuve/verifier-c13-49-trois-pentagones-fenetres.py",
+      "source_sha256": "21b573bd5d9313aeb34277a709805fda6407f16c125b56e22bc8ec0e3767c93b",
+      "changed": false,
+      "prepared_sha256": "21b573bd5d9313aeb34277a709805fda6407f16c125b56e22bc8ec0e3767c93b"
+    },
+    {
+      "path": "preuve/verifier-c13-49-voisinages-disjoints.py",
+      "source_sha256": "7e9a5291af2a378e095457720d0e87cb5910a678f68bec5fa2a52a0aa4015a1a",
+      "changed": false,
+      "prepared_sha256": "7e9a5291af2a378e095457720d0e87cb5910a678f68bec5fa2a52a0aa4015a1a"
+    },
+    {
+      "path": "preuve/verifier-c13-7-5.py",
+      "source_sha256": "e9b666ccc46772d6cd28384668a7b44c7a3a37142cf2b83713e9c416d5528588",
+      "changed": false,
+      "prepared_sha256": "e9b666ccc46772d6cd28384668a7b44c7a3a37142cf2b83713e9c416d5528588"
+    },
+    {
+      "path": "preuve/verifier-c13-bloc36-pontage.py",
+      "source_sha256": "8a1b889c6a9ec85f42ae7a522d8c06dee3c6e367a37c59fe4ba623f2eabda30e",
+      "changed": false,
+      "prepared_sha256": "8a1b889c6a9ec85f42ae7a522d8c06dee3c6e367a37c59fe4ba623f2eabda30e"
+    },
+    {
+      "path": "preuve/verifier-c13-bloc36.py",
+      "source_sha256": "b20c9c9ff67b92ca9477c158ce7999a7ba561dacb7b5b866fe647ac64ed992d0",
+      "changed": false,
+      "prepared_sha256": "b20c9c9ff67b92ca9477c158ce7999a7ba561dacb7b5b866fe647ac64ed992d0"
+    },
+    {
+      "path": "preuve/verifier-c13-clique10-cycles.py",
+      "source_sha256": "78940cae0cf1b19e75c9ea77dad121abfe7083b512108d0ca7dae7b762055e8a",
+      "changed": false,
+      "prepared_sha256": "78940cae0cf1b19e75c9ea77dad121abfe7083b512108d0ca7dae7b762055e8a"
+    },
+    {
+      "path": "preuve/verifier-c13-clique11-pentagone.py",
+      "source_sha256": "072306d56da94cefc57db79a352533a78b9a87e4c49d72c5e5eb8b05d35c0125",
+      "changed": false,
+      "prepared_sha256": "072306d56da94cefc57db79a352533a78b9a87e4c49d72c5e5eb8b05d35c0125"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-coeur-sans-attaches.py",
+      "source_sha256": "5fdf36614ba718d5c21f9c9b15010613a719d59818399e68e562e49272e36f25",
+      "changed": false,
+      "prepared_sha256": "5fdf36614ba718d5c21f9c9b15010613a719d59818399e68e562e49272e36f25"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-coeur.py",
+      "source_sha256": "fd077d8f92970c7ac0cef51f07a928951f8670b544196a807a497a62e7fbf1d1",
+      "changed": false,
+      "prepared_sha256": "fd077d8f92970c7ac0cef51f07a928951f8670b544196a807a497a62e7fbf1d1"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-composantes-marquees.py",
+      "source_sha256": "e14c343e0fc8ce26077f998fbf54b9c10f4382bc57f1a3a4f11fabe1f57ee800",
+      "changed": false,
+      "prepared_sha256": "e14c343e0fc8ce26077f998fbf54b9c10f4382bc57f1a3a4f11fabe1f57ee800"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-derniere-coupe.py",
+      "source_sha256": "232d2948b009a248c668095036c0f3cd27f2acad1e3723da6912351ead39fbfb",
+      "changed": false,
+      "prepared_sha256": "232d2948b009a248c668095036c0f3cd27f2acad1e3723da6912351ead39fbfb"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-derniers-ordres.py",
+      "source_sha256": "9a8d7557fe9677ba1b08fe2ed7fa523d3ee01c020b04b8a20eaf771bf5d41b26",
+      "changed": false,
+      "prepared_sha256": "9a8d7557fe9677ba1b08fe2ed7fa523d3ee01c020b04b8a20eaf771bf5d41b26"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-excedent-attaches.py",
+      "source_sha256": "a9c79e55e4494d18a20c2617261e2293126b21f6e2983ecb68915afcea75a173",
+      "changed": false,
+      "prepared_sha256": "a9c79e55e4494d18a20c2617261e2293126b21f6e2983ecb68915afcea75a173"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-ordre45.py",
+      "source_sha256": "377af7f7799f6238314582adf2eca6aea07a6fe969586c14dbcac2210e3870b0",
+      "changed": false,
+      "prepared_sha256": "377af7f7799f6238314582adf2eca6aea07a6fe969586c14dbcac2210e3870b0"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-ordre46.py",
+      "source_sha256": "b8f762b5a5b867b8da2d6c01146bfa2bf69bf4c52a7ace39d3ec2139f92d9393",
+      "changed": false,
+      "prepared_sha256": "b8f762b5a5b867b8da2d6c01146bfa2bf69bf4c52a7ace39d3ec2139f92d9393"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-reste-prescrit.py",
+      "source_sha256": "3f2f41b94aea691dd886dc8da2f6a30e59d6ca1d092ced9b3e367f43c31f7887",
+      "changed": false,
+      "prepared_sha256": "3f2f41b94aea691dd886dc8da2f6a30e59d6ca1d092ced9b3e367f43c31f7887"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6-retours-reste.py",
+      "source_sha256": "1073aa20c64e927b03e13e07a5cb29a5833db067ece83f19bb89505849d31f5f",
+      "changed": false,
+      "prepared_sha256": "1073aa20c64e927b03e13e07a5cb29a5833db067ece83f19bb89505849d31f5f"
+    },
+    {
+      "path": "preuve/verifier-c13-clique6.py",
+      "source_sha256": "b024e099b0fc1f891fe8261e808dee31060a27a2ef2a49e5be30d75d50b413fd",
+      "changed": false,
+      "prepared_sha256": "b024e099b0fc1f891fe8261e808dee31060a27a2ef2a49e5be30d75d50b413fd"
+    },
+    {
+      "path": "preuve/verifier-c13-clique7.py",
+      "source_sha256": "a87e687f12e42e1c69e9e36aa537c91e71e08878baa7375ff5b2d343119ab90d",
+      "changed": false,
+      "prepared_sha256": "a87e687f12e42e1c69e9e36aa537c91e71e08878baa7375ff5b2d343119ab90d"
+    },
+    {
+      "path": "preuve/verifier-c13-clique8.py",
+      "source_sha256": "04deee9d53f8ef2ab18e3128a4553099a0a51d3f9decb6c3475095887686567a",
+      "changed": false,
+      "prepared_sha256": "04deee9d53f8ef2ab18e3128a4553099a0a51d3f9decb6c3475095887686567a"
+    },
+    {
+      "path": "preuve/verifier-c13-clique9.py",
+      "source_sha256": "da6448f7022c056adc0829b2cbb50aa0625eaa9ef3d1e1425eda1a6c4aa069b4",
+      "changed": false,
+      "prepared_sha256": "da6448f7022c056adc0829b2cbb50aa0625eaa9ef3d1e1425eda1a6c4aa069b4"
+    },
+    {
+      "path": "preuve/verifier-c13-coupe43-clique9.py",
+      "source_sha256": "1855a106d3fcc3b5469d94473df91266dc96658e11e8b8ae268ffe6bb08737dc",
+      "changed": false,
+      "prepared_sha256": "1855a106d3fcc3b5469d94473df91266dc96658e11e8b8ae268ffe6bb08737dc"
+    },
+    {
+      "path": "preuve/verifier-c13-dense-block.py",
+      "source_sha256": "b8d23953f9f119d4985254f7955415f80b15f657fabb61fed9d500b9cf3885b2",
+      "changed": false,
+      "prepared_sha256": "b8d23953f9f119d4985254f7955415f80b15f657fabb61fed9d500b9cf3885b2"
+    },
+    {
+      "path": "preuve/verifier-c13-k3-ordre45-coeur-et-ancres.py",
+      "source_sha256": "45e8039e754e8a2523d10d64f4fbd7d39658391226eb1b1b6eb1d46bf5a6af0e",
+      "changed": false,
+      "prepared_sha256": "45e8039e754e8a2523d10d64f4fbd7d39658391226eb1b1b6eb1d46bf5a6af0e"
+    },
+    {
+      "path": "preuve/verifier-c13-k3-ordre45-cordes-fixees.py",
+      "source_sha256": "4a57a48c3a387018cda2d88d78a458bba2607c2effae7baf558dc3b85fb4d5b7",
+      "changed": false,
+      "prepared_sha256": "4a57a48c3a387018cda2d88d78a458bba2607c2effae7baf558dc3b85fb4d5b7"
+    },
+    {
+      "path": "preuve/verifier-c13-k3-ordre45-marques-et-turan.py",
+      "source_sha256": "8634363ea3dcbbfda8148e101e95fe6734baf50ab5b01b7b4ab203895b532531",
+      "changed": false,
+      "prepared_sha256": "8634363ea3dcbbfda8148e101e95fe6734baf50ab5b01b7b4ab203895b532531"
+    },
+    {
+      "path": "preuve/verifier-c13-k3-ordre45-routes-et-voisinages.py",
+      "source_sha256": "620441645cdc8a72fa5e41f8c943510479ee3e17683193381deb824910f6cc48",
+      "changed": false,
+      "prepared_sha256": "620441645cdc8a72fa5e41f8c943510479ee3e17683193381deb824910f6cc48"
+    },
+    {
+      "path": "preuve/verifier-c13-k4-ordre45-trois-composantes.py",
+      "source_sha256": "71540223d9d2ca1308adea6aa264223e4618412697f8c186356a61c960f4570e",
+      "changed": false,
+      "prepared_sha256": "71540223d9d2ca1308adea6aa264223e4618412697f8c186356a61c960f4570e"
+    },
+    {
+      "path": "preuve/verifier-c13-k5-43-colonnes.py",
+      "source_sha256": "89bc065744320dfd12ed1b8e20b1a0cfffa9a018b15c07bbcdb3d4aec1a2b872",
+      "changed": false,
+      "prepared_sha256": "89bc065744320dfd12ed1b8e20b1a0cfffa9a018b15c07bbcdb3d4aec1a2b872"
+    },
+    {
+      "path": "preuve/verifier-c13-k5-ordre45-coeur-vide.py",
+      "source_sha256": "184c4b2cbfc8f26b4909caf5a0e524564685e181efea7d0341cf68a9c3e676cf",
+      "changed": false,
+      "prepared_sha256": "184c4b2cbfc8f26b4909caf5a0e524564685e181efea7d0341cf68a9c3e676cf"
+    },
+    {
+      "path": "preuve/verifier-c13-mailles3-5.py",
+      "source_sha256": "db77e5315288e0fc5fad44f8ef54bfc8d8494ef75b8c23f20a5b6ec6942141d4",
+      "changed": false,
+      "prepared_sha256": "db77e5315288e0fc5fad44f8ef54bfc8d8494ef75b8c23f20a5b6ec6942141d4"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre37-39.py",
+      "source_sha256": "86f71992438023f087d66bc8ac5418d61115515a75beace99d2a3348ba5f54bb",
+      "changed": false,
+      "prepared_sha256": "86f71992438023f087d66bc8ac5418d61115515a75beace99d2a3348ba5f54bb"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre44-ancrages-communs.py",
+      "source_sha256": "ed7539316e6f870dca98821c3ebcd71c4d2259b16e5b34b9a79821fd61d809b7",
+      "changed": false,
+      "prepared_sha256": "ed7539316e6f870dca98821c3ebcd71c4d2259b16e5b34b9a79821fd61d809b7"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre44-chemins.py",
+      "source_sha256": "61e0ac95bec4ec5141c5789d66b5512e47a90c6c82397a023860b2d9665955d2",
+      "changed": false,
+      "prepared_sha256": "61e0ac95bec4ec5141c5789d66b5512e47a90c6c82397a023860b2d9665955d2"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre44-incidences-et-colonnes.py",
+      "source_sha256": "6388091407e165ace0150bc0d89b90f8cb8f3367b480e78301d2e623f627c5c3",
+      "changed": false,
+      "prepared_sha256": "6388091407e165ace0150bc0d89b90f8cb8f3367b480e78301d2e623f627c5c3"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre45-ancrages-communs.py",
+      "source_sha256": "8727127585b1a0d51cf3f759ec5fa7fe55bbb23353ecc79dde1e7fbc670dec6b",
+      "changed": false,
+      "prepared_sha256": "8727127585b1a0d51cf3f759ec5fa7fe55bbb23353ecc79dde1e7fbc670dec6b"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre45-coupes.py",
+      "source_sha256": "3ad1d0977a2b638f4c8a80af1225e535e557f587b9f2d144b2b5eb12b3101f89",
+      "changed": false,
+      "prepared_sha256": "3ad1d0977a2b638f4c8a80af1225e535e557f587b9f2d144b2b5eb12b3101f89"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-cliques4-et5.py",
+      "source_sha256": "7479517bee459a27ca477ea86b59c95dc4d059eed14f638545b9cee5c95f8894",
+      "changed": false,
+      "prepared_sha256": "7479517bee459a27ca477ea86b59c95dc4d059eed14f638545b9cee5c95f8894"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-coupe-coeur-vide.py",
+      "source_sha256": "98456f8ece569ad963274c9c890edd141ece591a8fe6ce5d7643c92461a043d7",
+      "changed": false,
+      "prepared_sha256": "98456f8ece569ad963274c9c890edd141ece591a8fe6ce5d7643c92461a043d7"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-couplage.py",
+      "source_sha256": "c729f5a536ec225052280348554cb16c9da91bd333d8280be2b287a6b89d947d",
+      "changed": false,
+      "prepared_sha256": "c729f5a536ec225052280348554cb16c9da91bd333d8280be2b287a6b89d947d"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-incidences-par-niveaux.py",
+      "source_sha256": "82a86f151739d7d247c5011068cf85f69741d2fcc900a166641532aad0cc359c",
+      "changed": false,
+      "prepared_sha256": "82a86f151739d7d247c5011068cf85f69741d2fcc900a166641532aad0cc359c"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-motifs-ancrages-fixes.py",
+      "source_sha256": "eeec08741e87091e48b866985b30a0c45e64971271040a4afbe0b518705dafb1",
+      "changed": false,
+      "prepared_sha256": "eeec08741e87091e48b866985b30a0c45e64971271040a4afbe0b518705dafb1"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-retours-vers-marques.py",
+      "source_sha256": "f911c608ef44807e5c333f06bf201e5f62a467261f5a489e293deb1128c2b86a",
+      "changed": false,
+      "prepared_sha256": "f911c608ef44807e5c333f06bf201e5f62a467261f5a489e293deb1128c2b86a"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre46-routes-et-ancres.py",
+      "source_sha256": "a056df7b6dc56099ebf6b3d2250ef74776e726de95bd2dd94524431cf76b84c3",
+      "changed": false,
+      "prepared_sha256": "a056df7b6dc56099ebf6b3d2250ef74776e726de95bd2dd94524431cf76b84c3"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre47-couplage.py",
+      "source_sha256": "e639d77260eeb86b71e37ca3aef2510ac3d1a92568b096eebe4d6252c6e080fb",
+      "changed": false,
+      "prepared_sha256": "e639d77260eeb86b71e37ca3aef2510ac3d1a92568b096eebe4d6252c6e080fb"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre47-incidences-et-voisins.py",
+      "source_sha256": "1439634409519621f4ed102ce984587e79c020c5d660335de498220046532ea3",
+      "changed": false,
+      "prepared_sha256": "1439634409519621f4ed102ce984587e79c020c5d660335de498220046532ea3"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre47-retours-et-colonnes.py",
+      "source_sha256": "83ddaada531e7303fc3cd763ea30caf26b42dc846abcd6db377bf801eaa5b18b",
+      "changed": false,
+      "prepared_sha256": "83ddaada531e7303fc3cd763ea30caf26b42dc846abcd6db377bf801eaa5b18b"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre48-chemins-prescrits.py",
+      "source_sha256": "f0e8eaf1280845c3a8772bcc41f1b2e936cdb8b44823899917373f557ea87a61",
+      "changed": false,
+      "prepared_sha256": "f0e8eaf1280845c3a8772bcc41f1b2e936cdb8b44823899917373f557ea87a61"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre48-couplage.py",
+      "source_sha256": "99d3d02a73847dd9f68a7731a22fd3a66113d20f1958e9053653c6f1b07e0361",
+      "changed": false,
+      "prepared_sha256": "99d3d02a73847dd9f68a7731a22fd3a66113d20f1958e9053653c6f1b07e0361"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre48-deux-pentagones.py",
+      "source_sha256": "9c8d27547742aeeaf037a5b21b6b6a00b2d2eeaf69203a04f044cf73084b0e11",
+      "changed": false,
+      "prepared_sha256": "9c8d27547742aeeaf037a5b21b6b6a00b2d2eeaf69203a04f044cf73084b0e11"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre48-suites.py",
+      "source_sha256": "b35472137a6b994212f14d87126debd8f564c2b1d8c5d7f810e25360ff999e31",
+      "changed": false,
+      "prepared_sha256": "b35472137a6b994212f14d87126debd8f564c2b1d8c5d7f810e25360ff999e31"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre48-triplets.py",
+      "source_sha256": "0fcbc7a6f04c47dbf33455c0ef00439c57500eaa2f61ea968f7a6ab46a9a0fcb",
+      "changed": false,
+      "prepared_sha256": "0fcbc7a6f04c47dbf33455c0ef00439c57500eaa2f61ea968f7a6ab46a9a0fcb"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-ancre-commune.py",
+      "source_sha256": "434b1a8eeed2e3a71b19cac84e67b31142f13c772e13b15c1988c016ae09b29f",
+      "changed": false,
+      "prepared_sha256": "434b1a8eeed2e3a71b19cac84e67b31142f13c772e13b15c1988c016ae09b29f"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-chemins.py",
+      "source_sha256": "65f923cbc716b2423ba265846d40d28eb129e7bf325b4380f7b1554ab36075ca",
+      "changed": false,
+      "prepared_sha256": "65f923cbc716b2423ba265846d40d28eb129e7bf325b4380f7b1554ab36075ca"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-cordes-jointes.py",
+      "source_sha256": "01a577fcdb74964c72090eb27ab6614976e470ed002b934fdc04cbdb5dc9e96d",
+      "changed": false,
+      "prepared_sha256": "01a577fcdb74964c72090eb27ab6614976e470ed002b934fdc04cbdb5dc9e96d"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-cordes-par-groupes.py",
+      "source_sha256": "2fc828b9aa4781b5c2b8ea4543df1d391949489d35b1136058d2ec9176732056",
+      "changed": false,
+      "prepared_sha256": "2fc828b9aa4781b5c2b8ea4543df1d391949489d35b1136058d2ec9176732056"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-coupes-mixtes.py",
+      "source_sha256": "cbb6edcf1c7423170572ce521149c803e49716a08b3b357b17c72c3f445b060f",
+      "changed": false,
+      "prepared_sha256": "cbb6edcf1c7423170572ce521149c803e49716a08b3b357b17c72c3f445b060f"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-marque-fixee.py",
+      "source_sha256": "98fd8f3feffcfcd89a10e52d8b6b9c7fc868121461c24328aff0be8876ebd293",
+      "changed": false,
+      "prepared_sha256": "98fd8f3feffcfcd89a10e52d8b6b9c7fc868121461c24328aff0be8876ebd293"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-triangle-supports.py",
+      "source_sha256": "acbcd22c05060b70ece6a502a49349b7a4a48534b7c111c41233ad16db308a31",
+      "changed": false,
+      "prepared_sha256": "acbcd22c05060b70ece6a502a49349b7a4a48534b7c111c41233ad16db308a31"
+    },
+    {
+      "path": "preuve/verifier-c13-ordre49-triangles-de-coupes.py",
+      "source_sha256": "b12af4162ed80f0aa0ba1e2893cc704ba4f40b0d83ebce47c5916f0774326e85",
+      "changed": false,
+      "prepared_sha256": "b12af4162ed80f0aa0ba1e2893cc704ba4f40b0d83ebce47c5916f0774326e85"
+    },
+    {
+      "path": "preuve/verifier-c13-ordres48-49-budgets.py",
+      "source_sha256": "3bd94484ec1d370db8e61ae9dc5f1c9419f65df988a6fe150dcf74fe409c1918",
+      "changed": false,
+      "prepared_sha256": "3bd94484ec1d370db8e61ae9dc5f1c9419f65df988a6fe150dcf74fe409c1918"
+    },
+    {
+      "path": "preuve/verifier-c13-pentagones44.py",
+      "source_sha256": "9b6f90b121279e9576f7f43e7e3481f90d4344f15052f160333ea2d70d243836",
+      "changed": false,
+      "prepared_sha256": "9b6f90b121279e9576f7f43e7e3481f90d4344f15052f160333ea2d70d243836"
+    },
+    {
+      "path": "preuve/verifier-c13-petites-cliques-attaches-et-coeur.py",
+      "source_sha256": "94e3a7c90c4250e1cee4ee5f181add2a5619f48b4385e6ba2cc8758b1d2c0185",
+      "changed": false,
+      "prepared_sha256": "94e3a7c90c4250e1cee4ee5f181add2a5619f48b4385e6ba2cc8758b1d2c0185"
+    },
+    {
+      "path": "preuve/verifier-c13-petites-cliques-contacts-et-cordes.py",
+      "source_sha256": "2b584b8a5f76dcfa86bdba3fda7d2c196644cd8e4811db7f4746d4dca352b9eb",
+      "changed": false,
+      "prepared_sha256": "2b584b8a5f76dcfa86bdba3fda7d2c196644cd8e4811db7f4746d4dca352b9eb"
+    },
+    {
+      "path": "preuve/verifier-c13-petites-cliques-oreilles-longues.py",
+      "source_sha256": "f98bbe80345361b6cab0db970eacd7fedfffc1152c4e65f91580c86ee594ab63",
+      "changed": false,
+      "prepared_sha256": "f98bbe80345361b6cab0db970eacd7fedfffc1152c4e65f91580c86ee594ab63"
+    },
+    {
+      "path": "preuve/verifier-c13-petites-cliques-retours-couples.py",
+      "source_sha256": "060b7829c6b6a857714d03ea93cfd677912ca2402fe9030e054a302b0c6496b7",
+      "changed": false,
+      "prepared_sha256": "060b7829c6b6a857714d03ea93cfd677912ca2402fe9030e054a302b0c6496b7"
+    },
+    {
+      "path": "preuve/verifier-c13-retours-et-composantes.py",
+      "source_sha256": "0f10f8f5bd6af127ecc1b92ee58a60eae99a3336c1dc2535ef17e59ed3088d6f",
+      "changed": false,
+      "prepared_sha256": "0f10f8f5bd6af127ecc1b92ee58a60eae99a3336c1dc2535ef17e59ed3088d6f"
+    },
+    {
+      "path": "preuve/verifier-c13-w0.py",
+      "source_sha256": "53eb358c056a03dbaf3e753de3c2006ceb25947985965b5e628adebc9da5a60b",
+      "changed": false,
+      "prepared_sha256": "53eb358c056a03dbaf3e753de3c2006ceb25947985965b5e628adebc9da5a60b"
+    },
+    {
+      "path": "preuve/verify-stable-attachments.py",
+      "source_sha256": "96bfa05d7a688a9406653cb8177a89707e37cab9a679bbadb4b74203476d3d13",
+      "changed": false,
+      "prepared_sha256": "96bfa05d7a688a9406653cb8177a89707e37cab9a679bbadb4b74203476d3d13"
+    },
+    {
+      "path": "PREUVE.md",
+      "source_sha256": "f722e8c2b58ac804c0db655952e3546286edc0e5da51c9bf3493cc81797bd0ce",
+      "changed": true,
+      "prepared_sha256": "ca7b2581bb93a80df39b83358f860b04b990496788574077d7d9cc5dde227b84"
+    },
+    {
+      "path": "DERNIERS-PROFILS.md",
+      "source_sha256": "a55a59fee754a405ce4fd2efadd4b5f807c78fb7cb505a298f8de8af7a2ff638",
+      "changed": false,
+      "prepared_sha256": "a55a59fee754a405ce4fd2efadd4b5f807c78fb7cb505a298f8de8af7a2ff638"
+    },
+    {
+      "path": "certificat.py",
+      "source_sha256": "528ac63a84bd7cd1d2da41a69ba5765a76456949d9029382b5c90ff6fdef7c84",
+      "changed": false,
+      "prepared_sha256": "528ac63a84bd7cd1d2da41a69ba5765a76456949d9029382b5c90ff6fdef7c84"
+    },
+    {
+      "path": "certificat-exact.json",
+      "source_sha256": "777698aec9606b54306ebfc64006c1ed5747c325d1b73464d52d53074b44aba3",
+      "changed": false,
+      "prepared_sha256": "777698aec9606b54306ebfc64006c1ed5747c325d1b73464d52d53074b44aba3"
+    }
+  ],
+  "audit_source_sha256": "dbc268912c8c051fa5ab0228667ddcae37f4aa0ee969fb2f1390d8bd95dda3a1",
+  "private_receipts_and_internal_technology_included": false,
+  "editorial_changes": [
+    "PREUVE.md: distinguish exterior path length p from full ear length p+2",
+    "AUDIT.md: retain scientific coverage and exclude private assembly-receipt commentary",
+    "Select C13 sections only in two mixed C91/C13 notes",
+    "Replace an unresolved historical C9 background link by an explicit plain-text reference",
+    "Clarify p versus p+2 in the long-path note",
+    "Project eight certificates to mathematical replay data; private run/receipt metadata excluded",
+    "s2: correct one missing backslash in a spacing command; retain the mathematical inequalities",
+    "s2: add bounded initial-reduction reviews EN/FR and independent exact checks",
+    "Bilingual technical note and revised navigation. Administrative selection labels removed. Numerical replay data unchanged."
+  ],
+  "full_written_proof_audit_complete": false,
+  "external_peer_review": false,
+  "mathematical_projections": [
+    {
+      "path": "preuve/certificat-c13-bloc36.json",
+      "retained_mathematical_fields": [
+        "replay"
+      ],
+      "replay_values_unchanged": true,
+      "source_sha256": "28115cc220ff88752a7e6830e8a043db1bfc68133665ff31425d70dc4c698826",
+      "prepared_sha256": "15b1d75d54e4334580ffb30ae1d001e1ec28b1ccf6acedc186bab72fe4b1edaf"
+    },
+    {
+      "path": "preuve/certificat-c13-couplage-trois-couleurs.json",
+      "retained_mathematical_fields": [],
+      "replay_values_unchanged": true,
+      "source_sha256": "cbb256fc34716557b525338ab4ae201609d1f87e08abecd4d01ea9bebe7e0b20",
+      "prepared_sha256": "aab99088cd2c4772a2ff566f79526a1af4fd4debae01e711bf5eca1e0d5e137d"
+    },
+    {
+      "path": "preuve/certificat-c13-dense-block.json",
+      "retained_mathematical_fields": [
+        "replay"
+      ],
+      "replay_values_unchanged": true,
+      "source_sha256": "9b3df05cc873f86aa6e7d9f3f4b71849cb30627358783180a3da6dfab683abff",
+      "prepared_sha256": "d59dcd5cd6b9071769aeb22ef01ca501840acdb90611fe23b3dcf33f1ea09a31"
+    },
+    {
+      "path": "preuve/certificat-c13-noyau-9-11.json",
+      "retained_mathematical_fields": [],
+      "replay_values_unchanged": true,
+      "source_sha256": "db1162322e3b2fc3346415e10cce05c7e037ae0b1b8996667fa478c6ffe2611d",
+      "prepared_sha256": "2c63eaf0d40e67f4a6f1b5dd896cfee231566665a0abf5ef9f3ddbf0c609e555"
+    },
+    {
+      "path": "preuve/certificat-c13-noyau-9-12.json",
+      "retained_mathematical_fields": [],
+      "replay_values_unchanged": true,
+      "source_sha256": "8043d5dbc016443cabe0c0cedff83e16576536cda4348089f09cefdf2671f09b",
+      "prepared_sha256": "d3d4dc08d3151fb62d6df74a2a7f5a04d2c17b8e66e1cfcf710584a75f07d1f1"
+    },
+    {
+      "path": "preuve/certificat-c13-ordre37-39.json",
+      "retained_mathematical_fields": [
+        "replay"
+      ],
+      "replay_values_unchanged": true,
+      "source_sha256": "16f1f8cacd668b686d9330cb3b840f67b13344f0fe26d593f71cc2b7919f54ff",
+      "prepared_sha256": "7d71edf9c99072950dbd5f572220c17ef392637bb216d2a34ee386d1e8626b6d"
+    },
+    {
+      "path": "preuve/certificat-c13-pontage36.json",
+      "retained_mathematical_fields": [
+        "replay"
+      ],
+      "replay_values_unchanged": true,
+      "source_sha256": "a3f57f36629559106fdbe8e66ec6477e236347e9bc3693968510b9dcdbbcee46",
+      "prepared_sha256": "c4883888dce87721d4445703fd2cde78bb9c844540ea4d941ccfc0407c3f0ded"
+    },
+    {
+      "path": "preuve/certificat-c13-w0.json",
+      "retained_mathematical_fields": [
+        "replay",
+        "two_types_replay"
+      ],
+      "replay_values_unchanged": true,
+      "source_sha256": "4271080dba25bede3a29e153dbe3f9fb626e09565323a0c2784161aaca0c4845",
+      "prepared_sha256": "95d09c1ebefd478d199b6bd7bb47d738d8c775004ee4cdfc0dba2a5db22f9d25"
+    }
+  ],
+  "bounded_review": {
+    "scope": "Initial stability/block/core/prescribed-path reductions only",
+    "status": "INTERNAL_REVIEW_RECORDED",
+    "programs_preserved": 77,
+    "full_graph_proof_audit_complete": false
+  },
+  "review_additions": [
+    "review/INITIAL-REDUCTIONS.md",
+    "fr/REDUCTIONS-INITIALES.md",
+    "review/check_initial_reductions.py",
+    "review/initial-reductions-reference.json"
+  ],
+  "local_editorial_changes": [
+    "preuve/C13-CLIQUE6-RETOURS-DANS-LE-RESTE.md",
+    "preuve/C13-ORDRE49-ANCRE-COMMUNE.md",
+    "preuve/C13-ORDRE49-MARQUE-FIXEE.md",
+    "preuve/C13-ORDRE49-TRIANGLE-HAUTS-SUPPORTS.md"
+  ]
+}

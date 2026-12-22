@@ -1,0 +1,137 @@
+{
+  "kernel_7_plus_10": {
+    "degree_count_rows_by_W_size": {
+      "0": {
+        "excluded": 0,
+        "not_excluded": 44
+      },
+      "1": {
+        "excluded": 0,
+        "not_excluded": 121
+      },
+      "10": {
+        "excluded": 0,
+        "not_excluded": 1100
+      },
+      "11": {
+        "excluded": 0,
+        "not_excluded": 1210
+      },
+      "12": {
+        "excluded": 247,
+        "not_excluded": 1060
+      },
+      "13": {
+        "excluded": 420,
+        "not_excluded": 955
+      },
+      "14": {
+        "excluded": 495,
+        "not_excluded": 900
+      },
+      "15": {
+        "excluded": 445,
+        "not_excluded": 900
+      },
+      "16": {
+        "excluded": 315,
+        "not_excluded": 960
+      },
+      "17": {
+        "excluded": 1065,
+        "not_excluded": 120
+      },
+      "2": {
+        "excluded": 0,
+        "not_excluded": 220
+      },
+      "3": {
+        "excluded": 0,
+        "not_excluded": 330
+      },
+      "4": {
+        "excluded": 0,
+        "not_excluded": 440
+      },
+      "5": {
+        "excluded": 0,
+        "not_excluded": 550
+      },
+      "6": {
+        "excluded": 0,
+        "not_excluded": 660
+      },
+      "7": {
+        "excluded": 0,
+        "not_excluded": 770
+      },
+      "8": {
+        "excluded": 0,
+        "not_excluded": 880
+      },
+      "9": {
+        "excluded": 0,
+        "not_excluded": 990
+      }
+    },
+    "status": "PARTIAL_FILTER",
+    "witness": {
+      "P_blue_supports": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          10
+        ]
+      ],
+      "W_blue_supports": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          11
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          3
+        ]
+      ],
+      "first_W_degree_threshold_with_twelve_vertices": 4,
+      "four_vertex_choices_without_blue_insertion_forest": 10626,
+      "max_red_degree_of_P_into_A": 4,
+      "scope": "ATTACHMENT_PROJECTION_ONLY"
+    }
+  },
+  "kernel_7_plus_9": {
+    "count_checks": {
+      "independent_W_and_P2": 27,
+      "independent_W_and_one_vertex_of_P2": 1
+    },
+    "status": "EXCLUDED"
+  },
+  "red_path_profiles_by_intersection_of_endpoint_blue_pairs": {
+    "0": 10626,
+    "1": 10626,
+    "2": 10626
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable17-sparse.v1",
+  "special_vertex": {
+    "A_forest_extensions_by_blue_degree_of_q": {
+      "6": 1155,
+      "7": 1155
+    },
+    "B_two_insertion_checks_by_blue_degree_of_q": {
+      "8": 36,
+      "9": 36
+    }
+  }
+}

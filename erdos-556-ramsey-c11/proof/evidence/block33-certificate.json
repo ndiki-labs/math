@@ -1,0 +1,228 @@
+{
+  "bipartite_transition_profiles": [
+    {
+      "defect_cap": 10,
+      "edge_cap_without_a_two_attachment_vertex": 260,
+      "edge_disjoint_path_families": [
+        {
+          "parts": [
+            14,
+            14
+          ],
+          "paths_per_pair": {
+            "5": 13,
+            "6": 14,
+            "7": 13,
+            "8": 14,
+            "9": 13
+          }
+        }
+      ],
+      "edge_floor": 186,
+      "order": 28,
+      "parts": [
+        14,
+        14
+      ]
+    },
+    {
+      "defect_cap": 9,
+      "edge_cap_without_a_two_attachment_vertex": 259,
+      "edge_disjoint_path_families": [
+        {
+          "parts": [
+            13,
+            15
+          ],
+          "paths_per_pair": {
+            "5": 12,
+            "6": 15,
+            "7": 12,
+            "8": 15,
+            "9": 12
+          }
+        },
+        {
+          "parts": [
+            15,
+            13
+          ],
+          "paths_per_pair": {
+            "5": 12,
+            "6": 13,
+            "7": 12,
+            "8": 13,
+            "9": 12
+          }
+        }
+      ],
+      "edge_floor": 186,
+      "order": 28,
+      "parts": [
+        15,
+        13
+      ]
+    },
+    {
+      "defect_cap": 6,
+      "edge_cap_without_a_two_attachment_vertex": 256,
+      "edge_disjoint_path_families": [
+        {
+          "parts": [
+            12,
+            16
+          ],
+          "paths_per_pair": {
+            "5": 11,
+            "6": 16,
+            "7": 11,
+            "8": 16,
+            "9": 11
+          }
+        },
+        {
+          "parts": [
+            16,
+            12
+          ],
+          "paths_per_pair": {
+            "5": 11,
+            "6": 12,
+            "7": 11,
+            "8": 12,
+            "9": 11
+          }
+        }
+      ],
+      "edge_floor": 186,
+      "order": 28,
+      "parts": [
+        16,
+        12
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 3,
+      "defect_cap": 14,
+      "delete_if_degree_at_most": 4,
+      "edge_floor": 196,
+      "edge_floor_after_deletion": 192,
+      "good_vertices_per_side_floor": 11,
+      "minimum_degree_for_all_prescribed_paths": 5,
+      "order": 29,
+      "parts": [
+        15,
+        14
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 3,
+      "defect_cap": 12,
+      "delete_if_degree_at_most": 4,
+      "edge_floor": 196,
+      "edge_floor_after_deletion": 192,
+      "good_vertices_per_side_floor": 10,
+      "minimum_degree_for_all_prescribed_paths": 5,
+      "order": 29,
+      "parts": [
+        16,
+        13
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 4,
+      "defect_cap": 19,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 206,
+      "edge_floor_after_deletion": 201,
+      "good_vertices_per_side_floor": 11,
+      "minimum_degree_for_all_prescribed_paths": 6,
+      "order": 30,
+      "parts": [
+        15,
+        15
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 4,
+      "defect_cap": 18,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 206,
+      "edge_floor_after_deletion": 201,
+      "good_vertices_per_side_floor": 10,
+      "minimum_degree_for_all_prescribed_paths": 6,
+      "order": 30,
+      "parts": [
+        16,
+        14
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 6,
+      "defect_cap": 24,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 216,
+      "edge_floor_after_deletion": 209,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_all_prescribed_paths": 8,
+      "order": 31,
+      "parts": [
+        16,
+        15
+      ]
+    },
+    {
+      "bad_vertices_per_side_cap": 7,
+      "defect_cap": 29,
+      "delete_if_degree_at_most": 8,
+      "edge_floor": 227,
+      "edge_floor_after_deletion": 219,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_all_prescribed_paths": 9,
+      "order": 32,
+      "parts": [
+        16,
+        16
+      ]
+    }
+  ],
+  "excluded_largest_block_order": 33,
+  "order_28_edge_cap_in_residual_case": 260,
+  "peeling": [
+    [
+      33,
+      238
+    ],
+    [
+      32,
+      227
+    ],
+    [
+      31,
+      216
+    ],
+    [
+      30,
+      206
+    ],
+    [
+      29,
+      196
+    ],
+    [
+      28,
+      186
+    ]
+  ],
+  "remaining_largest_block_orders": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "schema_version": "episteme.research.erdos-556-c11-block33.v1"
+}

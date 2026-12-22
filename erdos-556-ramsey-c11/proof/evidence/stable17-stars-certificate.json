@@ -1,0 +1,73 @@
+{
+  "blue_star_cut": {
+    "budgets": [
+      {
+        "P": 7,
+        "W": 17,
+        "blue_clique_if_red_edge": 16,
+        "min_P0": 6,
+        "red_independent_if_no_red_edge": 23
+      },
+      {
+        "P": 8,
+        "W": 16,
+        "blue_clique_if_red_edge": 15,
+        "min_P0": 7,
+        "red_independent_if_no_red_edge": 23
+      },
+      {
+        "P": 9,
+        "W": 15,
+        "blue_clique_if_red_edge": 14,
+        "min_P0": 8,
+        "red_independent_if_no_red_edge": 23
+      },
+      {
+        "P": 10,
+        "W": 14,
+        "blue_clique_if_red_edge": 13,
+        "min_P0": 9,
+        "red_independent_if_no_red_edge": 23
+      }
+    ],
+    "intersecting_triples_checked": 6
+  },
+  "conclusion": "COMMON_BLUE_PROFILES_EXCLUDED",
+  "kernels": {
+    "7+10": {
+      "blue_degree_cap_of_W_into_A": 4,
+      "green_endpoints": {
+        "attachment_pairs_checked": 245,
+        "distinct_green_endpoint_checks": 231,
+        "min_green_neighbours": 2
+      },
+      "green_paths": {
+        "endpoint_paths_checked": 2520,
+        "labelled_cut_defects_checked": 120
+      },
+      "red_detour": {
+        "min_common_red_neighbours": 6,
+        "neighbourhood_pairs_checked": 1035,
+        "representatives_needed": 4
+      }
+    },
+    "7+9": {
+      "blue_degree_cap_of_W_into_A": 3,
+      "green_endpoints": {
+        "attachment_pairs_checked": 245,
+        "distinct_green_endpoint_checks": 231,
+        "min_green_neighbours": 3
+      },
+      "green_paths": {
+        "endpoint_paths_checked": 21,
+        "labelled_cut_defects_checked": 1
+      },
+      "red_detour": {
+        "min_common_red_neighbours": 5,
+        "neighbourhood_pairs_checked": 666,
+        "representatives_needed": 4
+      }
+    }
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable17-stars.v1"
+}

@@ -1,0 +1,54 @@
+{
+  "author": "Christian Hissibini",
+  "affiliation": "NDIKI Labs",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "3e654429e3a912ab4ded2fae40d10180e2c575eb0df18b1c0f7e8c15c0be20a6"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "sha256": "ffbab03f1fa67f06977e31fb96036f25139376cd5af0a4abdff88ced4aae595c"
+    },
+    {
+      "path": "MANUSCRIPT.pdf",
+      "sha256": "c47685c10e6a7dbe3723c748f58539354beb5551f89dd9cff39e05adcf9408d0"
+    },
+    {
+      "path": "MANUSCRIPT.tex",
+      "sha256": "eb508d28ae9fa4995c83ebca740851ddf531f353f42c8557d7c63da934d9aaec"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ba33a0ddee9447e76383fb4e58db3178e8452acbf65a53bdb3e08477c6179c34"
+    },
+    {
+      "path": "RESULT.json",
+      "sha256": "b6cab0895bab48c5a1c34413c4202f18b4b69a37d2bf7dad67e0d077f4122aab"
+    },
+    {
+      "path": "SOURCES.json",
+      "sha256": "94b5a3e256d2bc9db12c862fae47b2321747f10fe7901f7bcaa3924ccf3b43a8"
+    },
+    {
+      "path": "check_arithmetic.py",
+      "sha256": "d8710dfeab2b110be76b8b66ab24905e9c8718d453b4b75b005a1f08509ed92f"
+    },
+    {
+      "path": "fr/MANUSCRIT.pdf",
+      "sha256": "9b724d33647d3113ab555cc68853a82953c38d16e4259d111d3a04262c35f9f9"
+    },
+    {
+      "path": "fr/MANUSCRIT.tex",
+      "sha256": "85d5b142d857ab1ad85f740bb383e351d770b80947f2e3cd68f52818dbf7a1d7"
+    },
+    {
+      "path": "fr/README.md",
+      "sha256": "ee47e1461dde4dfa0302090fe9a72d1902e9dfd4e78b1286d89a7e9aced44738"
+    }
+  ]
+}

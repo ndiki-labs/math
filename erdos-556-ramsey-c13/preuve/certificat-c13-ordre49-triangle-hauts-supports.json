@@ -1,0 +1,121 @@
+{
+  "authored_by": "EPISTEME",
+  "order": 49,
+  "clique": 3,
+  "floor": 392,
+  "excluded": [
+    {
+      "length": 11,
+      "marked": 3,
+      "initial_ceiling": 505,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 4,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 5,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 6,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 7,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 8,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 9,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 10,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 11,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 12,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 13,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 14,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 15,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 16,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 17,
+      "initial_ceiling": 504,
+      "ceiling": 391
+    },
+    {
+      "length": 11,
+      "marked": 18,
+      "initial_ceiling": 504,
+      "ceiling": 390
+    }
+  ],
+  "residual": [
+    {
+      "length": 11,
+      "marked": 0,
+      "initial_ceiling": 508
+    },
+    {
+      "length": 11,
+      "marked": 1,
+      "initial_ceiling": 507
+    },
+    {
+      "length": 11,
+      "marked": 2,
+      "initial_ceiling": 506
+    }
+  ]
+}

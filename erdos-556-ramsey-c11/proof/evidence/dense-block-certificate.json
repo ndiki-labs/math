@@ -1,0 +1,399 @@
+{
+  "block_thresholds": {
+    "density_threshold": 274,
+    "edge_cap_if_largest_block_at_most_30": 273,
+    "rows": [
+      {
+        "edge_cap_if_odd_girth_at_least_13": 130,
+        "min_circumference": 18,
+        "min_edges": 228,
+        "order": 31
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 141,
+        "min_circumference": 18,
+        "min_edges": 229,
+        "order": 32
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 153,
+        "min_circumference": 18,
+        "min_edges": 238,
+        "order": 33
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 165,
+        "min_circumference": 18,
+        "min_edges": 246,
+        "order": 34
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 178,
+        "min_circumference": 18,
+        "min_edges": 253,
+        "order": 35
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 191,
+        "min_circumference": 18,
+        "min_edges": 259,
+        "order": 36
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 205,
+        "min_circumference": 18,
+        "min_edges": 264,
+        "order": 37
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 219,
+        "min_circumference": 16,
+        "min_edges": 268,
+        "order": 38
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 234,
+        "min_circumference": 16,
+        "min_edges": 271,
+        "order": 39
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 249,
+        "min_circumference": 16,
+        "min_edges": 273,
+        "order": 40
+      },
+      {
+        "edge_cap_if_odd_girth_at_least_13": 265,
+        "min_circumference": 16,
+        "min_edges": 274,
+        "order": 41
+      }
+    ]
+  },
+  "exact_witnesses": {
+    "T11_at_28": 156,
+    "T11_order_28_obstruction": {
+      "edges": 172,
+      "independence_number": 14,
+      "order": 28
+    },
+    "rich_core_sharpness": {
+      "edges": 273,
+      "independence_number": 16,
+      "order": 41
+    },
+    "short_circumference_cap_at_20": 91
+  },
+  "monochromatic_implication_status": "OPEN",
+  "order_32_bipartite_transitions": [
+    {
+      "missing_edges_at_most": 22,
+      "opposite_end_edge_disjoint_paths_each_length": 14,
+      "order": 31,
+      "parts": [
+        16,
+        15
+      ]
+    },
+    {
+      "missing_edges_at_most": 17,
+      "opposite_end_edge_disjoint_paths_each_length": 14,
+      "order": 30,
+      "parts": [
+        15,
+        15
+      ]
+    },
+    {
+      "missing_edges_at_most": 16,
+      "opposite_end_edge_disjoint_paths_each_length": 13,
+      "order": 30,
+      "parts": [
+        16,
+        14
+      ]
+    },
+    {
+      "missing_edges_at_most": 12,
+      "opposite_end_edge_disjoint_paths_each_length": 13,
+      "order": 29,
+      "parts": [
+        15,
+        14
+      ]
+    },
+    {
+      "missing_edges_at_most": 10,
+      "opposite_end_edge_disjoint_paths_each_length": 12,
+      "order": 29,
+      "parts": [
+        16,
+        13
+      ]
+    }
+  ],
+  "peeling": {
+    "32": [
+      [
+        32,
+        229
+      ],
+      [
+        31,
+        218
+      ],
+      [
+        30,
+        208
+      ],
+      [
+        29,
+        198
+      ]
+    ],
+    "33": [
+      [
+        33,
+        238
+      ],
+      [
+        32,
+        227
+      ],
+      [
+        31,
+        216
+      ],
+      [
+        30,
+        206
+      ],
+      [
+        29,
+        196
+      ],
+      [
+        28,
+        186
+      ]
+    ],
+    "34": [
+      [
+        34,
+        246
+      ],
+      [
+        33,
+        235
+      ],
+      [
+        32,
+        224
+      ],
+      [
+        31,
+        213
+      ],
+      [
+        30,
+        203
+      ],
+      [
+        29,
+        193
+      ],
+      [
+        28,
+        183
+      ],
+      [
+        27,
+        174
+      ]
+    ],
+    "35": [
+      [
+        35,
+        253
+      ],
+      [
+        34,
+        241
+      ],
+      [
+        33,
+        230
+      ],
+      [
+        32,
+        219
+      ],
+      [
+        31,
+        208
+      ],
+      [
+        30,
+        198
+      ],
+      [
+        29,
+        188
+      ],
+      [
+        28,
+        178
+      ],
+      [
+        27,
+        169
+      ],
+      [
+        26,
+        160
+      ]
+    ],
+    "36": [
+      [
+        36,
+        259
+      ],
+      [
+        35,
+        247
+      ],
+      [
+        34,
+        235
+      ],
+      [
+        33,
+        224
+      ],
+      [
+        32,
+        213
+      ],
+      [
+        31,
+        202
+      ],
+      [
+        30,
+        192
+      ],
+      [
+        29,
+        182
+      ],
+      [
+        28,
+        172
+      ],
+      [
+        27,
+        163
+      ],
+      [
+        26,
+        154
+      ],
+      [
+        25,
+        145
+      ],
+      [
+        24,
+        137
+      ]
+    ],
+    "37": [
+      [
+        37,
+        264
+      ],
+      [
+        36,
+        252
+      ],
+      [
+        35,
+        240
+      ],
+      [
+        34,
+        228
+      ],
+      [
+        33,
+        217
+      ],
+      [
+        32,
+        206
+      ],
+      [
+        31,
+        195
+      ],
+      [
+        30,
+        185
+      ],
+      [
+        29,
+        175
+      ],
+      [
+        28,
+        165
+      ],
+      [
+        27,
+        156
+      ],
+      [
+        26,
+        147
+      ],
+      [
+        25,
+        138
+      ],
+      [
+        24,
+        130
+      ],
+      [
+        23,
+        122
+      ],
+      [
+        22,
+        114
+      ]
+    ]
+  },
+  "remaining_largest_block_orders": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "rich_core_caps": {
+    "15_plus_14_with_unattached_vertices": [
+      270,
+      272,
+      273
+    ],
+    "dominating_core_profiles": 38038,
+    "max_edges": 273
+  },
+  "schema_version": "episteme.research.erdos-556-c11-dense-block.v1"
+}

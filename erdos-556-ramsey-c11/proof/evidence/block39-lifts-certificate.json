@@ -1,0 +1,460 @@
+{
+  "H_15_11_4_exterior_pair_path": [
+    "i1",
+    "a1",
+    "i3",
+    "a2",
+    "c1",
+    "c2",
+    "a3",
+    "i4",
+    "a4",
+    "i2"
+  ],
+  "H_15_11_5_Hall_limits": [
+    {
+      "endpoints": "I-I",
+      "intervals_requiring_connectors": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "minimum_cross_defects_for_Hall_failure": [
+        8,
+        7,
+        12
+      ]
+    },
+    {
+      "endpoints": "I-I",
+      "intervals_requiring_connectors": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "minimum_cross_defects_for_Hall_failure": [
+        8,
+        7,
+        12
+      ]
+    },
+    {
+      "endpoints": "I-I",
+      "intervals_requiring_connectors": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "minimum_cross_defects_for_Hall_failure": [
+        8,
+        7,
+        12
+      ]
+    },
+    {
+      "endpoints": "I-I",
+      "intervals_requiring_connectors": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "minimum_cross_defects_for_Hall_failure": [
+        8,
+        7,
+        12
+      ]
+    },
+    {
+      "endpoints": "A-I",
+      "intervals_requiring_connectors": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "minimum_cross_defects_for_Hall_failure": [
+        9,
+        8,
+        14,
+        12
+      ]
+    }
+  ],
+  "block_order": 39,
+  "reattachment_scenarios": [
+    {
+      "H_15_11_5_maximum_cross_defects": 0,
+      "degree_floor_15": 4,
+      "edge_counts_17_16_15": [
+        62,
+        56,
+        51
+      ],
+      "excluded_circumferences": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "excluded_spanning_models": [
+        "H_15_11_4",
+        "H_15_11_5"
+      ],
+      "minimum_degrees_16_17": [
+        5,
+        6
+      ],
+      "possible_reattachment_incidence": [
+        {
+          "attachments_to_H15": 10,
+          "xy": 1
+        }
+      ]
+    },
+    {
+      "H_15_11_5_maximum_cross_defects": 5,
+      "degree_floor_15": 4,
+      "edge_counts_17_16_15": [
+        62,
+        57,
+        52
+      ],
+      "excluded_circumferences": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "excluded_spanning_models": [
+        "H_15_11_4",
+        "H_15_11_5"
+      ],
+      "minimum_degrees_16_17": [
+        5,
+        5
+      ],
+      "possible_reattachment_incidence": [
+        {
+          "attachments_to_H15": 10,
+          "xy": 0
+        },
+        {
+          "attachments_to_H15": 9,
+          "xy": 1
+        }
+      ]
+    },
+    {
+      "H_15_11_5_maximum_cross_defects": 7,
+      "degree_floor_15": 3,
+      "edge_counts_17_16_15": [
+        62,
+        57,
+        53
+      ],
+      "excluded_circumferences": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "excluded_spanning_models": [
+        "H_15_11_4",
+        "H_15_11_5"
+      ],
+      "minimum_degrees_16_17": [
+        4,
+        5
+      ],
+      "possible_reattachment_incidence": [
+        {
+          "attachments_to_H15": 8,
+          "xy": 1
+        }
+      ]
+    },
+    {
+      "H_15_11_5_maximum_cross_defects": 0,
+      "degree_floor_15": 4,
+      "edge_counts_17_16_15": [
+        63,
+        57,
+        52
+      ],
+      "excluded_circumferences": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "excluded_spanning_models": [
+        "H_15_11_4",
+        "H_15_11_5"
+      ],
+      "minimum_degrees_16_17": [
+        5,
+        6
+      ],
+      "possible_reattachment_incidence": [
+        {
+          "attachments_to_H15": 10,
+          "xy": 1
+        }
+      ]
+    }
+  ],
+  "residual": {
+    "circumference": 10,
+    "edges": [
+      51,
+      52,
+      53
+    ],
+    "order": 15,
+    "remaining_edge_count_triples_at_17_16_15": [
+      [
+        62,
+        56,
+        51
+      ],
+      [
+        62,
+        57,
+        52
+      ],
+      [
+        62,
+        57,
+        53
+      ],
+      [
+        63,
+        57,
+        52
+      ]
+    ],
+    "saturated_six_core_empty": true,
+    "status": "OPEN"
+  },
+  "saturated_nonempty_six_core_edge_caps": {
+    "7": 53,
+    "8": 49,
+    "9": 48
+  },
+  "saturated_nonempty_six_core_enumeration": {
+    "final_supergraphs": [
+      {
+        "adjacency_masks": [
+          126,
+          125,
+          123,
+          32375,
+          32751,
+          32735,
+          32703,
+          112,
+          112,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "edges": 51,
+        "exterior_neighbourhood_union_mask": 120
+      },
+      {
+        "adjacency_masks": [
+          126,
+          125,
+          123,
+          32631,
+          32495,
+          32735,
+          32703,
+          112,
+          104,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "edges": 51,
+        "exterior_neighbourhood_union_mask": 120
+      },
+      {
+        "adjacency_masks": [
+          126,
+          125,
+          123,
+          32631,
+          32623,
+          32735,
+          32703,
+          96,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "edges": 51,
+        "exterior_neighbourhood_union_mask": 120
+      },
+      {
+        "adjacency_masks": [
+          126,
+          125,
+          123,
+          32631,
+          32751,
+          32735,
+          32703,
+          112,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "edges": 52,
+        "exterior_neighbourhood_union_mask": 120
+      },
+      {
+        "adjacency_masks": [
+          126,
+          125,
+          123,
+          32759,
+          32751,
+          32735,
+          32703,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "edges": 53,
+        "exterior_neighbourhood_union_mask": 120
+      }
+    ],
+    "levels": [
+      {
+        "order": 8,
+        "states_with_marked_core": 3
+      },
+      {
+        "order": 9,
+        "states_with_marked_core": 31
+      },
+      {
+        "order": 10,
+        "states_with_marked_core": 724
+      },
+      {
+        "order": 11,
+        "states_with_marked_core": 5
+      },
+      {
+        "order": 12,
+        "states_with_marked_core": 5
+      },
+      {
+        "order": 13,
+        "states_with_marked_core": 5
+      },
+      {
+        "order": 14,
+        "states_with_marked_core": 5
+      },
+      {
+        "order": 15,
+        "states_with_marked_core": 5
+      }
+    ]
+  },
+  "schema_version": "episteme.research.erdos-556.c11-block39-lifts.v1",
+  "short_model_edge_caps": {
+    "10": {
+      "2": 42,
+      "4": 51
+    },
+    "11": {
+      "2": 48,
+      "3": 49,
+      "4": 53,
+      "5": 60
+    }
+  }
+}

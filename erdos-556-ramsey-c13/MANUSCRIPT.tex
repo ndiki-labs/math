@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=22mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle},pdflang={en-GB}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\begin{center}
+{\Large\bfseries Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle\par}
+\medskip
+Christian Hissibini \quad $\cdot$ \quad NDIKI Labs\\[3pt]
+{\small Technical supplement · 12 December 2026 · Not peer reviewed}
+\end{center}
+\section*{A colouring on 48 vertices}
+The materials document the argument for $R_3(C_{13})=49$. A monochromatic cycle must have 13 distinct vertices. Chords are allowed.
+
+Label each vertex $(i,j,t)$ with $i,j\in\{0,1\}$ and $1\le t\le12$. Colour an edge blue if the first coordinates differ, green if only the second of the first two coordinates differs, and red otherwise. Blue and green are bipartite, while red is the union of four disjoint copies of $K_{12}$. No colour contains $C_{13}$, so $R_3(C_{13})\ge49$.
+\section*{Reading the upper-bound argument}
+The French proof in \texttt{PREUVE.md} starts with an avoiding colouring of $K_{49}$. Its first reduction bounds the independence number of each colour by 20. The densest colour has at least $\binom{49}{2}/3=392$ edges. The block calculation gives at most 378 edges if every block has order at most 35. At least one block therefore has order between 36 and 49.
+
+The case map in \texttt{AUDIT.md} links the block, odd-girth and clique arguments. At order 49 the final calculation starts from 127 triangle profiles, 35 profiles for $K_4$ and 9 for $K_5$. In \texttt{DERNIERS-PROFILS.md}, an exterior path of $p$ edges gives a complete ear of $p+2$ edges after the two attachments. In particular, $p=11$ gives an ear of length 13.
+\section*{Reproduction and scope}
+Use Python 3.10 or later with assertions enabled. From the extracted directory run
+\begin{verbatim}
+python3 -B review/check_initial_reductions.py
+python3 -B verify.py --terminal-profiles
+\end{verbatim}
+These programs check selected initial reductions, the numerical bounds and the final profiles against recorded data. The graph implications require separate review. This supplement makes no claim of end-to-end Lean certification.
+\section*{Research methodology and tool disclosure}
+Under the author’s direction, Episteme supported the mathematical investigation. Episteme-R coordinated the work. OpenAI Codex relayed the author’s instructions and assisted with drafting and translation. External language models held no epistemic authority in the proof. The author takes responsibility for this note and its conclusions.
+
+\par\smallskip{\footnotesize\copyright~2026 Christian Hissibini \quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} \quad $\cdot$ \quad Code MIT}
+\end{document}

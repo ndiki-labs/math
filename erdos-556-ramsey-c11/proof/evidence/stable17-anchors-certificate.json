@@ -1,0 +1,91 @@
+{
+  "blue_path_checks": {
+    "common_quadruplet_endpoint_pairs": 21,
+    "common_triplet_and_special_vertex_checks": 168
+  },
+  "green_cut_checks_by_length": {
+    "8": 189,
+    "9": 203
+  },
+  "hall_and_budgets": {
+    "hall_set_sizes": {
+      "green_length_eight_via_B": [
+        4,
+        8,
+        8,
+        4
+      ],
+      "red_between_the_anchors_via_B": [
+        2,
+        5,
+        5,
+        5,
+        2
+      ],
+      "red_length_six_via_B": [
+        5,
+        5,
+        5
+      ],
+      "red_length_ten_from_P_exception": [
+        2,
+        5,
+        5,
+        5,
+        5
+      ],
+      "three_distinct_U_vertices_in_collision": [
+        2,
+        2,
+        3
+      ]
+    },
+    "lower_bounds_on_Z_by_size_of_H": {
+      "0": 15,
+      "1": 14,
+      "2": 15,
+      "3": 14,
+      "4": 13,
+      "5": 15,
+      "6": 14,
+      "7": 13
+    },
+    "surviving_sizes_of_P_and_W": [
+      [
+        7,
+        17
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        14
+      ]
+    ]
+  },
+  "red_cycles_on_five_low_vertices_by_U_size_and_number_of_missing_U_vertices": {
+    "3": {
+      "0": 56,
+      "1": 105,
+      "2": 120,
+      "3": 100,
+      "4": 60,
+      "5": 21
+    },
+    "4": {
+      "0": 21,
+      "1": 60,
+      "2": 100,
+      "3": 120,
+      "4": 105,
+      "5": 56
+    }
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable17-anchors.v1"
+}

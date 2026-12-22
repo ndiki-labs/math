@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=27mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\fi
+\usepackage{amsmath,booktabs,tabularx}
+\usepackage[unicode,hidelinks]{hyperref}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{2pt plus 0.5pt}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+
+\renewcommand{\abstractname}{Résumé}
+\renewcommand{\refname}{Références}
+\newtheorem{theorem}{Théorème}
+\hypersetup{
+    pdftitle={Cycles pairs dans les graphes sans triangle à la densité de Ramsey},
+    pdfauthor={Christian Hissibini},
+    pdfsubject={Manuscrit de travail pour revue mathématique},
+    pdflang={fr-CA},
+    pdfdisplaydoctitle=true
+}
+\title{\bfseries Cycles pairs dans les graphes sans triangle à la densité de Ramsey}
+\author{Christian Hissibini\\[2pt]\small NDIKI Labs}
+\date{12 décembre 2026 · Révision du 22 décembre 2026\\\small Prépublication -- non évaluée par les pairs\\\small Version 1.0.0\\\small\copyright~2026 Christian Hissibini. Sous licence \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\hypersetup{pdflang={fr},pdfsubject={Preprint 1.0.0; not peer reviewed}}
+\renewcommand{\abstractname}{Résumé}
+\renewcommand{\refname}{Références}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Pour tout entier $k\ge2$, un graphe sans triangle d'ordre $8k-3$ qui
+possède au moins le tiers des arêtes du graphe complet contient un
+cycle de longueur $2k$. Nous comptons les quadrilatères par leurs
+arêtes et par leurs paires de sommets opposés. Une borne de chemins
+dans les graphes bipartis contrôle le premier comptage, y compris pour
+les petits degrés. Une minoration affine commune à deux expressions
+quadratiques de degré donne la contradiction. Il en résulte que toute
+couleur qui atteint le tiers des arêtes dans un contre-exemple tricolore
+au cas pair du problème d'Erdős nº 556 contient un triangle.
+\end{abstract}
+\section{Énoncé et conséquence}
+\begin{theorem}\label{thm:main}
+Soit $k\ge2$ un entier et soit $G$ un graphe simple fini sans triangle
+d'ordre $N=8k-3$. Si $e(G)\ge\lceil\binom N2/3\rceil$, alors $G$
+contient un $C_{2k}$.
+\end{theorem}
+On note $C_m$ un cycle sur $m$ sommets distincts. Les cordes sont
+autorisées. Le problème d'Erdős nº 556 demande si
+$R_3(C_m)\le4m-3$ pour tout $m\ge4$, où $R_3(C_m)$ est le plus petit
+ordre pour lequel tout 3-coloriage du graphe complet contient un
+$C_m$ monochromatique~\cite{erdos}. Le théorème~\ref{thm:main}
+impose une restriction à tout contre-exemple pour $m=2k$. Au moins
+une couleur possède le tiers des arêtes et toute couleur qui atteint
+ce seuil contient un triangle.
+\section{Deux comptages des quadrilatères}
+Posons $c=k-2$ et supposons d'abord $c\ge1$. Dans un graphe sans triangle
+et sans $C_{2c+4}$, notons $n$ son ordre, $e$ son nombre d'arêtes,
+$d(v)$ le degré de $v$, $Q=\binom n2$, $S=\sum_v\binom{d(v)}2$ et $q_4$
+le nombre de quadrilatères, comptés sans orientation ni sommet de départ.
+Pour une arête $uv$, les ensembles $A=N(u)\setminus\{v\}$ et
+$B=N(v)\setminus\{u\}$ sont des stables disjoints. Le biparti entre eux
+évite les chemins sur $2c+2$ sommets. Un tel chemin a ses extrémités
+dans des parts opposées et donne un $C_{2c+4}$ en ajoutant $uv$ et les
+deux arêtes reliant les extrémités à $u$ et $v$.
+
+Pour des parts de tailles $a\le b$, le théorème de Gyárfás, Rousseau
+et Schelp~\cite[théorème~1 et tableau~III]{grs} majore le nombre
+d'arêtes par $ab$ si $a\le c$, par $cb$ si $c\le a\le2c$, et par
+$c(a+b-2c)$ si $a\ge2c$. Dans tous les cas, avec $x_+=\max(x,0)$,
+\begin{equation}\label{eq:local}
+ e(A,B)\le c(a+b-2c)+c(2c-a)_++c(2c-b)_+.
+\end{equation}
+En effet, si $a\le2c$, la première correction porte le membre de
+droite à au moins $cb$. Un quadrilatère contribue une fois pour
+chacune de ses quatre arêtes. En sommant~\eqref{eq:local} et en
+utilisant $\sum_{uv\in E(G)}(d(u)+d(v)-2)=2S$, on obtient
+\begin{equation}\label{eq:upper}
+ 4q_4\le2c(S-ce)+c\sum_v d(v)(2c+1-d(v))_+.
+\end{equation}
+Pour chaque paire non adjacente, notons $j$ son nombre de voisins communs.
+L'absence de triangle donne $\sum j=S$ et chaque quadrilatère contribue
+à deux paires opposées dans $\sum\binom j2=2q_4$. Pour $r$ réel, en posant
+$T=(r+1/2)^2/2$, on a $\binom j2-rj+T=(j-r-1/2)^2/2\ge0$. Ainsi
+\begin{equation}\label{eq:lower}
+ 2q_4\ge rS-T(Q-e).
+\end{equation}
+
+\section{Une minoration commune aux deux plages de degrés}
+Supposons $c\ge4$, prenons $n=N=8c+13$ et $r=4c/3$. Les inégalités
+\eqref{eq:upper} et \eqref{eq:lower} donnent
+\[
+ \sum_v F(d(v))+(T+c^2)e\le TQ,\qquad
+ F(d)=(r-c)\binom d2-\frac c2 d(2c+1-d)_+.
+\]
+Posons $\lambda=c^2+c/3$ et $J=\tfrac32c(c+1/2)^2$. Les identités
+suivantes donnent $F(d)\ge\lambda d-J$ pour tout degré:
+\[
+ F(d)-\lambda d+J=
+ \begin{cases}
+ \dfrac{2c}{3}\left(d-\dfrac32(c+1/2)\right)^2,& d\le2c+1,\\[4pt]
+ \dfrac c6\left(d-3(c+1/2)\right)^2,& d\ge2c+1.
+ \end{cases}
+\]
+En sommant sur les sommets et en utilisant $\sum_v d(v)=2e$,
+on obtient $(2\lambda+T+c^2)e\le TQ+JN$. Le coefficient de $e$ est
+positif. En utilisant $e\ge Q/3$, on obtient
+\[
+ (c^2+2\lambda-2T)(N-1)\le6J.
+\]
+Posons $t=c-4$. La différence entre les deux membres, multipliée par
+$36$, vaut
+\[
+ 28c^3+12c^2-441c-108
+ =112+999t+348t^2+28t^3>0.
+\]
+La contradiction établit le résultat pour $k\ge6$ à l'ordre initial,
+sans hypothèse de degré minimal.
+
+\section{Les quatre premières valeurs}
+Pour $k=2$, on a $N=13$ et $e\ge26$. Si $q_4=0$, chaque paire non
+adjacente a au plus un voisin commun, d'où $S\le78-e$. Par
+Cauchy--Schwarz, $S\ge2e^2/13-e$. Il faudrait donc $2e^2\le1014$,
+alors que $2e^2\ge1352$.
+
+Pour $k=3,4,5$, supprimons les sommets de degré au plus $2c$ tant
+que possible. Si ce retrait vide le graphe, arrêtons-nous à l'étape
+où il reste $4c$ sommets. L'inégalité de Mantel donne au plus $4c^2$
+arêtes à cette étape. Le graphe initial avait donc au plus
+$2c(N-4c)+4c^2=12c^2+26c$ arêtes. Le seuil initial $N(N-1)/6$ dépasse
+ce plafond de $(78+22c-4c^2)/3>0$ pour $c=1,2,3$. On retrouve l'inégalité
+de Mantel en sommant $d(u)+d(v)\le n$ sur les arêtes d'un graphe sans
+triangle, puis en combinant $\sum_v d(v)^2\le ne$ et
+$4e^2/n\le\sum_v d(v)^2$.
+
+Sinon, le graphe restant a un ordre $n$ dans $[4c+2,N]$, puisque les
+voisinages disjoints des extrémités d'une arête ont chacun au
+moins $2c+1$ sommets. Il a au moins $M(n)/3$ arêtes, avec
+$M(n)=6cn-16c^2+22c+78>0$. Le terme de correction de~\eqref{eq:upper}
+s'annule. Pour tout entier $j\ge0$, on a
+$\binom j2\ge(c+2)j-B_0$ avec $B_0=\binom{c+3}2$, car la différence vaut
+$(j-c-2)(j-c-3)/2$. Cette borne dans le second comptage donne
+$2S+(B_0+c^2)e\le B_0Q$. En utilisant $S\ge2e^2/n-e$ et $e\ge M(n)/3$,
+on obtient $P_c(n)\le0$, où
+\[
+ P_c(n)=16M(n)^2+6((c+2)(c+3)+2c^2-4)nM(n)
+       -9(c+2)(c+3)n^2(n-1).
+\]
+Or $P_c(n)>0$ sur tout l'intervalle. Avec $L=4c+2$ et $h=N-L$,
+ses coefficients de Bernstein de degré trois sont $P_c(L)$,
+$P_c(L)+hP'_c(L)/3$, $P_c(N)-hP'_c(N)/3$ et $P_c(N)$. Le tableau donne
+leurs valeurs entières. La base de Bernstein est non négative sur
+l'intervalle et sa somme vaut un.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$c$&Premier&Deuxième&Troisième&Quatrième\\
+\midrule
+1&254160&364320&406980&17640\\
+2&601264&986736&1229252&94192\\
+3&1259496&2233224&3006990&295704\\
+\bottomrule
+\end{tabular}
+\end{center}
+Cette dernière contradiction achève le théorème~\ref{thm:main}.
+
+\section{Reproductibilité et revue}
+Les déductions de graphe sont écrites dans les sections précédentes. Depuis la racine du dossier de cet article, exécuter \begin{quote}\small\ttfamily python3 -B verify.py\end{quote} Ce contrôle utilise uniquement la bibliothèque standard de Python et recalcule les identités polynomiales et le tableau de Bernstein. Ces calculs vérifient uniquement l’algèbre. Cette prépublication ne contient pas de preuve Lean. La revue externe du manuscrit reste en attente.
+
+\clearpage
+\section*{Méthodologie de recherche et déclaration des outils}
+Episteme a soutenu l’exploration structurée de la preuve sous la direction de l’auteur. Episteme-R a coordonné les réductions. Les contrôles déterministes portent sur les calculs finis explicités dans les pièces de preuve. La justification mathématique repose sur les déductions écrites et les contrôles dont la portée est précisée dans les sections de reproduction. OpenAI Codex a servi d’interface en langage naturel pour transmettre les instructions de l’auteur à Episteme et a contribué à la rédaction, à la traduction et à la préparation éditoriale. D’autres modèles de langage ont fourni des retours informels sur des stratégies intermédiaires. Les modèles de langage externes n’avaient aucune autorité épistémique dans la preuve. L’auteur assume la responsabilité du manuscrit et de ses conclusions.
+
+\appendix
+\section{Énoncé formel}
+Écrivons $[N]=\{0,\ldots,N-1\}$. Pour tout $k\ge2$, soit
+$E\subseteq\binom{[8k-3]}2$. Supposons $3|E|\ge\binom{8k-3}{2}$ et
+que trois sommets distincts n'ont jamais leurs trois paires dans $E$.
+Il existe une application injective $v:\{0,\ldots,2k-1\}\to[8k-3]$
+telle que $\{v(i),v((i+1)\bmod 2k)\}\in E$ pour tout indice $i$.
+\begin{thebibliography}{2}
+\bibitem{erdos} T. F. Bloom, \emph{Erdős Problems}, nº~556.
+\href{https://www.erdosproblems.com/556}{Énoncé du problème}.
+\bibitem{grs} A. Gyárfás, C. C. Rousseau et R. H. Schelp,
+\emph{An extremal problem for paths in bipartite graphs}.
+J. Graph Theory \textbf{8} (1984), 83--95.
+\doi{10.1002/jgt.3190080109}.
+\end{thebibliography}
+\end{document}

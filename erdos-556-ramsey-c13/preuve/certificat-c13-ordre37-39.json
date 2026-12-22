@@ -1,0 +1,57 @@
+{
+  "authored_by": "EPISTEME",
+  "source_sha256": "16f1f8cacd668b686d9330cb3b840f67b13344f0fe26d593f71cc2b7919f54ff",
+  "replay": {
+    "bipartite_class_capacities": [
+      7,
+      7,
+      7,
+      5
+    ],
+    "bipartite_reserve": [
+      8,
+      9,
+      10
+    ],
+    "exterior_max": 67,
+    "exterior_without_order12_max": 59,
+    "good_per_side_after_endpoints": 11,
+    "nonbipartite_equality": 325,
+    "remainder_edges_min": 308,
+    "split_profiles": [
+      {
+        "degree_min": 4,
+        "missing_max": 12,
+        "sides": [
+          16,
+          20
+        ]
+      },
+      {
+        "degree_min": 2,
+        "missing_max": 15,
+        "sides": [
+          17,
+          19
+        ]
+      },
+      {
+        "degree_min": 2,
+        "missing_max": 16,
+        "sides": [
+          18,
+          18
+        ]
+      }
+    ]
+  },
+  "reported_integer_assignments": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "graph_implication_validated_by_this_projection": false
+}

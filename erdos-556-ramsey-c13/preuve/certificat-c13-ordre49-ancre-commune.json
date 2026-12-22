@@ -1,0 +1,21 @@
+{
+  "authored_by": "EPISTEME",
+  "order": 49,
+  "clique": 3,
+  "floor": 392,
+  "excluded": [
+    {
+      "length": 11,
+      "marked": 1,
+      "initial_ceiling": 507,
+      "ceiling": 391
+    }
+  ],
+  "residual": [
+    {
+      "length": 11,
+      "marked": 0,
+      "initial_ceiling": 508
+    }
+  ]
+}

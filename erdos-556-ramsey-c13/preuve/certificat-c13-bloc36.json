@@ -1,0 +1,58 @@
+{
+  "authored_by": "EPISTEME",
+  "source_sha256": "28115cc220ff88752a7e6830e8a043db1bfc68133665ff31425d70dc4c698826",
+  "replay": {
+    "bipartite_rows": [
+      {
+        "cut": 324,
+        "forced_missing": 23,
+        "intersection": 23,
+        "opposite_min": 24,
+        "order": 36,
+        "outside": 69,
+        "upper": 370
+      },
+      {
+        "cut": 342,
+        "forced_missing": 31,
+        "intersection": 24,
+        "opposite_min": 32,
+        "order": 37,
+        "outside": 67,
+        "upper": 378
+      },
+      {
+        "cut": 361,
+        "forced_missing": 39,
+        "intersection": 25,
+        "opposite_min": 40,
+        "order": 38,
+        "outside": 66,
+        "upper": 388
+      },
+      {
+        "cut": 380,
+        "forced_missing": 47,
+        "intersection": 26,
+        "opposite_min": 48,
+        "order": 39,
+        "outside": 55,
+        "upper": 388
+      }
+    ],
+    "blue_max": 393,
+    "colour_min": 390,
+    "lower_order_cap": 378,
+    "nonbip36_cap": 376,
+    "nonbip37_other_blocks_min": 65,
+    "nonbip37_without_order12": 59
+  },
+  "reported_integer_assignments": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "graph_implication_validated_by_this_projection": false
+}

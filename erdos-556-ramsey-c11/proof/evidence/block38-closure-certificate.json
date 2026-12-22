@@ -1,0 +1,1953 @@
+{
+  "bipartite_eight_core": {
+    "bipartite_retained_edge_floors": {
+      "16": 64,
+      "17": 71,
+      "18": 78,
+      "19": 85,
+      "20": 92,
+      "21": 99,
+      "22": 106,
+      "23": 113,
+      "24": 121,
+      "25": 129,
+      "26": 138,
+      "27": 147,
+      "28": 156,
+      "29": 166,
+      "30": 176,
+      "31": 186,
+      "32": 197
+    },
+    "edge_caps_when_extension_fails": {
+      "16": 249,
+      "17": 243,
+      "18": 236,
+      "19": 227,
+      "20": 218,
+      "21": 210,
+      "22": 203,
+      "23": 266,
+      "24": 261,
+      "25": 257,
+      "26": 254,
+      "27": 252,
+      "28": 251
+    },
+    "extension_profiles": [
+      {
+        "edge_cap_without_extension": 249,
+        "multiple_attachments_needed": 7,
+        "order": 16,
+        "parts": [
+          8,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 243,
+        "multiple_attachments_needed": 6,
+        "order": 17,
+        "parts": [
+          9,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 233,
+        "multiple_attachments_needed": 5,
+        "order": 18,
+        "parts": [
+          9,
+          9
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 236,
+        "multiple_attachments_needed": 5,
+        "order": 18,
+        "parts": [
+          10,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 226,
+        "multiple_attachments_needed": 4,
+        "order": 19,
+        "parts": [
+          10,
+          9
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 227,
+        "multiple_attachments_needed": 4,
+        "order": 19,
+        "parts": [
+          11,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 217,
+        "multiple_attachments_needed": 3,
+        "order": 20,
+        "parts": [
+          10,
+          10
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 218,
+        "multiple_attachments_needed": 3,
+        "order": 20,
+        "parts": [
+          11,
+          9
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 217,
+        "multiple_attachments_needed": 3,
+        "order": 20,
+        "parts": [
+          12,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 210,
+        "multiple_attachments_needed": 2,
+        "order": 21,
+        "parts": [
+          11,
+          10
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 209,
+        "multiple_attachments_needed": 2,
+        "order": 21,
+        "parts": [
+          12,
+          9
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 206,
+        "multiple_attachments_needed": 2,
+        "order": 21,
+        "parts": [
+          13,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 203,
+        "multiple_attachments_needed": 1,
+        "order": 22,
+        "parts": [
+          11,
+          11
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 202,
+        "multiple_attachments_needed": 1,
+        "order": 22,
+        "parts": [
+          12,
+          10
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 199,
+        "multiple_attachments_needed": 1,
+        "order": 22,
+        "parts": [
+          13,
+          9
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 194,
+        "multiple_attachments_needed": 1,
+        "order": 22,
+        "parts": [
+          14,
+          8
+        ],
+        "target_order": 23
+      },
+      {
+        "edge_cap_without_extension": 262,
+        "multiple_attachments_needed": 6,
+        "order": 23,
+        "parts": [
+          12,
+          11
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 265,
+        "multiple_attachments_needed": 6,
+        "order": 23,
+        "parts": [
+          13,
+          10
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 266,
+        "multiple_attachments_needed": 6,
+        "order": 23,
+        "parts": [
+          14,
+          9
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 265,
+        "multiple_attachments_needed": 6,
+        "order": 23,
+        "parts": [
+          15,
+          8
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 257,
+        "multiple_attachments_needed": 5,
+        "order": 24,
+        "parts": [
+          12,
+          12
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 260,
+        "multiple_attachments_needed": 5,
+        "order": 24,
+        "parts": [
+          13,
+          11
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 261,
+        "multiple_attachments_needed": 5,
+        "order": 24,
+        "parts": [
+          14,
+          10
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 260,
+        "multiple_attachments_needed": 5,
+        "order": 24,
+        "parts": [
+          15,
+          9
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 257,
+        "multiple_attachments_needed": 5,
+        "order": 24,
+        "parts": [
+          16,
+          8
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 256,
+        "multiple_attachments_needed": 4,
+        "order": 25,
+        "parts": [
+          13,
+          12
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 257,
+        "multiple_attachments_needed": 4,
+        "order": 25,
+        "parts": [
+          14,
+          11
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 256,
+        "multiple_attachments_needed": 4,
+        "order": 25,
+        "parts": [
+          15,
+          10
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 253,
+        "multiple_attachments_needed": 4,
+        "order": 25,
+        "parts": [
+          16,
+          9
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 253,
+        "multiple_attachments_needed": 3,
+        "order": 26,
+        "parts": [
+          13,
+          13
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 254,
+        "multiple_attachments_needed": 3,
+        "order": 26,
+        "parts": [
+          14,
+          12
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 253,
+        "multiple_attachments_needed": 3,
+        "order": 26,
+        "parts": [
+          15,
+          11
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 250,
+        "multiple_attachments_needed": 3,
+        "order": 26,
+        "parts": [
+          16,
+          10
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 252,
+        "multiple_attachments_needed": 2,
+        "order": 27,
+        "parts": [
+          14,
+          13
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 251,
+        "multiple_attachments_needed": 2,
+        "order": 27,
+        "parts": [
+          15,
+          12
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 248,
+        "multiple_attachments_needed": 2,
+        "order": 27,
+        "parts": [
+          16,
+          11
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 251,
+        "multiple_attachments_needed": 1,
+        "order": 28,
+        "parts": [
+          14,
+          14
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 250,
+        "multiple_attachments_needed": 1,
+        "order": 28,
+        "parts": [
+          15,
+          13
+        ],
+        "target_order": 29
+      },
+      {
+        "edge_cap_without_extension": 247,
+        "multiple_attachments_needed": 1,
+        "order": 28,
+        "parts": [
+          16,
+          12
+        ],
+        "target_order": 29
+      }
+    ],
+    "first_extension_interior_lengths": {
+      "4": [
+        3,
+        2
+      ],
+      "5": [
+        4,
+        3
+      ],
+      "6": [
+        5,
+        4
+      ],
+      "7": [
+        6,
+        5
+      ],
+      "8": [
+        7,
+        6
+      ],
+      "9": [
+        8,
+        7
+      ]
+    },
+    "minimum_degree": 8,
+    "path_profiles": [
+      {
+        "edge_floor": 64,
+        "order": 16,
+        "parts": [
+          8,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 56,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 8
+          }
+        ]
+      },
+      {
+        "edge_floor": 71,
+        "order": 17,
+        "parts": [
+          9,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 60,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 62,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 9
+          }
+        ]
+      },
+      {
+        "edge_floor": 78,
+        "order": 18,
+        "parts": [
+          9,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 66,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 9
+          }
+        ]
+      },
+      {
+        "edge_floor": 78,
+        "order": 18,
+        "parts": [
+          10,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 68,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 68,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 10
+          }
+        ]
+      },
+      {
+        "edge_floor": 85,
+        "order": 19,
+        "parts": [
+          10,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 75,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 72,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 10
+          }
+        ]
+      },
+      {
+        "edge_floor": 85,
+        "order": 19,
+        "parts": [
+          11,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 72,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 74,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 11
+          }
+        ]
+      },
+      {
+        "edge_floor": 92,
+        "order": 20,
+        "parts": [
+          10,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 82,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 10
+          }
+        ]
+      },
+      {
+        "edge_floor": 92,
+        "order": 20,
+        "parts": [
+          11,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 79,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 78,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 11
+          }
+        ]
+      },
+      {
+        "edge_floor": 92,
+        "order": 20,
+        "parts": [
+          12,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 80,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 80,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 12
+          }
+        ]
+      },
+      {
+        "edge_floor": 99,
+        "order": 21,
+        "parts": [
+          11,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 86,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 89,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 11
+          }
+        ]
+      },
+      {
+        "edge_floor": 99,
+        "order": 21,
+        "parts": [
+          12,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 88,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 84,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 12
+          }
+        ]
+      },
+      {
+        "edge_floor": 99,
+        "order": 21,
+        "parts": [
+          13,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 84,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 86,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 106,
+        "order": 22,
+        "parts": [
+          11,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 93,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 11
+          }
+        ]
+      },
+      {
+        "edge_floor": 106,
+        "order": 22,
+        "parts": [
+          12,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 96,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 96,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 12
+          }
+        ]
+      },
+      {
+        "edge_floor": 106,
+        "order": 22,
+        "parts": [
+          13,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 92,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 90,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 106,
+        "order": 22,
+        "parts": [
+          14,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 92,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 92,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 113,
+        "order": 23,
+        "parts": [
+          12,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 104,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 11
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 100,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 12
+          }
+        ]
+      },
+      {
+        "edge_floor": 113,
+        "order": 23,
+        "parts": [
+          13,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 100,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 103,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 113,
+        "order": 23,
+        "parts": [
+          14,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 101,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 96,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 113,
+        "order": 23,
+        "parts": [
+          15,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 96,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 98,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 121,
+        "order": 24,
+        "parts": [
+          12,
+          12
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 112,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 12
+          }
+        ]
+      },
+      {
+        "edge_floor": 121,
+        "order": 24,
+        "parts": [
+          13,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 108,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 11
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 107,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 121,
+        "order": 24,
+        "parts": [
+          14,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 110,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 110,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 121,
+        "order": 24,
+        "parts": [
+          15,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 105,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 102,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 121,
+        "order": 24,
+        "parts": [
+          16,
+          8
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 104,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 8
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 104,
+            "endpoint_common_neighbours_after_exclusion": 6,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 129,
+        "order": 25,
+        "parts": [
+          13,
+          12
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 116,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 12
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 120,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 129,
+        "order": 25,
+        "parts": [
+          14,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 119,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 11
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 114,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 129,
+        "order": 25,
+        "parts": [
+          15,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 114,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 117,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 129,
+        "order": 25,
+        "parts": [
+          16,
+          9
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 114,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 9
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 108,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 7,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 138,
+        "order": 26,
+        "parts": [
+          13,
+          13
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 124,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 13
+          }
+        ]
+      },
+      {
+        "edge_floor": 138,
+        "order": 26,
+        "parts": [
+          14,
+          12
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 128,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 12
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 128,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 138,
+        "order": 26,
+        "parts": [
+          15,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 123,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 11
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 121,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 138,
+        "order": 26,
+        "parts": [
+          16,
+          10
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 124,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 10
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 124,
+            "endpoint_common_neighbours_after_exclusion": 5,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 147,
+        "order": 27,
+        "parts": [
+          14,
+          13
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 137,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 13
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 132,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 147,
+        "order": 27,
+        "parts": [
+          15,
+          12
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 132,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 12
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 136,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 147,
+        "order": 27,
+        "parts": [
+          16,
+          11
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 134,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 11
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 128,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 8,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 156,
+        "order": 28,
+        "parts": [
+          14,
+          14
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 146,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 14
+          }
+        ]
+      },
+      {
+        "edge_floor": 156,
+        "order": 28,
+        "parts": [
+          15,
+          13
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 141,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 13
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 140,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 156,
+        "order": 28,
+        "parts": [
+          16,
+          12
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 144,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 12
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 144,
+            "endpoint_common_neighbours_after_exclusion": 4,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 166,
+        "order": 29,
+        "parts": [
+          15,
+          14
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 150,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 14
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 155,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 166,
+        "order": 29,
+        "parts": [
+          16,
+          13
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 154,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 13
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 148,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 9,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 176,
+        "order": 30,
+        "parts": [
+          15,
+          15
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 159,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 15
+          }
+        ]
+      },
+      {
+        "edge_floor": 176,
+        "order": 30,
+        "parts": [
+          16,
+          14
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 164,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 14
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 164,
+            "endpoint_common_neighbours_after_exclusion": 3,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 186,
+        "order": 31,
+        "parts": [
+          16,
+          15
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 174,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 15
+          },
+          {
+            "edge_cap_with_at_most_four_high_vertices": 168,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 10,
+            "interior_common_neighbours_after_exclusion": 4,
+            "side_order": 16
+          }
+        ]
+      },
+      {
+        "edge_floor": 197,
+        "order": 32,
+        "parts": [
+          16,
+          16
+        ],
+        "path_profiles_per_side": [
+          {
+            "edge_cap_with_at_most_four_high_vertices": 184,
+            "endpoint_common_neighbours_after_exclusion": 2,
+            "high_degree_threshold": 11,
+            "interior_common_neighbours_after_exclusion": 5,
+            "side_order": 16
+          }
+        ]
+      }
+    ],
+    "second_extension_routes": {
+      "new_new_opposite_sides": [
+        5,
+        7
+      ],
+      "new_new_same_side": [
+        4,
+        6
+      ],
+      "old_new_opposite_sides": [
+        6,
+        8
+      ],
+      "old_new_same_side": [
+        5,
+        7
+      ]
+    }
+  },
+  "excluded_first_bipartite_transition_orders": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "excluded_largest_block_order": 38,
+  "reinsertion_at_order_23": {
+    "automatic_reinsertion_degrees": [
+      0,
+      1
+    ],
+    "profiles": [
+      {
+        "defect_cap": 13,
+        "edge_floor": 119,
+        "inherited_minimum_degree": 1,
+        "missing_neighbour_limits_for_reinsertion": [],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 2
+      },
+      {
+        "defect_cap": 14,
+        "edge_floor": 118,
+        "inherited_minimum_degree": 2,
+        "missing_neighbour_limits_for_reinsertion": [],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 3
+      },
+      {
+        "defect_cap": 15,
+        "edge_floor": 117,
+        "inherited_minimum_degree": 3,
+        "missing_neighbour_limits_for_reinsertion": [
+          3
+        ],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 4
+      },
+      {
+        "defect_cap": 16,
+        "edge_floor": 116,
+        "inherited_minimum_degree": 4,
+        "missing_neighbour_limits_for_reinsertion": [
+          3
+        ],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 5
+      },
+      {
+        "defect_cap": 17,
+        "edge_floor": 115,
+        "inherited_minimum_degree": 5,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3
+        ],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 6
+      },
+      {
+        "defect_cap": 18,
+        "edge_floor": 114,
+        "inherited_minimum_degree": 6,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3
+        ],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 7
+      },
+      {
+        "defect_cap": 19,
+        "edge_floor": 113,
+        "inherited_minimum_degree": 7,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3
+        ],
+        "parts": [
+          12,
+          11
+        ],
+        "removed_minimum_degree": 8
+      },
+      {
+        "defect_cap": 11,
+        "edge_floor": 119,
+        "inherited_minimum_degree": 1,
+        "missing_neighbour_limits_for_reinsertion": [],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 2
+      },
+      {
+        "defect_cap": 12,
+        "edge_floor": 118,
+        "inherited_minimum_degree": 2,
+        "missing_neighbour_limits_for_reinsertion": [
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 3
+      },
+      {
+        "defect_cap": 13,
+        "edge_floor": 117,
+        "inherited_minimum_degree": 3,
+        "missing_neighbour_limits_for_reinsertion": [
+          3,
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 4
+      },
+      {
+        "defect_cap": 14,
+        "edge_floor": 116,
+        "inherited_minimum_degree": 4,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 5
+      },
+      {
+        "defect_cap": 15,
+        "edge_floor": 115,
+        "inherited_minimum_degree": 5,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 6
+      },
+      {
+        "defect_cap": 16,
+        "edge_floor": 114,
+        "inherited_minimum_degree": 6,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 7
+      },
+      {
+        "defect_cap": 17,
+        "edge_floor": 113,
+        "inherited_minimum_degree": 7,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          13,
+          10
+        ],
+        "removed_minimum_degree": 8
+      },
+      {
+        "defect_cap": 7,
+        "edge_floor": 119,
+        "inherited_minimum_degree": 2,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 2
+      },
+      {
+        "defect_cap": 8,
+        "edge_floor": 118,
+        "inherited_minimum_degree": 2,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 3
+      },
+      {
+        "defect_cap": 9,
+        "edge_floor": 117,
+        "inherited_minimum_degree": 3,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 4
+      },
+      {
+        "defect_cap": 10,
+        "edge_floor": 116,
+        "inherited_minimum_degree": 4,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 5
+      },
+      {
+        "defect_cap": 11,
+        "edge_floor": 115,
+        "inherited_minimum_degree": 5,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 6
+      },
+      {
+        "defect_cap": 12,
+        "edge_floor": 114,
+        "inherited_minimum_degree": 6,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 7
+      },
+      {
+        "defect_cap": 13,
+        "edge_floor": 113,
+        "inherited_minimum_degree": 7,
+        "missing_neighbour_limits_for_reinsertion": [
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          14,
+          9
+        ],
+        "removed_minimum_degree": 8
+      },
+      {
+        "defect_cap": 1,
+        "edge_floor": 119,
+        "inherited_minimum_degree": 7,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 2
+      },
+      {
+        "defect_cap": 2,
+        "edge_floor": 118,
+        "inherited_minimum_degree": 6,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 3
+      },
+      {
+        "defect_cap": 3,
+        "edge_floor": 117,
+        "inherited_minimum_degree": 5,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 4
+      },
+      {
+        "defect_cap": 4,
+        "edge_floor": 116,
+        "inherited_minimum_degree": 4,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 5
+      },
+      {
+        "defect_cap": 5,
+        "edge_floor": 115,
+        "inherited_minimum_degree": 5,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 6
+      },
+      {
+        "defect_cap": 6,
+        "edge_floor": 114,
+        "inherited_minimum_degree": 6,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 7
+      },
+      {
+        "defect_cap": 7,
+        "edge_floor": 113,
+        "inherited_minimum_degree": 7,
+        "missing_neighbour_limits_for_reinsertion": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          15,
+          8
+        ],
+        "removed_minimum_degree": 8
+      }
+    ],
+    "profiles_closed_by_eight_core": [
+      [
+        12,
+        11,
+        2
+      ],
+      [
+        12,
+        11,
+        3
+      ],
+      [
+        13,
+        10,
+        2
+      ]
+    ],
+    "profiles_closed_by_reinsertion": 25
+  },
+  "remaining_first_bipartite_transition_orders": [],
+  "remaining_largest_block_orders": [
+    39,
+    40,
+    41
+  ],
+  "schema_version": "episteme.research.erdos-556-c11-block38-closure.v1"
+}

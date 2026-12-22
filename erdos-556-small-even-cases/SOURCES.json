@@ -1,0 +1,45 @@
+{
+  "author": "Christian Hissibini",
+  "date_checked": "2026-12-12",
+  "status": "CITED_VALUES",
+  "scope": "Even lengths 4,6,8,10 only",
+  "ordinary_ramsey_convention": "Three edge colours; simple cycles on distinct vertices, chords allowed",
+  "published_cycle_values": {
+    "source": "S. P. Radziszowski, Small Ramsey Numbers, DS1.18, revision 18, 24 April 2026",
+    "url": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf#page=61",
+    "location": "Section 6.3.1, Table XII, printed page 61",
+    "rows": [
+      {
+        "n": 4,
+        "ramsey_number": 11,
+        "source_key": "BiaS"
+      },
+      {
+        "n": 6,
+        "ramsey_number": 12,
+        "source_key": "YR2"
+      },
+      {
+        "n": 8,
+        "ramsey_number": 16,
+        "source_key": "Sun/SunY"
+      }
+    ],
+    "original_paper_proofs_replayed": false
+  },
+  "c10_extremal_value": {
+    "source": "N. Afzaly and B. D. McKay, Extremal Graphs and Turan numbers",
+    "url": "https://users.cecs.anu.edu.au/~bdm/data/extremal.html",
+    "section": "H={C_10}",
+    "row": {
+      "vertices": 27,
+      "edges": 111,
+      "extremal_graphs": 8,
+      "edge_value_marked_as_lower_bound": false
+    },
+    "legend": "An unqualified edge count is an exact Turan number in this table.",
+    "underlying_enumeration_replayed": false
+  },
+  "new_external_peer_review": false,
+  "new_lean_replay": false
+}

@@ -1,0 +1,116 @@
+{
+  "blue_detours": {
+    "confined_supports_reused": 60,
+    "triple_with_spill": 126
+  },
+  "clique_insertion_checks": {
+    "2": 53130,
+    "3": 10626,
+    "4": 1771,
+    "5": 231,
+    "6": 21,
+    "7": 1
+  },
+  "confined_small_cycles": {
+    "2+4": 9,
+    "2+5": 9,
+    "3+4": 27,
+    "4+4": 81
+  },
+  "dominant_triplet_red_cycles": {
+    "3": [
+      9072,
+      1512,
+      252,
+      42,
+      7
+    ],
+    "4": [
+      216,
+      36,
+      6,
+      1
+    ]
+  },
+  "five_large_supports": {
+    "orbits": {
+      "confined_to_four": 18,
+      "four_identical_triples": 11
+    },
+    "outlying_pairs_excluded": 255
+  },
+  "insertions": {
+    "four_edge_forests_by_path_orders": {
+      "2+2+3": 315,
+      "2+4": 1260,
+      "3+3": 630,
+      "5": 1260
+    },
+    "labelled_multisets_by_shape_mask": {
+      "0": 216685,
+      "1": 339171,
+      "2": 52955,
+      "3": 362040,
+      "4": 14035,
+      "7": 2110913,
+      "8": 1680,
+      "10": 59031,
+      "11": 25935,
+      "12": 16135,
+      "14": 12810,
+      "15": 5867240
+    },
+    "orbits_by_shape_mask": {
+      "0": 378,
+      "1": 280,
+      "2": 64,
+      "3": 334,
+      "4": 16,
+      "7": 1059,
+      "8": 5,
+      "10": 80,
+      "11": 31,
+      "12": 28,
+      "14": 12,
+      "15": 3992
+    }
+  },
+  "red_relay_and_small_supports": {
+    "few_large_supports_budgets_P_exceptions_W4": [
+      [
+        11,
+        1,
+        11
+      ],
+      [
+        11,
+        2,
+        12
+      ],
+      [
+        11,
+        3,
+        13
+      ],
+      [
+        12,
+        2,
+        11
+      ],
+      [
+        12,
+        3,
+        12
+      ],
+      [
+        13,
+        3,
+        11
+      ]
+    ],
+    "five_pair_profiles": 53130,
+    "four_pair_profiles": 10626
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable17-seven.v1",
+  "status": "EXCLUDED"
+}

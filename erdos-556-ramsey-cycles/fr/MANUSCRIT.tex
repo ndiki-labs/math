@@ -1,0 +1,763 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.5pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\newcommand{\code}[1]{\texttt{#1}}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Nombres de Ramsey tricolores des cycles}}
+\ifdefined\XeTeXrevision
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+  \setmonofont{lmmono10-regular.otf}
+\fi
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\newtheorem{theorem}{Théorème}
+\newcommand{\R}{R_3}
+\newcommand{\ext}{\operatorname{ex}}
+\renewcommand{\abstractname}{Résumé}
+\title{Nombres de Ramsey tricolores des cycles}
+\author{Christian Hissibini\\NDIKI Labs}
+\date{Première version du 12 décembre 2026 · Révision du 22 décembre 2026\\\small Prépublication · Preuve vérifiée par Lean le 21 décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Nous prouvons \(R_3(C_n)\le 4n-3\) pour tout \(n\ge4\), avec égalité pour
+\(n\ge5\) impair. Le noyau de Lean~4 a vérifié la borne supérieure
+(\code{master}) et l’égalité pour les impairs (\code{odd\_exact}) avec
+les trois seuls axiomes standard. La preuve part d’un sous-graphe
+induit minimal de degré minimum élevé. Pour les pairs, le comptage des
+quadrilatères force un triangle qui permet d’ajuster la longueur du cycle.
+Pour les impairs, nous agrandissons un sous-graphe biparti par couches.
+Les autres couleurs fournissent deux coupes incompatibles ou un retour
+à témoins distincts. Des contrôles finis relient les petits cas aux
+arguments uniformes. Une coloration en quatre classes donne la borne
+inférieure pour les impairs.
+Cet article expose les arguments principaux de la preuve formelle et indique où vérifier les cas finis.
+\end{abstract}
+
+\section{Énoncé formel et plan de la preuve}\label{sec:statement}
+Pour un graphe fini \(F\), on note \(R_3(F)\) le plus petit ordre d’un
+graphe complet dont tout coloriage des arêtes en trois couleurs contient
+une copie monochromatique de \(F\). Un cycle a des sommets distincts et
+comprend son arête de fermeture. Il peut avoir des cordes.
+La borne ci-dessous est le problème \(556\) d’Erdős~\cite{erdos}.
+
+Pour les impairs suffisamment grands, Kohayakawa, Simonovits et
+Skokan~\cite{kss} ont établi la formule \(R_3(C_n)=4n-3\) conjecturée
+par Bondy et Erdős. Jenssen et Skokan~\cite{js} ont traité tout nombre
+fixé de couleurs. Pour les pairs suffisamment grands, Benevides et
+Skokan~\cite{bs} ont obtenu \(R_3(C_n)=2n\). Nous cherchons ici une
+borne valable dès \(n=4\), sans seuil asymptotique non précisé.
+
+\begin{theorem}\label{thm:main}
+Pour tout entier \(n\ge4\), tout coloriage en trois couleurs des arêtes
+de \(K_{4n-3}\) contient un cycle monochromatique simple de longueur \(n\).
+En particulier,
+\[
+ R_3(C_n)\le 4n-3 \quad(n\ge4),\qquad
+ R_3(C_n)=4n-3 \quad(n\ge5\text{ impair}).
+\]
+\end{theorem}
+
+\paragraph{Borne inférieure pour les longueurs impaires.}
+Répartissons les \(4n-4\) sommets en quatre classes de taille \(n-1\),
+indexées par deux bits. Colorions en rouge les arêtes internes à une
+classe, en bleu les arêtes entre classes de premiers bits différents,
+et en vert les autres arêtes. Chaque composante rouge a \(n-1\)
+sommets. Le graphe bleu est biparti selon le premier bit. Dans chaque
+moitié, le graphe vert est biparti selon le second. Aucune couleur ne
+contient donc de cycle impair de longueur \(n\). Ce coloriage, restreint
+au besoin à moins de sommets, exclut tout ordre inférieur à \(4n-3\).
+Il reste à prouver la borne supérieure.
+
+La preuve de la borne supérieure part d’une réduction héréditaire
+commune (section~\ref{sec:reduction}). Pour les longueurs paires,
+le comptage des quadrilatères force le triangle qui permet de
+fixer la longueur du cycle (section~\ref{sec:even}). Pour les
+longueurs impaires, les deux autres couleurs fournissent des retours
+dans une coupe bipartie dense ou à travers son extérieur
+(section~\ref{sec:odd}). La section~\ref{sec:assembly} décrit la
+couverture et les contrôles Lean. Les annexes~\ref{app:formal}
+et~\ref{app:evidence} donnent l’énoncé quantifié et l’index des pièces.
+
+\paragraph{Travaux contemporains.}
+Le 27~novembre~2026, nous avons rendu publique une première étude du
+cas \(C_9\)~\cite{hc9}. La première version privée de notre preuve générale
+date du 12 décembre. Les manuscrits diffusés par vinnor~\cite{vinnor}
+le 14 décembre et par A.~J.~D.~Russell~\cite{russell} le 16 décembre
+présentent des preuves de la même borne. Pour les grands cycles impairs,
+vinnor répartit une masse entre les huit triplets de bits. Russell
+attribue des triplets distincts aux sommets communs à trois sous-graphes
+bipartis, ce qui limite leur nombre à huit. Pour les longueurs impaires
+de 49 à 581, nous comptons les arêtes manquantes dans deux coupes.
+Au-delà, nous refermons des chemins à l’aide de témoins extérieurs
+distincts.
+
+\section{La réduction héréditaire}\label{sec:reduction}
+
+Posons \(N=4n-3\) et prenons la couleur la plus dense \(G\)
+d’un contre-exemple supposé. Alors
+\(e(G)\ge\lceil\binom N2/3\rceil\). Si le plafond \(F(N)\)
+est strictement inférieur à ce seuil, choisissons un induit
+\(H\) de moindre ordre \(s\) dépassant le plafond correspondant.
+Retirer un sommet donne
+\[
+  \delta(H)\ge F(s)+1-F(s-1).
+\]
+La même minimalité s’applique lorsqu’un séparateur partage
+\(H\) en deux induits plus petits. Si leurs ordres sont \(a,b\)
+et l’intersection a ordre \(j\), écrivons
+\(D_a=\binom a2-F(a)\) et \(D_b=\binom b2-F(b)\).
+On dispose des trois bornes
+\[
+ F(a)+F(b),\qquad F(a)+\binom b2-\binom j2,\qquad
+ F(b)+\binom a2-\binom j2 .
+\]
+Leur minimum déduit
+\(\max(0,\binom j2-\min(D_a,D_b))\) de la somme des
+plafonds. Les sommets privés d’un côté y conservent leur
+degré garanti. Une ancre du séparateur a son propre compte
+d’incidences.
+
+Pour construire un cycle de longueur exacte, fixons un cycle
+impair de référence et deux ancres qui le partagent en arcs
+de longueurs \(r,r+1\). Un chemin standard de longueur \(p\)
+qui rencontre la référence seulement aux bouts donne deux cycles
+de longueurs \(p+r,p+r+1\). Appelons leur réunion un bicycle.
+En l’absence de \(C_n\), un bicycle de longueur maximale sous
+\(n\) ne peut gagner une ou deux arêtes. Les lemmes d’attaches
+de Brandt, Faudree et Goddard~\cite{bfg} s’appliquent aux chemins disjoints,
+avec l’ordre et le degré résiduels après le retrait des sommets
+de référence. Deux liaisons à distance \(\mu\) sur le chemin
+standard donnent le gain voulu si leur détour intérieur a
+longueur \(\mu-1\) ou \(\mu\) avant les deux arêtes d’attache.
+Il s’agit donc d’atteindre cette fenêtre et de garantir la
+disjonction des sommets intérieurs. Le complément détaille
+ce raccord dans les \emph{Lemmes communs} et
+\emph{Les deux raccords uniformes}.
+
+\section{Les longueurs paires}\label{sec:even}
+
+\subsection{Le comptage des quadrilatères}
+Écrivons \(n=2k\), \(c=k-2\). Pour \(k\ge6\), soit \(H\) un graphe
+d’ordre \(s\) sans triangle et sans \(C_{2k}\). Nous adaptons le double comptage de~\cite{htriangle} pour obtenir
+\[
+ e(H)\le
+ \frac{(8c+3)^2\binom{s}{2}+27c(2c+1)^2s}
+ {216c^2+48c+(8c+3)^2}.
+ \tag{1}
+\]
+Posons \(Q=\binom s2\), \(e=e(H)\), \(S=\sum_v\binom{d_v}2\), où
+\(d_v\) désigne le degré de \(v\). Soit \(q_4\) le nombre de
+quadrilatères. Les bouts de tout chemin de deux arêtes sont non
+adjacents. En sommant le nombre \(j\) de voisins communs sur les
+paires non adjacentes, on obtient donc \(S\), et en sommant
+\(\binom j2\), on obtient \(2q_4\). Pour \(r=4c/3\) et
+\(T=(r+1/2)^2/2\), on a \(\binom j2\ge rj-T\), d’où
+\(2q_4\ge rS-T(Q-e)\).
+
+Pour chaque arête \(uv\), les voisinages de \(u,v\) privés
+respectivement de \(v,u\) sont disjoints. Un chemin alterné de
+\(2k-3\) arêtes entre ces ensembles se refermerait par \(u,v\) en
+un \(C_{2k}\). La borne de Gyárfás, Rousseau et Schelp~\cite{grs}
+donne au plus \(c(a+b-2c)+c(2c-a)_++c(2c-b)_+\) arêtes entre
+les ensembles, où \(a=d_u-1\), \(b=d_v-1\) et \(x_+=\max(x,0)\).
+La somme sur les arêtes compte chaque quadrilatère quatre fois, donc
+\[
+ 4q_4\le 2c(S-ce)+c\sum_v d_v(2c+1-d_v)_+.
+\]
+En combinant les deux estimations, on obtient
+\(\sum_v f(d_v)+(T+c^2)e\le TQ\), où
+\(f(d)=(r-c)\binom d2-\frac c2d(2c+1-d)_+\).
+Pour \(\lambda=c^2+c/3\) et \(J=3c(c+1/2)^2/2\), on a
+\[
+ f(d)-\lambda d+J=
+ \begin{cases}
+ \frac{2c}{3}\bigl(d-\frac32(c+1/2)\bigr)^2 & d\le2c+1,\\
+ \frac c6\bigl(d-3(c+1/2)\bigr)^2 & d\ge2c+1.
+ \end{cases}
+\]
+Ainsi \((2\lambda+T+c^2)e\le TQ+Js\), ce qui donne (1).
+
+\subsection{La borne paire uniforme}
+Pour \(k\ge116\), la base est \(F(4k-2)=4k^2-6k+3\).
+Les pas valent \(\lceil s/4\rceil+C\), où
+\(C=\lfloor(k-2)/6\rfloor\). Si \(r=k-6C-2\), on obtient
+\[
+ \binom{8k-3}{2}-3F(8k-3)=2kr+3(C-19)+54>0.
+ \tag{2}
+\]
+Les comparaisons à la base et aux séparateurs excluent les
+alternatives biparties et de faible connexité, ou donnent un
+cycle par une petite coupure. La comparaison de (1) à la
+rampe, à l’ordre de l’induit minimal, fournit un triangle
+dans le cas restant. Un bloc terminal et le théorème de
+Menger donnent 26 liaisons disjointes, dont 25 au moins
+partent du chemin standard. Parmi trois intervalles de
+diamètre au plus \(\lfloor p/3\rfloor\), l’un contient au
+moins neuf départs. Ses extrêmes donnent
+\(8\le\mu\le\lfloor p/3\rfloor\).
+Le détour initial est ramené à huit arêtes au plus, puis
+allongé par pas de un ou deux. Au premier dépassement
+de \(\mu-2\), sa longueur est \(\mu-1\) ou \(\mu\).
+Quand chaque composante extérieure a au plus deux sommets,
+le compte utilise la stabilité des successeurs sur le chemin
+standard. Le complément pair donne l’argument complet au
+\emph{Seuil 116}.
+
+\subsection{Les rampes finies et les petits cas}
+Pour \(8\le k\le115\), la même réduction précède les
+budgets de séparateurs et de blocs terminaux aux excédents plus
+faibles. Un détour court n’a que quelques positions d’attache.
+Deux paires décalées donneraient un détour plus long en
+renversant l’arc entre elles. Les supports admissibles bornent
+donc le surplus d’incidences. Retirer deux témoins connus
+enlève au plus deux incidences et exactement deux places
+au réservoir extérieur. Le surplus strict est conservé.
+Le complément sur les raccords applique cette observation aux détours courts,
+avec des remplacements explicites de sept arêtes à l’excédent
+seize. Le registre associe chaque intervalle fini à ses budgets
+de coupures et de chemins. Les comparaisons terminales sont
+\(609<610\) pour \(C_{16}\) et \(8103<8104\) pour \(C_{56}\).
+
+Les longueurs paires précédentes utilisent les valeurs publiées~\cite{radziszowski}
+de \(C_4,C_6,C_8\), la borne extrémale
+\(\ext(27,C_{10})=111\)~\cite{mckay} et les preuves finies de
+\(C_{12},C_{14}\). Trois couleurs à 111 arêtes au plus
+ne couvrent que 333 arêtes sur les 351 de \(K_{27}\). Le complément~\cite{hsmall} réunit les quatre cas de \(C_4\) à \(C_{10}\).
+
+\section{Les longueurs impaires}\label{sec:odd}
+\subsection{La rampe impaire}
+
+Écrivons \(n=2m+1\). Une couleur bipartie peut déjà
+atteindre la densité requise dans une seule couleur.
+On garde donc les deux autres couleurs sur ses stables.
+\paragraph{Rôle des deux autres couleurs.}
+Supposons qu’aucune couleur ne contienne de \(C_{2m+1}\) sur \(8m+1\)
+sommets. Pour \(m\ge6\), on utilise \(\alpha(G_c)\le4m-4\) pour
+chaque couleur \(c\). En effet, un stable rouge de \(4m-3\) sommets
+ne porte que du bleu et du vert. Appliquons le théorème de stabilité
+bicolore~\cite[théorème~2]{ns} avec \(\beta=5/(2m+1)\).
+L’ordre requis vaut \(2(2m+1)-5=4m-3\) et \(5\le m\).
+Après retrait d’un sommet et échange éventuel des couleurs, on obtient
+deux cliques bleues reliées par une coupe verte complète. Chacune
+a au plus \(2m\) sommets. À permutation près, les seules tailles sont
+\[
+ (2m-4,2m),\qquad (2m-3,2m-1),\qquad (2m-2,2m-2).
+\]
+Dans le premier cas, le sommet retiré ne peut avoir un voisin vert
+de chaque côté. Un chemin alterné de \(2m-1\) arêtes se refermerait
+par ce sommet. Il rejoint donc en bleu une des cliques, nécessairement
+la plus petite. Il reste à étudier les arêtes vers les autres sommets
+du graphe. Pour \(m=6\), ces trois cas font l’objet de la première
+réduction de~\cite{hc13}. Pour \(m\ge7\), la preuve
+\code{cycle\_from\_stable\_list} de \code{SmallStableCap.lean}
+effectue cette réduction et applique l’argument des deux cliques au
+coloriage complet. L’hypothèse sur le graphe ambiant est essentielle.
+Deux cliques bleues disjointes d’ordre \(2m\) reliées par une coupe
+verte éviteraient à elles seules le cycle cherché.
+
+\paragraph{Le régime uniforme.}
+Pour \(m\ge1499\), posons \(F(4m)=4m^2\) et
+\(F(s)-F(s-1)=\lceil s/4\rceil+249\).
+La somme des plafonds de \(4m+1\) à \(8m+1\) vaut
+\(6m^2+4m+1\). On obtient \(F(8m+1)=10m^2+1000m+250\) et
+\[
+ \tfrac13\binom{8m+1}{2}-F(8m+1)
+ =\frac{2m^2-2996m-750}{3}>0.
+ \tag{3}
+\]
+Le numérateur vaut \(-750\) pour \(1498\) et \(2248\) pour \(1499\),
+puis croît. Dans une couleur de densité maximale, prenons un induit
+\(H\) d’ordre minimal \(s\ge4m\) ayant plus de \(F(s)\) arêtes.
+Le cas de base découle de~\cite[théorème~1]{fg}. Ainsi \(s>4m\)
+et \(\delta(H)\ge\lceil s/4\rceil+250\).
+
+\paragraph{Exclusion d’une séparation.}
+Posons \(E(u)=\ext(u,C_{2m+1})\). D’après~\cite[théorème~1]{fg},
+\(E(u)\le m(u-1)\) pour \(1\le u\le4m-1\). En effet, le nombre
+extrémal est alors une somme de \(\binom h2\) avec \(h\le2m\)
+et \(\sum(h-1)=u-1\). Pour \(u=4m,4m+1\), la valeur
+\(\lfloor u^2/4\rfloor\) est au plus \((m+1)(u-1)\).
+Si \(H\) n’est pas 2-connexe, on couvre toutes ses arêtes par deux
+induits propres ayant un sommet en commun, d’ordres \(a\ge b\),
+avec \(a+b=s+1\). Si \(H\) est déconnecté, on adjoint un sommet d’une
+composante à la réunion des autres composantes. Puisque
+\(\delta(H)\ge1\), sa composante a un autre sommet et les deux
+induits sont propres.
+On a \(b\le4m+1\). Si \(a<4m\), la somme des deux bornes vaut
+au plus \(m(s-1)<F(s)\). Sinon, par minimalité,
+\[
+ e(H)\le F(a)+(m+1)(b-1)\le F(s),
+\]
+car les \(b-1\) derniers accroissements dépassent \(m+1\).
+Les deux cas contredisent le choix de \(H\).
+
+\paragraph{Obtention de la longueur impaire.}
+La borne de Dirac sur la circonférence~\cite{dirac} donne un cycle de
+longueur au moins \(\min(s,2\delta(H))\ge2m+1\). La maille est au
+plus quatre, sinon un sommet et ses deux premières couches de voisins
+réuniraient au moins \(1+\delta(H)^2>s\) sommets. Si \(H\) n’est
+pas biparti, on applique le théorème de Brandt, Faudree et
+Goddard~\cite[théorème~1.4]{bfg} avec \(\delta(H)\ge s/4+250\).
+Le graphe contient toutes les longueurs de sa maille à sa circonférence
+ou, dans le cas exceptionnel de maille impaire sept, toutes les
+longueurs de quatre à sa circonférence sauf cinq. Dans les deux cas,
+on obtient un \(C_{2m+1}\). Ainsi \(H\) est biparti. Sur les rampes
+finies plus courtes, l’argument du bicycle remplace ce théorème de degré.
+
+\subsection{Agrandir un sous-graphe biparti}
+
+Soient \(A,B\) les côtés d’un départ biparti bleu.
+Un chemin bleu de longueur \(2m-1\) entre les côtés
+empêche tout sommet extérieur de toucher les deux côtés.
+Un sommet à plusieurs attaches bleues s’ajoute au côté
+opposé. Deux sommets ajoutés au même côté ne peuvent
+être joints en bleu, car un chemin de \(2m-2\) arêtes dans
+l’ancienne coupe fermerait le cycle. Les longueurs se
+transportent aussi. Pour un nouveau bout, on prend une arête
+bleue vers une ancienne ancre et un chemin plus court
+d’une arête dans l’ancienne coupe. Deux attaches disponibles
+par nouveau bout garantissent des ancres distinctes.
+
+À l’ordre \(t=|A|+|B|\), avec \(p=8m+1-t\) sommets
+extérieurs dont \(q\) à attaches bleues multiples,
+\[
+ e(G_{\rm bleu})\le\left\lfloor t^2/4\right\rfloor
+        +p+(4m-5)q+\ext(p,C_{2m+1}).
+ \tag{4}
+\]
+En effet, les \(p-q\) sommets ayant au plus une attache envoient
+au plus \(p-q\) arêtes vers la coupe. Chacun des autres ne touche
+qu’un côté, stable en bleu, et contribue au plus \(4m-4\) arêtes.
+Au total, les arêtes entre la coupe et son extérieur sont donc au plus
+\((p-q)+(4m-4)q=p+(4m-5)q\).
+La borne de Füredi et Gunderson~\cite{fg} donne le terme extrémal des
+ordres concernés. La densité force ainsi un nombre minimal
+d’ajouts avant la saturation. Chaque couche coûte au plus
+deux unités au bas de la plage des longueurs prescrites.
+On contrôle donc simultanément l’ordre atteint et les
+longueurs encore disponibles. Un côté assez grand fournit
+un noyau rouge--vert. L’autre côté et les attaches simples
+donnent alors le pontage tricolore. Les autres cas utilisent
+les deux raccords suivants.
+
+\subsection{Le recouvrement de deux coupes}
+
+Dans le cas de deux coupes de couleurs distinctes, soient \(p,q\)
+les ordres des deux extérieurs. Le contrôle des côtés donne au plus
+\(3m\) sommets par côté, donc \(p,q\ge 2m+1\). Dans les cas retenus
+par le calcul, \(\lambda=5m+1-p-q>0\). Chaque ligne et chaque colonne
+du tableau des quatre intersections a une somme au moins égale
+à \(\lambda\). Le total est au moins \(8m+1-p-q\ge4\lambda\).
+
+Écrivons les lignes \((x,y)\) et \((z,w)\) de sorte que
+\(x+y\ge z+w=d\) et \(x\ge y\). Le nombre de paires traversant
+les deux coupes vaut
+\[
+ T=xw+yz=yd+(x-y)w.
+\]
+Si \(y\ge\lambda\), alors \(yd\ge\lambda^2\). Sinon,
+\(w\ge\lambda-y\). Pour \(y\le\lambda/2\), on a
+\(x+y\ge2\lambda\), donc
+\(T\ge\lambda y+2(\lambda-y)^2\ge\lambda^2\).
+Pour \(\lambda/2\le y<\lambda\), remplaçons d’abord \(w\) par
+\(\lambda-y\), puis utilisons \(x-y\ge4\lambda-d-2y\).
+Le coefficient de \(d\) est alors \(2y-\lambda\ge0\). En prenant
+\(d\ge\lambda\), il vient \(T\ge\lambda^2+2(\lambda-y)^2\).
+
+Chacune de ces paires manque dans au moins une des deux couleurs
+prescrites. Pour borner les défauts d’une coupe, on additionne sa
+capacité et le plafond des arêtes hors de la coupe, puis on retranche
+le nombre effectif d’arêtes de sa couleur. Le calcul du complément
+donne un total de défauts strictement inférieur à \(\lambda^2\)
+pour les 267 longueurs impaires de 49 à 581.
+
+\subsection{Un retour par les témoins extérieurs}
+Aux ordres supérieurs, une coupe et son extérieur suffisent.
+Le budget bleu donne un cœur de grand degré, composé de
+témoins simples. Des chemins de deux et trois arêtes dans
+ce cœur, raccordés aux deux longueurs retenues dans la coupe,
+montrent que ses attaches bleues occupent au plus une ancre.
+On enlève celle-ci. Les deux côtés et leurs liens vers le
+cœur sont alors rouge--vert.
+
+On choisit une couleur et \(g\) témoins qui y atteignent
+au moins la moitié du degré disponible. Un chemin de
+\(d=2m+1-2g\) arêtes se referme par alternance via les
+\(g\) témoins. Deux témoins qui ont assez d’ancres
+communes forment une transition forte. Une petite
+couverture par des chemins forts, intercalés avec des pivots,
+donne un ordre cyclique. Les ancres réservées donnent assez
+de choix pour les trois transitions modifiées lorsqu’on ouvre
+le cycle aux bouts prescrits.
+
+Pour obtenir des bouts compatibles, la borne chemin--cycle
+de Faudree, Lawrence, Parsons et Schelp~\cite{flps} garantit dans les
+plages utilisées, sur \(s\) sommets disponibles, un chemin
+d’ordre
+\[
+ \min\!\left(\left\lfloor(s+1)/2\right\rfloor,
+                2(s-2m)+1\right).
+\]
+Un chemin de \(q\) sommets et un écart \(D<q\le2D\)
+donnent \(q-D\) paires de bouts de fenêtres disjointes.
+Chaque échec impute un bout inadmissible distinct.
+Ces sommets fournissent des ancres dans la couleur opposée.
+Le retour suivant part de cette réserve et prend d’abord
+ses ancres dans l’autre côté. Une amorce impaire,
+des chemins courts et des singletons se raccordent par
+des témoins distincts. Une amorce manquante force des
+cliques et un chemin opposé aux bouts admissibles.
+
+Le calcul des ordres couplés garde le même ordre extérieur,
+les mêmes tailles de côtés, le cœur recruté et les capacités
+du retour. Si les tailles réelles sont \(a\le b\) avec
+\(a+b\ge M\), le couple
+\((i,M-i)\), où \(i=\min(a,\lfloor M/2\rfloor)\),
+est dominé coordonnée par coordonnée.
+Les calculs des réserves et des fenêtres pour
+\(291\le m\le1498\) figurent dans le complément et ses trois
+paliers fixes. Le raccord uniforme prend la suite à
+\(m=1499\), avec (3).
+
+\section{Assemblage, reproduction et relecture}\label{sec:assembly}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Parité & Indices & Pièce de preuve \\
+\midrule
+Pair \(n=2k\) & \(2\le k\le7\) & Petits cas et dossiers \(C_{12},C_{14}\) \\
+              & \(8\le k\le115\) & Rampes héréditaires finies \\
+              & \(k\ge116\) & Rampe paire uniforme \\
+Impair \(n=2m+1\) & \(2\le m\le6\) & Petits cas jusqu’à \(C_{13}\) \\
+                & \(7\le m\le23\) & Rampes courtes et départs tricolores \\
+                & \(24\le m\le290\) & Deux coupes \\
+                & \(291\le m\le1498\) & Ordres couplés et réserves de pivots \\
+                & \(m\ge1499\) & Rampe et raccord impairs uniformes \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Petites longueurs.}
+Les valeurs \(R_3(C_5)=17\) et \(R_3(C_7)=25\) sont
+connues~\cite{radziszowski}. Les preuves des deux cas suivants
+donnent déjà les valeurs exactes \(R_3(C_9)=33\)~\cite{hc9} et \(R_3(C_{11})=41\)~\cite{hc11}.
+Pour \(C_{13}\), la borne supérieure de 49 et le coloriage en quatre
+classes donnent \(R_3(C_{13})=49\)~\cite{hc13}. Dans le cas pair, il nous suffit
+d’utiliser \(R_3(C_{10})\le37\), \(R_3(C_{12})\le45\) et
+\(R_3(C_{14})\le53\). Pour les trois premières rampes impaires courtes, les calculs relatifs à \(C_{15}\),
+\(C_{17}\) et \(C_{19}\) donnent respectivement \(531<532\),
+\(693<694\) et \(874<876\).
+
+\paragraph{Couverture.}
+Le tableau regroupe les arguments par méthode. Le registre indiqué
+à l’annexe~\ref{app:evidence} répartit les indices en 29 intervalles
+pairs et 36 intervalles impairs. Pour chaque parité, le premier indice
+est 2, chaque intervalle commence au successeur du dernier indice du
+précédent et le dernier intervalle est infini. On obtient donc la borne
+supérieure pour tout \(n\ge4\). Avec la construction de la
+section~\ref{sec:statement}, cela établit le théorème~\ref{thm:main}.
+
+\clearpage
+\pdfbookmark[2]{Vérification dans Lean 4}{checklean}
+\subsection*{Vérification dans Lean 4}
+Le tableau classe les longueurs par méthode. Dans Lean, le théorème
+\code{master} teste d’abord si \(n\ge582\). Si cette condition est
+satisfaite, le lemme \code{annexA\_all\_from582} du module
+\code{MasterTail582} distingue les deux parités. Pour \(n=2k\),
+on utilise \code{EvenVariableCycle291}. Pour \(n=2m+1\), on utilise
+\code{CoupledOddBand291}. Les deux indices commencent à 291, d’où
+les premières longueurs 582 et 583. Le seuil 582 désigne donc un point
+d’entrée commun dans Lean. Les seuils \(2\cdot116=232\) et
+\(2\cdot1499+1=2999\) indiquent le début des estimations uniformes
+du tableau. En dessous de 582, le théorème maître combine cas individuels
+et intervalles finis.
+
+Le théorème \code{Erdos556External.MasterScopeR180.master}
+donne un cycle pour toute coloration symétrique.
+Le théorème \code{annexA} utilise les paires non ordonnées de
+l’annexe~\ref{app:formal} et \code{least\_order} donne un ordre minimal
+\(r\le4n-3\). Pour tout \(n\ge5\) impair, la construction en quatre classes
+de la preuve de \(C_{11}\) exclut chaque ordre \(N<4n-3\).
+Le corollaire \code{Erdos556External.OddEquality.odd\_exact}
+combine cette borne inférieure avec \code{master}.
+
+\paragraph{Contrôles du noyau.}
+Depuis un environnement vide, le noyau de Lean~4.34.1 a rejoué
+690\,718 déclarations pour les trois énoncés de la borne supérieure.
+Un autre rejeu depuis un environnement vide a vérifié 1\,924 déclarations
+pour la borne inférieure et les implications qui donnent l’égalité.
+Lean a ensuite vérifié localement \code{odd\_exact} avec le même théorème
+\code{master}.
+
+\paragraph{Axiomes et contrôle des sources.}
+Pour chacune des quatre déclarations, \mbox{\code{\#print axioms}}
+ne signale que \code{propext}, \code{Classical.choice} et \code{Quot.sound}.
+En particulier, ni \code{sorryAx} ni un axiome d’évaluation native
+ne figurent parmi leurs dépendances. L’examen des 8\,471 modules du
+projet ne relève aucun emploi de \code{sorry} ou de \code{native\_decide}.
+Sept modules de théorie des graphes proviennent du répertoire
+\code{D5} de \href{https://github.com/the-omega-institute/trureturing/tree/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph}{\code{trureturing}} (révision \code{d89d310fc52b}). Ils traitent
+de connexité, de chemins et de coloration des sommets. Avec 1\,290
+autres modules de bibliothèques, on arrive à 9\,768 modules. Les quatre
+modules de test sont comptés à part.
+
+\pdfbookmark[1]{Méthodologie de recherche et déclaration des outils}{method}
+\section*{Méthodologie de recherche et déclaration des outils}
+Episteme a mené l’exploration de la preuve sous la direction de l’auteur.
+Son moteur de raisonnement Episteme-R a coordonné les réductions
+candidates et les contrôles exacts. Par exemple, la réunion disjointe de
+\(K_{12}\) et de \(K_{18,19}\) a 408 arêtes sur 49 sommets, un nombre
+d’indépendance de 20 et aucun \(C_{13}\). Le seuil de 392 arêtes et la
+borne d’indépendance laissent donc subsister une couleur qui évite le
+cycle cherché. L’argument impair utilise les deux autres couleurs pour
+traiter cette obstruction.
+
+OpenAI Codex a servi d’interface en langage naturel pour relayer les
+instructions de l’auteur et a contribué à la rédaction et à la traduction.
+D’autres modèles de langage ont fourni des retours informels sur les
+stratégies intermédiaires. Les modèles de langage externes n’ont exercé
+aucune autorité épistémique dans la preuve.
+
+Episteme-R a coordonné l’assemblage des réductions et le suivi des
+obligations de preuve. Le Formaliseur mathématique d’Episteme a soumis
+les énoncés et leurs preuves à Lean et transmis les verdicts à Episteme-R.
+Les vérificateurs déterministes ont contrôlé les calculs finis. Le noyau
+de Lean~4 a vérifié les termes de preuve de manière indépendante. L’auteur assume la responsabilité du manuscrit et de ses
+conclusions.
+
+\clearpage
+\appendix
+\section{Énoncé formel}\label{app:formal}
+Pour chaque entier \(n\ge4\), posons \(V=\{0,\ldots,4n-4\}\) et
+\(I=\{0,\ldots,n-1\}\). Pour toute application
+\(\chi:\binom V2\to\{0,1,2\}\), il existe une application injective
+\(v:I\to V\) et une couleur \(a\in\{0,1,2\}\) telles que
+\[
+ \chi(\{v(i),v((i+1)\bmod n)\})=a\qquad (i\in I).
+\]
+L’indice \(n-1\) donne l’arête de fermeture. C’est la borne supérieure
+du théorème~\ref{thm:main}.
+
+Pour \(n\ge5\) impair et tout entier \(0\le r<4n-3\), il existe un
+coloriage de \(K_r\) sans \(C_n\) monochromatique. Il suffit de
+restreindre le coloriage en quatre classes de \(K_{4n-4}\) à
+\(r\) sommets. C’est la négation quantifiée de \code{odd\_exact}
+ci-dessous.
+
+\paragraph{Définitions.}
+Dans le dossier \code{Erdos556}, les fichiers \code{Statement.lean} et \code{RamseyBridge.lean} utilisent la convention suivante. Le type \code{Fin N} désigne les \(N\)
+premiers entiers naturels. Une paire de type \code{Edge} commence par
+son plus petit élément. Par injectivité et puisque \(n\ge4\), la valeur
+de \code{edgeColour} sur la diagonale n’intervient jamais.
+\begingroup
+\catcode`\∀=13 \catcode`\∃=13 \catcode`\→=13 \catcode`\≤=13
+\catcode`\∧=13 \catcode`\¬=13 \catcode`\⟨=13 \catcode`\⟩=13 \catcode`\×=13
+\def∀{\ensuremath{\forall}}\def∃{\ensuremath{\exists}}\def→{\ensuremath{\rightarrow}}
+\def≤{\ensuremath{\leq}}\def∧{\ensuremath{\wedge}}\def¬{\ensuremath{\neg}}
+\def⟨{\ensuremath{\langle}}\def⟩{\ensuremath{\rangle}}\def×{\ensuremath{\times}}
+\fontsize{8.6}{10.25}\selectfont
+\begin{verbatim}
+abbrev EdgeColouring (N : Nat) := Fin N → Fin N → Fin 3
+
+def next (i : Fin n) : Fin n :=
+  ⟨(i.val+1)%n, Nat.mod_lt _ (Nat.zero_lt_of_lt i.isLt)⟩
+def MonochromaticCycle (n : Nat) (colour : EdgeColouring N) : Prop :=
+  ∃ vertices : Fin n → Fin N, Function.Injective vertices ∧
+    ∃ c : Fin 3, ∀ i, colour (vertices i) (vertices (next i)) = c
+
+def RamseyProperty (n N : Nat) : Prop :=
+  ∀ colour : EdgeColouring N,
+    (∀ u v, colour u v = colour v u) → MonochromaticCycle n colour
+def MasterStatement : Prop := ∀ n : Nat, 4 ≤ n → RamseyProperty n (4*n-3)
+abbrev Edge (N : Nat) := {p : Fin N × Fin N // p.1 < p.2}
+
+def edgeColour (chi : Edge N → Fin 3) (u v : Fin N) : Fin 3 :=
+  if h : u < v then chi ⟨(u,v), h⟩
+  else if h' : v < u then chi ⟨(v,u), h'⟩ else 0
+def AnnexA (n N : Nat) : Prop :=
+  ∀ chi : Edge N → Fin 3, MonochromaticCycle n (edgeColour chi)
+def IsCycleRamseyNumber (n r : Nat) : Prop :=
+  RamseyProperty n r ∧ ∀ M < r, ¬ RamseyProperty n M
+\end{verbatim}
+\endgroup
+
+\paragraph{Énoncés contrôlés.}
+Chaque \code{example} de cet extrait de \code{Verify556.lean} demande
+à Lean de vérifier que la preuve nommée a le type affiché. Le premier
+test explicite l’arête de fermeture et le dernier vérifie la minimalité.
+\begingroup
+\catcode`\∀=13 \catcode`\∃=13 \catcode`\→=13 \catcode`\≤=13
+\catcode`\∧=13 \catcode`\¬=13 \catcode`\⟨=13 \catcode`\⟩=13 \catcode`\×=13
+\def∀{\ensuremath{\forall}}\def∃{\ensuremath{\exists}}\def→{\ensuremath{\rightarrow}}
+\def≤{\ensuremath{\leq}}\def∧{\ensuremath{\wedge}}\def¬{\ensuremath{\neg}}
+\def⟨{\ensuremath{\langle}}\def⟩{\ensuremath{\rangle}}\def×{\ensuremath{\times}}
+\fontsize{8.6}{10.25}\selectfont
+\begin{verbatim}
+open Erdos556
+open Erdos556External.MasterScopeR180
+open Erdos556External.OddEquality
+
+example : ∀ (n : Nat) (hn : 4 ≤ n),
+    ∀ colour : Fin (4*n-3) → Fin (4*n-3) → Fin 3,
+      (∀ a b, colour a b = colour b a) →
+      ∃ v : Fin n → Fin (4*n-3), Function.Injective v ∧
+        ∃ c : Fin 3, ∀ i, colour (v i)
+          (v ⟨(i.val+1)%n, Nat.mod_lt _ (Nat.lt_of_lt_of_le (by decide : 0 < 4) hn)⟩) = c :=
+  master
+
+example : ∀ n : Nat, 4 ≤ n → ∀ chi : Edge (4*n-3) → Fin 3,
+    MonochromaticCycle n (edgeColour chi) := annexA
+example : ∀ n : Nat, 4 ≤ n →
+    ∃ r : Nat, IsCycleRamseyNumber n r ∧ r ≤ 4*n-3 := least_order
+example : ∀ n : Nat, 5 ≤ n → n % 2 = 1 →
+    RamseyProperty n (4*n-3) ∧ ∀ r < 4*n-3, ¬ RamseyProperty n r := odd_exact
+\end{verbatim}
+\endgroup
+
+\section{Index des pièces de preuve}\label{app:evidence}
+\begingroup\small\raggedright\setlength{\parskip}{0pt}
+\paragraph{Lire la preuve.}
+Dans le dossier \code{proof/}, \code{PREUVE.md} présente la démarche et
+le registre bilingue \code{COUVERTURE.md} relie chaque intervalle au
+cas Lean correspondant. Les notes de \code{proof/notes/} détaillent les
+bornes sur les séparateurs (\code{common-lemmas.md}), le raisonnement
+pair uniforme (\code{threshold-116.md}), la croissance de la coupe
+bipartie (\code{layers.md} et \code{transport.md}) et le choix final
+de témoins distincts (\code{uniform-odd.md}).
+
+\paragraph{Suivre la preuve formelle.}
+Commencer par \code{Verify556.lean} à la racine des sources extraites.
+Dans \code{src/}, \code{ExactTypes.lean} contrôle les trois énoncés
+de la borne supérieure et \code{ExactOddTypes.lean} vérifie l’égalité
+impaire. Le théorème \code{annexA\_iff\_ramseyProperty} prouve
+l’équivalence des deux notions de coloriage pour \(n\ge2\).
+\code{MasterScopeR180.lean} assemble la borne supérieure.
+\code{OddExact556.lean} applique à cette borne l’implication de
+\code{OddLower556.lean}.
+
+\paragraph{Vérifier le passage à 582.}
+Ces quatre entrées consécutives repèrent le changement de preuve dans
+\code{MasterScopeR180.lean}. Les deux dernières passent par
+\code{MasterKnownCases} et \code{MasterTail582}, puis se séparent.
+\begin{center}
+\begin{tabular}{@{}rrll@{}}
+\toprule
+\(n\) & \(4n-3\) & Indice & Déclaration Lean \\
+\midrule
+580 & 2317 & \(k=290\) & \code{Even116Ramsey.from232} \\
+581 & 2321 & \(m=290\) & \code{Odd188Ramsey.ramsey\_extension} \\
+582 & 2325 & \(k=291\) & \code{EvenVariableCycle291.annexA\_all\_even\_from582} \\
+583 & 2329 & \(m=291\) & \code{CoupledOddBand291.annexA\_all\_odd\_from583} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Reproduction à partir des sources.}
+L’archive jointe est \code{lean/sources-lean-556.tar.gz}.
+Comparer son empreinte SHA-256 à celle de \code{lean/SHA256SUMS}.
+Avec Lean~4.34.1 et Python~3.11 ou ultérieur, lancer les commandes
+suivantes depuis \code{lean/} dans un répertoire de travail neuf.
+\begin{verbatim}
+tar -xzf sources-lean-556.tar.gz
+cd erdos-556-lean
+python3 -B replay.py --jobs 4 --build-dir ../verification-556
+\end{verbatim}
+Une reconstruction réussie se termine avec le code zéro et inscrit
+\code{SOURCE\_PASSED} dans \code{result.json}. Vérifier les quatre
+énoncés et les listes d’axiomes dans \code{Verify556.log}.
+Le parallélisme et la mémoire allouée sont réglables. Dans le dossier
+extrait \code{erdos-556-lean/}, les guides en français
+(\code{README.md}) et en anglais (\code{README.en.md}) détaillent
+la reprise, les ressources et le contrôle supplémentaire facultatif
+du noyau.
+
+\paragraph{Accès aux fichiers et citation.}
+Les deux éditions, les compléments de preuve et les sources Lean sont réunis
+sur Zenodo sous le DOI \href{https://doi.org/10.5281/zenodo.25523638}{\code{10.5281/zenodo.25523638}}.
+La même notice permet de télécharger séparément l’archive Lean.
+
+\paragraph{Vérification des sources.}
+Les 9\,768 modules ont été reconstruits à partir des sources avec
+Lean~4.34.1 au niveau de confiance zéro. La commande finale a contrôlé
+les reçus de 9\,765 modules de cette reconstruction et recompilé les
+trois modules de conclusion. Elle a renvoyé \code{SOURCE\_PASSED}.
+L’empreinte SHA-256 de l’archive est la suivante.
+\begin{verbatim}
+abad9a46f9bb79d7bef80ee4af9c273c7c0bd9cb93e9a860a8082e3f515f07d5
+\end{verbatim}
+\par\endgroup
+
+\renewcommand{\refname}{Références}
+
+\clearpage\small\raggedright\begin{thebibliography}{19}\setlength{\itemsep}{4pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{erdos} T. F. Bloom, \emph{Erd\H{o}s Problems}, problème~556. \url{https://www.erdosproblems.com/556}.
+\bibitem{kss} Y. Kohayakawa, M. Simonovits and J. Skokan,
+The 3-colored Ramsey number of odd cycles,
+\emph{Electron. Notes Discrete Math.} 19 (2005), 397--402.
+\href{https://doi.org/10.1016/j.endm.2005.05.053}{\mbox{doi:10.1016/j.endm.2005.05.053}}.
+\bibitem{js} M. Jenssen and J. Skokan,
+\href{https://arxiv.org/abs/1608.05705}{Exact Ramsey numbers of odd cycles via nonlinear optimisation},
+\emph{Adv. Math.} 376 (2021), article 107444.
+\href{https://doi.org/10.1016/j.aim.2020.107444}{\mbox{doi:10.1016/j.aim.2020.107444}}.
+\bibitem{bs} F. S. Benevides and J. Skokan,
+The 3-colored Ramsey number of even cycles,
+\emph{J. Combin. Theory Ser. B} 99 (2009), 690--708.
+\href{https://doi.org/10.1016/j.jctb.2008.12.002}{\mbox{doi:10.1016/j.jctb.2008.12.002}}.
+\bibitem{radziszowski} S. P. Radziszowski, \emph{Small Ramsey numbers},
+\emph{Electron. J. Combin.}, Dynamic Survey DS1.
+\href{https://doi.org/10.37236/21}{\mbox{doi:10.37236/21}}.
+\bibitem{mckay} N. Afzaly and B. D. McKay, \emph{Extremal graphs},
+\(H=\{C_{10}\}\), \(n=27\), \(e=111\). \url{https://users.cecs.anu.edu.au/~bdm/data/extremal.html}.
+
+\bibitem{bfg} S. Brandt, R. J. Faudree and W. Goddard,
+Weakly pancyclic graphs, \emph{J. Graph Theory} 27 (1998), 141--176.
+\href{https://doi.org/10.1002/(SICI)1097-0118(199803)27:3%3C141::AID-JGT3%3E3.0.CO;2-O}{\mbox{doi:10.1002/(SICI)1097-0118(199803)27:3<141::AID-JGT3>3.0.CO;2-O}}.
+\bibitem{grs} A. Gy\'arf\'as, C. C. Rousseau and R. H. Schelp,
+An extremal problem for paths in bipartite graphs,
+\emph{J. Graph Theory} 8 (1984), 83--95.
+\href{https://doi.org/10.1002/jgt.3190080109}{\mbox{doi:10.1002/jgt.3190080109}}.
+\bibitem{fg} Z. Füredi and D. S. Gunderson,
+\href{https://arxiv.org/abs/1310.6766}{Extremal numbers for odd cycles}, \emph{Combin. Probab. Comput.} 24 (2015), 641--645.
+\href{https://doi.org/10.1017/S0963548314000601}{\mbox{doi:10.1017/S0963548314000601}}.
+\bibitem{flps} R. J. Faudree, S. L. Lawrence, T. D. Parsons and R. H. Schelp,
+Path-cycle Ramsey numbers, \emph{Discrete Math.} 10 (1974), 269--277.
+\href{https://doi.org/10.1016/0012-365X(74)90122-8}{\mbox{doi:10.1016/0012-365X(74)90122-8}}.
+\bibitem{htriangle} C. Hissibini, \emph{Even Cycles in Triangle-Free Graphs at Ramsey Density},
+NDIKI Labs, prépublication v1.0.0 2026. \href{https://doi.org/10.5281/zenodo.25518988}{doi:10.5281/zenodo.25518988}.
+\bibitem{hsmall} C. Hissibini, \emph{Small Even Cases for Three-Colour Cycle Ramsey Bounds},
+NDIKI Labs, note technique 2026. \href{https://doi.org/10.5281/zenodo.25519020}{doi:10.5281/zenodo.25519020}.
+\bibitem{hc9} C. Hissibini, \emph{The Three-Colour Ramsey Number of the 9-Cycle},
+NDIKI Labs, 29 nov., rév. le 22 déc. 2026. \href{https://doi.org/10.5281/zenodo.25518912}{doi:10.5281/zenodo.25518912}.
+Archive logicielle du 27 nov. 2026, \href{https://doi.org/10.5281/zenodo.24605340}{doi:10.5281/zenodo.24605340}.
+\bibitem{hc11} C. Hissibini, \emph{The Three-Colour Ramsey Number of the 11-Cycle},
+NDIKI Labs, 1er déc., rév. le 22 déc. 2026. \href{https://doi.org/10.5281/zenodo.25519024}{doi:10.5281/zenodo.25519024}.
+\bibitem{hc13} C. Hissibini, \emph{Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle},
+NDIKI Labs, note technique 2026. \href{https://doi.org/10.5281/zenodo.25519055}{doi:10.5281/zenodo.25519055}.
+\bibitem{vinnor} vinnor,
+\href{https://github.com/vinnor/proof-ledger/blob/5c6ee46e8eeaf026ee09a6de0111f470c402ca18/erdos/erdos-556/erdos-556.tex}{\emph{The Bondy--Erdős bound for three-colour Ramsey numbers of cycles}},
+Proof Ledger, 14~déc.~2026. \code{vinnor/proof-ledger@5c6ee46e8eea}.
+\bibitem{russell} A.~J.~D.~Russell,
+\emph{A Regularity-Free Resolution of the Bondy--Erdős Three-Color Cycle Ramsey Conjecture},
+Zenodo, v1.0.0, 16 déc. 2026.
+\href{https://doi.org/10.5281/zenodo.25295771}{doi:10.5281/zenodo.25295771}.
+\bibitem{ns} V. Nikiforov and R. H. Schelp, \emph{Cycles and stability},
+\emph{J. Combin. Theory Ser. B} 98 (2008), 69--84.
+\href{https://doi.org/10.1016/j.jctb.2007.05.001}{doi:10.1016/j.jctb.2007.05.001}.
+\href{https://arxiv.org/abs/math/0602627}{arXiv:math/0602627}.
+\bibitem{dirac} G. A. Dirac, Some theorems on abstract graphs,
+\emph{Proc. London Math. Soc.} (3) 2 (1952), 69--81.
+\href{https://doi.org/10.1112/plms/s3-2.1.69}{doi:10.1112/plms/s3-2.1.69}.
+\end{thebibliography}
+\end{document}

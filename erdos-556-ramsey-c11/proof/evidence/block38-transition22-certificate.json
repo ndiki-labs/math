@@ -1,0 +1,518 @@
+{
+  "automatic_reinsertion_degrees": [
+    0,
+    1
+  ],
+  "bipartite_transition_profiles": [
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 10,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 12,
+      "edge_floor": 111,
+      "endpoint_degree_floor_if_not_a_leaf": 2,
+      "good_vertices_in_smaller_side_floor": 8,
+      "leaf_possible": true,
+      "minimum_degree_in_bipartite_remainder": 1,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 2
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 11,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 12,
+      "edge_floor": 110,
+      "endpoint_degree_floor_if_not_a_leaf": 2,
+      "good_vertices_in_smaller_side_floor": 8,
+      "minimum_degree_in_bipartite_remainder": 2,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 3
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 12,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 14,
+      "edge_floor": 109,
+      "endpoint_degree_floor_if_not_a_leaf": 3,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 3,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 4
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 13,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 16,
+      "edge_floor": 108,
+      "endpoint_degree_floor_if_not_a_leaf": 4,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 4,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 5
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 14,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 18,
+      "edge_floor": 107,
+      "endpoint_degree_floor_if_not_a_leaf": 5,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 5,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 6
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 15,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 20,
+      "edge_floor": 106,
+      "endpoint_degree_floor_if_not_a_leaf": 6,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 6,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 7
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 5,
+      "defect_cap": 16,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 22,
+      "edge_floor": 105,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        11,
+        11
+      ],
+      "removed_minimum_degree": 8
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 9,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 11,
+      "edge_floor": 111,
+      "endpoint_degree_floor_if_not_a_leaf": 2,
+      "good_vertices_in_smaller_side_floor": 7,
+      "leaf_possible": true,
+      "minimum_degree_in_bipartite_remainder": 1,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 2
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 10,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 11,
+      "edge_floor": 110,
+      "endpoint_degree_floor_if_not_a_leaf": 2,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 2,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 3
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 11,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 13,
+      "edge_floor": 109,
+      "endpoint_degree_floor_if_not_a_leaf": 3,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 3,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 4
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 12,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 15,
+      "edge_floor": 108,
+      "endpoint_degree_floor_if_not_a_leaf": 4,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 4,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 5
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 13,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 17,
+      "edge_floor": 107,
+      "endpoint_degree_floor_if_not_a_leaf": 5,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 5,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 6
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 14,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 19,
+      "edge_floor": 106,
+      "endpoint_degree_floor_if_not_a_leaf": 6,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 6,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 7
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 6,
+      "defect_cap": 15,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 21,
+      "edge_floor": 105,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 5,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        12,
+        10
+      ],
+      "removed_minimum_degree": 8
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 6,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 12,
+      "edge_floor": 111,
+      "endpoint_degree_floor_if_not_a_leaf": 3,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 3,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 2
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 7,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 10,
+      "edge_floor": 110,
+      "endpoint_degree_floor_if_not_a_leaf": 2,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 2,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 3
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 8,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 12,
+      "edge_floor": 109,
+      "endpoint_degree_floor_if_not_a_leaf": 3,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 3,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 4
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 9,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 14,
+      "edge_floor": 108,
+      "endpoint_degree_floor_if_not_a_leaf": 4,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 4,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 5
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 10,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 16,
+      "edge_floor": 107,
+      "endpoint_degree_floor_if_not_a_leaf": 5,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 5,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 6
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 11,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 18,
+      "edge_floor": 106,
+      "endpoint_degree_floor_if_not_a_leaf": 6,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 6,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 7
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 7,
+      "defect_cap": 12,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 20,
+      "edge_floor": 105,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 5,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        13,
+        9
+      ],
+      "removed_minimum_degree": 8
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 1,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 19,
+      "edge_floor": 111,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 8,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 2
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 2,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 17,
+      "edge_floor": 110,
+      "endpoint_degree_floor_if_not_a_leaf": 6,
+      "good_vertices_in_smaller_side_floor": 8,
+      "minimum_degree_in_bipartite_remainder": 6,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 3
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 3,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 15,
+      "edge_floor": 109,
+      "endpoint_degree_floor_if_not_a_leaf": 5,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 5,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 4
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 4,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 13,
+      "edge_floor": 108,
+      "endpoint_degree_floor_if_not_a_leaf": 4,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 4,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 5
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 5,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 15,
+      "edge_floor": 107,
+      "endpoint_degree_floor_if_not_a_leaf": 5,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 5,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 6
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 6,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 17,
+      "edge_floor": 106,
+      "endpoint_degree_floor_if_not_a_leaf": 6,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 6,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 7
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 8,
+      "defect_cap": 7,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 19,
+      "edge_floor": 105,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 6,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        14,
+        8
+      ],
+      "removed_minimum_degree": 8
+    },
+    {
+      "common_neighbours_after_exclusions_in_larger_side_floor": 9,
+      "defect_cap": 0,
+      "defect_floor_if_no_good_neighbour_away_from_endpoint": 18,
+      "edge_floor": 105,
+      "endpoint_degree_floor_if_not_a_leaf": 7,
+      "good_vertices_in_smaller_side_floor": 7,
+      "minimum_degree_in_bipartite_remainder": 7,
+      "parts": [
+        15,
+        7
+      ],
+      "removed_minimum_degree": 8
+    }
+  ],
+  "block_order": 38,
+  "complete_core_extension": {
+    "block_cap_with_at_most_six_multiple_attachments": 260,
+    "block_cap_without_another_multiple_attachment_after_extension": 251,
+    "complete_core_parts": [
+      11,
+      10
+    ],
+    "complete_core_paths": [
+      {
+        "parts": [
+          10,
+          11
+        ],
+        "paths_per_pair": {
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "parts": [
+          11,
+          10
+        ],
+        "paths_per_pair": {
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "final_extension_order": 29,
+    "first_extension_order": 28,
+    "interior_path_lengths_for_extension": {
+      "new_new_for_length_five": [
+        3
+      ],
+      "new_new_opposite_sides": [
+        5,
+        7
+      ],
+      "new_new_same_side": [
+        4,
+        6
+      ],
+      "old_new_for_length_five": [
+        4
+      ],
+      "old_new_opposite_sides": [
+        6,
+        8
+      ],
+      "old_new_same_side": [
+        5,
+        7
+      ]
+    },
+    "minimum_edges_in_block": 268
+  },
+  "excluded_first_bipartite_transition_order": 22,
+  "leaf_profiles": [
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      10
+    ]
+  ],
+  "local_exception_edges_with_reinsertion": 113,
+  "preceding_edge_floor": 113,
+  "preceding_nonbipartite_order": 23,
+  "remaining_first_bipartite_transition_orders": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "remaining_largest_block_orders": [
+    38,
+    39,
+    40,
+    41
+  ],
+  "removed_minimum_degree_cap": 8,
+  "schema_version": "episteme.research.erdos-556-c11-block38-transition22.v1"
+}

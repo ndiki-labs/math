@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=23mm,vmargin=18mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Petites longueurs paires et bornes de Ramsey à trois couleurs pour les cycles},pdflang={fr}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\begin{center}
+{\Large\bfseries Petites longueurs paires et bornes de Ramsey à trois couleurs pour les cycles\par}
+\medskip
+Christian Hissibini \quad $\cdot$ \quad NDIKI Labs\\[3pt]
+{\small Supplément technique · 12 décembre 2026 · Non évalué par les pairs}
+\end{center}
+\section*{Les quatre bornes}
+Soit $R_3(C_n)$ le plus petit $N$ tel que tout coloriage des arêtes de $K_N$ en trois couleurs contienne un cycle monochromatique sur $n$ sommets distincts. Les cordes sont permises. On peut restreindre tout coloriage d’un graphe complet plus grand à $N$ sommets. Chaque borne de la colonne centrale entraîne donc $R_3(C_n)\le 4n-3$.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+$n$ & $R_3(C_n)$ & $4n-3$ \\
+\midrule
+4 & $11$ & 13\\
+6 & $12$ & 21\\
+8 & $16$ & 29\\
+10 & $\le 27$ & 37\\
+\bottomrule
+\end{tabular}
+\end{center}
+Pour $n=4,6,8$, les valeurs diagonales à trois couleurs proviennent du tab. XII de la synthèse de Radziszowski [1].
+\section*{Comptage des arêtes pour le cycle de longueur dix}
+La table d’Afzaly et McKay [2] donne $\operatorname{ex}(27,C_{10})=111$. Cette entrée ne porte pas la marque d’une simple borne inférieure. Si un coloriage de $K_{27}$ évitait tout $C_{10}$ monochromatique, chaque couleur compterait au plus 111 arêtes. Les trois classes partitionnent les arêtes, or
+\[
+3\cdot111=333<351=\binom{27}{2}.
+\]
+Cette contradiction donne la dernière inégalité du tableau.
+\section*{Portée du calcul}
+Dans le dossier extrait, lancer \texttt{python3 -B check\_arithmetic.py} et comparer la sortie à \texttt{RESULT.json}. Le programme vérifie les inégalités sous les hypothèses consignées dans \texttt{SOURCES.json}. Il ne reproduit ni les énumérations citées ni une preuve Lean.
+\section*{Méthodologie de recherche et déclaration des outils}
+Sous la direction de l’auteur, Episteme a soutenu l’exploration mathématique. Episteme-R en a coordonné les étapes. OpenAI Codex a relayé les consignes de l’auteur et a aidé à la rédaction et à la traduction. Les modèles de langage externes n’ont exercé aucune autorité épistémique dans la preuve. L’auteur assume la responsabilité de cette note et de ses conclusions.
+\section*{Références}
+{\small
+[1] S. P. Radziszowski, \href{https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf\#page=61}{\emph{Small Ramsey Numbers}}, DS1.18 (2026), \S\,6.3.1, tab. XII, p.~61. \href{https://doi.org/10.37236/21}{doi:10.37236/21}.\par
+[2] N. Afzaly et B. D. McKay, \href{https://users.cecs.anu.edu.au/~bdm/data/extremal.html}{\emph{Extremal Graphs and Turán numbers}}, $H=\{C_{10}\}$, $n=27$.}
+
+\par\smallskip{\footnotesize\copyright~2026 Christian Hissibini \quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} \quad $\cdot$ \quad Code MIT}
+\end{document}

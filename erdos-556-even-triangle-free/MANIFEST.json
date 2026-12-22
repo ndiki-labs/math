@@ -1,0 +1,82 @@
+{
+  "author": "Christian Hissibini",
+  "affiliation": "NDIKI Labs",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "sha256": "8288f2a41039d268da82ab4d53376198cf377109eab05eae2b778d9cda35cdc6"
+    },
+    {
+      "path": "CITATION.bib",
+      "sha256": "97b52b2e4eace9800f2c013dc34bfabb61899da6db83eaffcc8036a70ec67a6b"
+    },
+    {
+      "path": "CITATION.md",
+      "sha256": "a973e9757e789943dcc120c2ebdc1ee728ae9cf48dd68fb8eb2aec25b4734113"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "5c6fb55155a9916f2c86d98538efcaeb1f369a8fe432bd67a6b7390ec2bfec4b"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "sha256": "ffbab03f1fa67f06977e31fb96036f25139376cd5af0a4abdff88ced4aae595c"
+    },
+    {
+      "path": "MANUSCRIPT.pdf",
+      "sha256": "6eaac267779152dd52ff578386685abc89ca84bcb9d15778c3d365c17eb982b6"
+    },
+    {
+      "path": "MANUSCRIPT.tex",
+      "sha256": "aea776a6b83b07247c384e753b4ae8853bd41f964d1113376e0c90fd335ce580"
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "sha256": "ecbd027e82525e948ac45aaf1a5c853632a1a705dbae27751ef485d81b7acda3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "dfde223f93f4654044b2976a31b3e21463440f0e27b4c34d521bb821e7e6e668"
+    },
+    {
+      "path": "VERSION.json",
+      "sha256": "a74a16877f0e6bd951e09aef94f0e6b5a73fd8864002a902d4b3246c41d9176f"
+    },
+    {
+      "path": "fr/AUDIT.md",
+      "sha256": "9d11d56e9a8e5fe694c1423e98bb843f7de958c98e2934d3cb9a717fb4372388"
+    },
+    {
+      "path": "fr/MANUSCRIT.pdf",
+      "sha256": "3c8b7627bae738e45540cb0913f2d04515d1e3887e1928d8dab06e4ebc452617"
+    },
+    {
+      "path": "fr/MANUSCRIT.tex",
+      "sha256": "15e2213e2a8182b32ae98321d1655c3473d757cdfa3de424e22ab2f7bb6800af"
+    },
+    {
+      "path": "fr/METHODOLOGIE.md",
+      "sha256": "73035451b9cacf105113d8e8a095bc59badf71efcff9cc8cd6e45a038623387f"
+    },
+    {
+      "path": "fr/README.md",
+      "sha256": "3028c6bb6501c60388b44f63d2e0cb32f2578b800577092c980b425221736a5b"
+    },
+    {
+      "path": "proof/check_algebra.py",
+      "sha256": "7366f62a1a4048bcefe5895ffe71a334038391810ee31fb44678097cac05be6f"
+    },
+    {
+      "path": "proof/expected-result.json",
+      "sha256": "f36bc203b694a467019aa67d8c35e37321b175e00bdbc0e79dcfa40518e01b68"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "dd4a943da88260f3e84cdc9b7e5ed6b23d7e9752b78eb69f1600cae05cb326e2"
+    }
+  ]
+}

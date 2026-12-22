@@ -1,0 +1,196 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=27mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\fi
+\usepackage{amsmath,booktabs,tabularx}
+\usepackage[unicode,hidelinks]{hyperref}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{2pt plus 0.5pt}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+
+\newtheorem{theorem}{Theorem}
+\hypersetup{
+    pdftitle={Even Cycles in Triangle-Free Graphs at Ramsey Density},
+    pdfauthor={Christian Hissibini},
+    pdfsubject={Working manuscript for mathematical review},
+    pdflang={en-GB},
+    pdfdisplaydoctitle=true
+}
+\title{\bfseries Even Cycles in Triangle-Free Graphs at Ramsey Density}
+\author{Christian Hissibini\\[2pt]\small NDIKI Labs}
+\date{12 December 2026 · Revised 22 December 2026\\\small Preprint -- not peer reviewed\\\small Version 1.0.0\\\small\copyright~2026 Christian Hissibini. Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\hypersetup{pdflang={en-GB},pdfsubject={Preprint 1.0.0; not peer reviewed}}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every integer $k\ge2$, a triangle-free graph on $8k-3$ vertices
+with at least one third of the edges of the complete graph contains
+a cycle of length $2k$. We count quadrilaterals by their edges and
+by their opposite vertex pairs. A bipartite path bound controls the first
+count, including at low-degree vertices, and a common affine lower bound
+for two quadratic degree expressions gives the contradiction. It follows
+that every colour attaining one third of the edges in a three-colouring
+counterexample to the even-cycle case of Erdős Problem 556 contains a
+triangle.
+\end{abstract}
+\section{Statement and consequence}
+\begin{theorem}\label{thm:main}
+Let $k\ge2$ be an integer and let $G$ be a finite simple triangle-free graph
+with $N=8k-3$ vertices. If $e(G)\ge \lceil\binom{N}{2}/3\rceil$, then
+$G$ contains $C_{2k}$.
+\end{theorem}
+Here $C_m$ is a cycle on $m$ distinct vertices. Chords are allowed.
+Erdős Problem 556 asks whether $R_3(C_m)\le4m-3$ for all $m\ge4$,
+where $R_3(C_m)$ is the least order at which every three-colouring of
+a complete graph contains a monochromatic $C_m$~\cite{erdos}.
+Theorem~\ref{thm:main} gives a restriction on a counterexample for
+$m=2k$. At least one colour has one third of the edges, and every colour
+with that many edges must contain a triangle.
+\section{Two counts of quadrilaterals}
+Set $c=k-2$ and first assume $c\ge1$. In any triangle-free $C_{2c+4}$-free
+graph, write $n$ for the order, $e$ for the size, $d(v)$ for the degree of
+$v$, $Q=\binom n2$, $S=\sum_v\binom{d(v)}2$, and $q_4$ for the number of
+quadrilaterals, counted without orientation or choice of initial vertex.
+For an edge $uv$, the sets $A=N(u)\setminus\{v\}$ and
+$B=N(v)\setminus\{u\}$ are disjoint independent sets. Their bipartite
+graph has no path on $2c+2$ vertices. Such a path has endpoints in
+opposite parts and gives a $C_{2c+4}$ on adjoining $uv$ and the two
+edges to its endpoints.
+
+For part sizes $a\le b$, the theorem of Gyárfás, Rousseau and
+Schelp~\cite[Theorem~1 and Table~III]{grs} bounds the number of edges by
+$ab$ for $a\le c$, $cb$ for $c\le a\le2c$, and $c(a+b-2c)$ for
+$a\ge2c$. In all cases, with $x_+=\max(x,0)$,
+\begin{equation}\label{eq:local}
+ e(A,B)\le c(a+b-2c)+c(2c-a)_++c(2c-b)_+.
+\end{equation}
+Indeed, when $a\le2c$ the first correction makes the bound at least
+$cb$. Each quadrilateral contributes four times. Summing~\eqref{eq:local}
+and using $\sum_{uv\in E(G)}(d(u)+d(v)-2)=2S$ gives
+\begin{equation}\label{eq:upper}
+ 4q_4\le2c(S-ce)+c\sum_v d(v)(2c+1-d(v))_+ .
+\end{equation}
+For an unordered nonadjacent pair, let $j$ be the number of common
+neighbours. Triangle-freeness implies that $\sum j=S$ over these pairs,
+and $\sum\binom j2=2q_4$ counts the opposite pairs of quadrilaterals.
+For real $r$, putting $T=(r+1/2)^2/2$ gives
+$\binom j2-rj+T=(j-r-1/2)^2/2\ge0$. Thus
+\begin{equation}\label{eq:lower}
+ 2q_4\ge rS-T(Q-e).
+\end{equation}
+
+\section{A common lower bound for both degree ranges}
+Assume $c\ge4$, set $n=N=8c+13$, and take $r=4c/3$. Combining
+\eqref{eq:upper} and \eqref{eq:lower} yields
+\[
+ \sum_v F(d(v))+(T+c^2)e\le TQ,\qquad
+ F(d)=(r-c)\binom d2-\frac c2 d(2c+1-d)_+.
+\]
+Let $\lambda=c^2+c/3$ and $J=\tfrac32c(c+1/2)^2$. The following
+identities give $F(d)\ge\lambda d-J$ for every degree:
+\[
+ F(d)-\lambda d+J=
+ \begin{cases}
+ \dfrac{2c}{3}\left(d-\dfrac32(c+1/2)\right)^2,& d\le2c+1,\\[4pt]
+ \dfrac c6\left(d-3(c+1/2)\right)^2,& d\ge2c+1 .
+ \end{cases}
+\]
+Summing over $v\in V(G)$ and using $\sum_v d(v)=2e$ gives
+$(2\lambda+T+c^2)e\le TQ+JN$. Since the coefficient of $e$
+is positive, substituting $e\ge Q/3$ gives
+\[
+ (c^2+2\lambda-2T)(N-1)\le6J.
+\]
+With $t=c-4$, subtracting the right-hand side and multiplying by $36$
+gives
+\[
+ 28c^3+12c^2-441c-108
+ =112+999t+348t^2+28t^3>0.
+\]
+This proves the result for $k\ge6$ at the original order, without a
+minimum-degree assumption.
+
+\section{The four initial values}
+For $k=2$, $N=13$ and $e\ge26$. If $q_4=0$, each nonadjacent pair has
+at most one common neighbour, so $S\le78-e$. By Cauchy--Schwarz,
+$S\ge 2e^2/13-e$. This would give $2e^2\le1014$, whereas $2e^2\ge1352$.
+
+For $k=3,4,5$, delete vertices of degree at most $2c$ while possible.
+If this deletes the entire graph, stop at the stage with $4c$ vertices.
+Mantel's inequality gives at most $4c^2$ edges at that stage. It follows
+that the initial size was at most $2c(N-4c)+4c^2=12c^2+26c$.
+The lower threshold $N(N-1)/6$ exceeds this by
+$(78+22c-4c^2)/3>0$ for $c=1,2,3$. For completeness, Mantel's inequality
+follows from $d(u)+d(v)\le n$ on each edge of a triangle-free graph:
+summing gives $\sum_v d(v)^2\le ne$, while Cauchy--Schwarz gives
+$4e^2/n\le\sum_v d(v)^2$.
+
+Otherwise the residual graph has order $n$ in $[4c+2,N]$, since the
+disjoint neighbourhoods of the ends of an edge have size at least
+$2c+1$ each. Its size is at least
+$M(n)/3$, with $M(n)=6cn-16c^2+22c+78>0$. The correction term in
+\eqref{eq:upper} vanishes. For a nonnegative integer $j$,
+$\binom j2\ge(c+2)j-B_0$ with $B_0=\binom{c+3}{2}$, because the
+difference is $(j-c-2)(j-c-3)/2$. The lower count with this bound yields
+$2S+(B_0+c^2)e\le B_0Q$. Using $S\ge2e^2/n-e$ and $e\ge M(n)/3$
+forces $P_c(n)\le0$, where
+\[
+ P_c(n)=16M(n)^2+6((c+2)(c+3)+2c^2-4)nM(n)
+       -9(c+2)(c+3)n^2(n-1).
+\]
+In fact $P_c(n)>0$ throughout that interval. With $L=4c+2$ and
+$h=N-L$, its degree-three Bernstein coefficients are
+$P_c(L)$, $P_c(L)+hP'_c(L)/3$, $P_c(N)-hP'_c(N)/3$, and $P_c(N)$.
+They are the following integers. The Bernstein basis is nonnegative
+on the interval and sums to one.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$c$&First&Second&Third&Fourth\\
+\midrule
+1&254160&364320&406980&17640\\
+2&601264&986736&1229252&94192\\
+3&1259496&2233224&3006990&295704\\
+\bottomrule
+\end{tabular}
+\end{center}
+This final contradiction completes Theorem~\ref{thm:main}.
+
+\section{Reproduction and review}
+The preceding sections give the graph deductions. From the article directory, run \begin{quote}\small\ttfamily python3 -B verify.py\end{quote} This uses only the Python standard library and recomputes the polynomial identities and Bernstein table. These calculations verify the algebra only. This preprint does not include a Lean proof. External review of the manuscript remains pending.
+
+\section*{Research methodology and tool disclosure}
+Episteme supported structured proof exploration under the author's direction. Episteme-R coordinated the reductions. Deterministic checks address the finite calculations stated in the proof materials. The mathematical justification rests on the written deductions and the checks whose scope is specified in the reproduction sections. OpenAI Codex served as the natural-language interface for relaying the author's instructions to Episteme and assisted with drafting, translation and editorial preparation. Other language models supplied informal feedback on intermediate strategies. External language models held no epistemic authority in the proof. The author takes responsibility for the manuscript and its conclusions.
+
+\appendix
+\section{Formal statement}
+Write $[N]=\{0,\ldots,N-1\}$. For every $k\ge2$, let
+$E\subseteq\binom{[8k-3]}2$. Assume $3|E|\ge\binom{8k-3}{2}$ and
+that no three distinct vertices have all three pairs in $E$.
+There exists an injective map $v:\{0,\ldots,2k-1\}\to[8k-3]$ satisfying
+$\{v(i),v((i+1)\bmod 2k)\}\in E$ for every index $i$.
+\begin{thebibliography}{2}
+\bibitem{erdos} T. F. Bloom, \emph{Erdős Problems}, no.~556.
+\href{https://www.erdosproblems.com/556}{Problem statement}.
+\bibitem{grs} A. Gyárfás, C. C. Rousseau and R. H. Schelp,
+\emph{An extremal problem for paths in bipartite graphs}.
+J. Graph Theory \textbf{8} (1984), 83--95.
+\doi{10.1002/jgt.3190080109}.
+\end{thebibliography}
+\end{document}

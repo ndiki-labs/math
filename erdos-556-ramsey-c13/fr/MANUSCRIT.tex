@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=22mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Éléments de preuve pour le nombre de Ramsey à trois couleurs du cycle de longueur treize},pdflang={fr}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\begin{center}
+{\Large\bfseries Éléments de preuve pour le nombre de Ramsey à trois couleurs du cycle de longueur treize\par}
+\medskip
+Christian Hissibini \quad $\cdot$ \quad NDIKI Labs\\[3pt]
+{\small Supplément technique · 12 décembre 2026 · Non évalué par les pairs}
+\end{center}
+\section*{Un coloriage sur 48 sommets}
+Ce dossier documente l’argument pour $R_3(C_{13})=49$. Un cycle monochromatique doit avoir 13 sommets distincts. Les cordes sont permises.
+
+Étiqueter chaque sommet par $(i,j,t)$ avec $i,j\in\{0,1\}$ et $1\le t\le12$. Colorier une arête en bleu si les $i$ diffèrent, en vert si les $i$ coïncident et que les $j$ diffèrent, en rouge sinon. Les graphes bleu et vert sont bipartis. Le rouge est la réunion disjointe de quatre copies de $K_{12}$. Aucune couleur ne contient de $C_{13}$, d’où $R_3(C_{13})\ge49$.
+\section*{Lecture de la borne supérieure}
+La preuve dans \texttt{PREUVE.md} part d’un coloriage de $K_{49}$ sans $C_{13}$ monochromatique. La première réduction borne à 20 le nombre d’indépendance de chaque couleur. La plus dense contient au moins $\binom{49}{2}/3=392$ arêtes. Si chaque bloc a au plus 35 sommets, le calcul par blocs donne au plus 378 arêtes. Un bloc a donc entre 36 et 49 sommets.
+
+Le fichier \texttt{AUDIT.md} relie les arguments sur les blocs, la maille impaire et les cliques. À l’ordre 49, le calcul final part de 127 profils de triangle, 35 de $K_4$ et 9 de $K_5$. Dans \texttt{DERNIERS-PROFILS.md}, un chemin extérieur de $p$ arêtes donne avec les deux attaches une oreille de longueur $p+2$. Ainsi, $p=11$ donne une oreille de longueur 13.
+\section*{Reproduction et portée}
+Utiliser Python 3.10 ou ultérieur, assertions activées. À la racine du dossier extrait, lancer
+\begin{verbatim}
+python3 -B review/check_initial_reductions.py
+python3 -B verify.py --terminal-profiles
+\end{verbatim}
+Ces programmes contrôlent des réductions initiales, les bornes numériques et les profils finaux à partir des données consignées. Les implications de graphe demandent une relecture distincte. Ce supplément ne revendique aucune certification intégrale par Lean.
+\section*{Méthodologie de recherche et déclaration des outils}
+Sous la direction de l’auteur, Episteme a soutenu l’exploration mathématique. Episteme-R en a coordonné les étapes. OpenAI Codex a relayé les consignes de l’auteur et a aidé à la rédaction et à la traduction. Les modèles de langage externes n’ont exercé aucune autorité épistémique dans la preuve. L’auteur assume la responsabilité de cette note et de ses conclusions.
+
+\par\smallskip{\footnotesize\copyright~2026 Christian Hissibini \quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} \quad $\cdot$ \quad Code MIT}
+\end{document}

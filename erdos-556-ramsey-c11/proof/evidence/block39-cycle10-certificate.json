@@ -1,0 +1,65 @@
+{
+  "chord_search_states": 538,
+  "excluded_block_order": 39,
+  "exterior_unlabelled_graphs": 34,
+  "fixed_cycle_order": 10,
+  "profiles_checked": 744,
+  "profiles_with_exterior_minimum_degree_at_least_four": 64,
+  "profiles_with_some_exterior_vertex_of_degree_three": 680,
+  "reattachment_checks": [
+    {
+      "edge_counts_17_16_15": [
+        62,
+        56,
+        51
+      ],
+      "eligible_rests": 156,
+      "first_reattachments_allowing_H17_degree_floor": 0,
+      "first_reattachments_without_C11": 0,
+      "joint_reattachments_with_long_cycle": 0,
+      "joint_reattachments_without_C11": 0
+    },
+    {
+      "edge_counts_17_16_15": [
+        62,
+        57,
+        52
+      ],
+      "eligible_rests": 18,
+      "first_reattachments_allowing_H17_degree_floor": 0,
+      "first_reattachments_without_C11": 0,
+      "joint_reattachments_with_long_cycle": 0,
+      "joint_reattachments_without_C11": 0
+    },
+    {
+      "edge_counts_17_16_15": [
+        62,
+        57,
+        53
+      ],
+      "eligible_rests": 0,
+      "first_reattachments_allowing_H17_degree_floor": 0,
+      "first_reattachments_without_C11": 0,
+      "joint_reattachments_with_long_cycle": 0,
+      "joint_reattachments_without_C11": 0
+    },
+    {
+      "edge_counts_17_16_15": [
+        63,
+        57,
+        52
+      ],
+      "eligible_rests": 18,
+      "first_reattachments_allowing_H17_degree_floor": 0,
+      "first_reattachments_without_C11": 0,
+      "joint_reattachments_with_long_cycle": 0,
+      "joint_reattachments_without_C11": 0
+    }
+  ],
+  "remaining_largest_block_orders": [
+    40,
+    41
+  ],
+  "retained_rests_with_distinguished_cycle": 174,
+  "schema_version": "episteme.research.erdos-556.c11-block39-cycle10.v1"
+}

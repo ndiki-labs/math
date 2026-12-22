@@ -1,0 +1,569 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=26mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\fi
+\usepackage{amsmath,amssymb}
+\usepackage{fancyvrb}
+\newcommand{\leanarrow}{\ensuremath{\rightarrow}}
+\newcommand{\leanexists}{\ensuremath{\exists}}
+\newcommand{\leanand}{\ensuremath{\wedge}}
+\newcommand{\leanforall}{\ensuremath{\forall}}
+\newcommand{\leannot}{\ensuremath{\neg}}
+\DefineVerbatimEnvironment{LeanBlock}{Verbatim}{fontsize=\scriptsize,commandchars=\\\{\}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[unicode,hidelinks]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{2pt plus 0.5pt}
+
+\hypersetup{
+  pdftitle={The Three-Colour Ramsey Number of the 11-Cycle},
+  pdfauthor={Christian Hissibini},
+  pdfsubject={Preprint for independent review},
+  pdflang={en-GB},
+  pdfdisplaydoctitle=true
+}
+
+\title{\bfseries The Three-Colour Ramsey Number of the 11-Cycle}
+\author{Christian Hissibini\\[2pt]\small NDIKI Labs}
+\date{1 December 2026 · Revised 22 December 2026\\\small Preprint · Independent review pending}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove \(R_3(C_{11})=41\).
+The lower bound comes from a colouring on 40
+vertices arranged in four blocks of ten. For the upper bound we first
+show that the independence number of each colour graph in a putative
+counterexample is at most 16. We reduce its densest colour graph to
+a large block and then to a minimal dense induced subgraph.
+Path and attachment restrictions eliminate the remaining triangle-free
+and clique cases through exact finite checks.
+A consolidated Lean~4 proof verifies both bounds in \texttt{RamseyC11.ramseyNumber41} using only the three standard axioms.
+The accompanying materials contain the Lean sources, deterministic
+checkers and reference outputs.
+\end{abstract}
+
+\section{Statement and lower bound}\label{statement-and-lower-bound}
+
+Write \(R_3(C_\ell)\) for the least \(N\) such that every colouring
+of the edges of \(K_N\) with three colours contains a monochromatic
+simple cycle of length \(\ell\). The conjecture attributed to Bondy
+and Erdős, recorded as
+\href{https://www.erdosproblems.com/556}{Erdős Problem 556},
+asserts \(R_3(C_\ell)\le4\ell-3\) for \(\ell\ge4\), with
+equality for odd \(\ell\).
+Faudree, Schelten and Schiermeyer~\cite{fss} proved \(R_3(C_7)=25\)
+in 2003. The April 2026 revision of Radziszowski's survey
+\cite[Section 6.3.1]{radziszowski} identifies \(C_9\) as the first
+open odd case. A separate manuscript by the author gives a
+Lean~4 proof of \(R_3(C_9)=33\)~\cite{hissibini-c9}.
+Here we treat the next odd length, \(\ell=11\).
+
+\medskip
+\noindent\textbf{Theorem.} \(R_3(C_{11})=41\).
+Every three-colouring of the edges of \(K_{41}\) contains a
+monochromatic \(C_{11}\), and a three-colouring of \(K_{40}\)
+avoids it. Appendix~\ref{app:formal-statement} gives the quantified statement.
+\medskip
+
+Partition \(K_{40}\) into four sets \(A_1,A_2,A_3,A_4\) of ten
+vertices. Colour within each set red. Colour the edges of the two
+complete bipartite graphs \(A_1:A_2\) and \(A_3:A_4\) blue, and
+colour the cut \((A_1\cup A_2):(A_3\cup A_4)\) green. Each red
+component has order ten. The blue and green graphs are bipartite.
+Thus the colouring has no monochromatic \(C_{11}\).
+
+\section{Independence in the colour graphs}\label{independence-in-the-colour-graphs}
+
+Suppose \(K_{41}\) has a three-colouring without a monochromatic
+\(C_{11}\). We prove \(\alpha(G_c)\le16\) for each colour graph \(G_c\).
+By colour symmetry, consider a red independent set. Its induced
+colouring uses blue and green. Apply Nikiforov and Schelp's stability
+theorem~\cite[Theorem 2]{nikiforov-schelp} at orders 18 and 17
+with parameters \(4/11\) and \(5/11\), both at most \(\lfloor 11/2\rfloor/11\).
+After removing a distinguished vertex, two cliques of one colour,
+say blue, are separated by a complete green cut. At order 18 the
+sizes are \(7+10\) or \(8+9\). At order 17 the sizes are \(6+10\),
+\(7+9\), or \(8+8\). Each clique has at most ten vertices.
+
+Two green attachments to opposite sides of a large complete green
+cut close a \(C_{11}\) through a path of length nine. For the large
+blue cliques, the absence of blue insertions controls common red
+neighbours among exterior vertices. Specifically, a family of edges
+forming a linear forest in a blue clique extends to a Hamiltonian
+cycle of that clique. Subdividing its selected edges by distinct
+exterior vertices with the corresponding blue attachments lengthens
+that cycle. In a clique of order \(11-j\), a selection of \(j\)
+such edges is forbidden.
+
+For the \(8\)-, \(9\)- and \(10\)-vertex clique sides, remove
+at most \(10-|D|\) exceptional exterior vertices for each side
+\(D\). The remaining blue neighbourhoods of a pair have union of
+size at most four. In every triple there is a pair whose union
+has size at most three. On the exterior vertices that avoid green
+to a side \(D\), this leaves at least four common red neighbours
+for each pair, and at least five for a suitable pair among any
+three. Hall's condition then supplies distinct red connectors
+for chains of four or five pairs. Choose 21 exterior vertices and
+partition them according to a side to which they have no green
+edge. These connector chains, also across the two groups, rule
+out red edges on the selected set. The resulting red independent
+set of order 21 contradicts \(R(C_{11},C_{11})=21\)~\cite{bondy-erdos}. This rules
+out an independent set of order 18 and disposes of the \(8+8\)
+case at order 17. The connector argument and stability cases are detailed in~\cite{comp:S1}.
+
+Reinserting the distinguished vertex at order 17 leaves two
+types. The regular type has blue sides \(7+10\). Its green cut
+is complete, missing one edge, or missing a star centred on
+the large side whose centre retains at least two green neighbours.
+The special type has blue sides \(7+9\) with a complete green cut
+and a distinguished vertex with at least six blue neighbours
+on the small side and eight on the large side. Four blue
+insertions into the \(K_7\) would form a \(C_{11}\). The regular
+case with at least four blue neighbourhoods of size four or
+more has a common quadruple. In the special case the distinguished
+vertex can supply one insertion, and at least three blue
+neighbourhoods of size three or more give a common triple.
+The common-support cases and the sparse \(7+9\) case are eliminated
+by coupling the neighbourhoods on the two sides with exterior edges.
+For the sparse \(7+10\) case, the union of blue supports in \(K_7\)
+has size at most four, five, six, or seven. The four checks use
+linear forests to exclude possible support lists, then red
+connector choices and the exterior edges to finish the remaining
+lists. This proves the independence bound. Finite cases and replay~\cite{comp:S1}.
+
+\section{The dense block}\label{the-dense-block}
+
+A densest colour graph \(G\) has \(e(G)\ge\lceil820/3\rceil=274\).
+It has order 41, \(\alpha(G)\le16\), and no \(C_{11}\). We use
+the following values of \(f(s)=\operatorname{ex}(s,C_{11})\)
+from Füredi and Gunderson~\cite[Theorem 1]{furedi-gunderson},
+with \(f(0)=0\).
+
+\[
+f(s)=
+\begin{cases}
+\binom{s}{2},&0\le s\le10,\\
+45+\binom{s-9}{2},&11\le s\le17,\\
+\lfloor s^2/4\rfloor,&s\ge18.
+\end{cases}
+\]
+
+The edges of \(G\) partition into blocks, counting bridges as
+two-vertex blocks. The sum of the orders minus one is at most
+40. Maximizing the sum of the capacities \(f(s)\) on this integer
+budget with largest order at most 30 gives 273. Thus a largest
+block \(B\) has order \(b\ge31\). Identifying one vertex in each
+of the other blocks preserves their edge counts and creates no
+cycle spanning two blocks. The resulting graph has at most
+\(42-b\) vertices. Consequently \(e(B)\ge274-f(42-b)\).
+
+Each component of \(G-V(B)\) can meet at most one vertex of \(B\),
+by maximality of the block. If \(B\) is bipartite of order 32,
+its two sides have size 16, and any exterior vertex enlarges one
+side to an independent set of size 17. At order 31 the sides must
+have sizes 16 and 15. Each exterior vertex meets the larger side,
+since otherwise it extends that side to an independent set of size 17.
+All exterior vertices therefore avoid the smaller side.
+Any nonadjacent exterior pair would extend that side to an independent
+set of size 17. Thus the ten exterior vertices form a clique and,
+as a single component, have a common attachment in \(B\). The clique
+and its attachment form a \(K_{11}\). Larger bipartite blocks
+violate the independence bound directly.
+
+\begin{samepage}
+Kopylov's bound~\cite{kopylov} guarantees circumference at least 11
+at order 31. The required 228 edges exceed Brandt's
+threshold of 226 for nonbipartite graphs, yielding a \(C_{11}\)~\cite{brandt}.
+\par
+\end{samepage}
+For the remaining orders, the dense-block checks exclude every
+induced bipartite core of order at least 29 with the prescribed
+paths in the two dense-block lemmas~\cite{comp:S2}. Deleting
+minimum-degree vertices from \(B\) excludes orders 32 through
+39. The edge floors make the first bipartite transitions dense
+enough to extend their cores. The last short-circumference cases
+at orders 38 and 39 are settled by rerouting paths across the
+reattached vertices. The order-39 reduction uses the short-cycle
+stability theorem of Füredi, Kostochka, Luo and Verstraëte
+\cite[Theorem 2.2]{fklv} and Dirac's circumference bound~\cite{dirac}.
+See~\cite{comp:S1} for the block-order deductions and checks.
+
+\begin{center}
+\begin{tabular}{@{}rr@{}}
+\toprule
+Surviving order \(b\) & Required \(e(B)\) \\
+\midrule
+40 & 273 \\
+41 & 274 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Induced bicliques and large cliques}\label{induced-bicliques-and-large-cliques}
+
+At order 40 the bipartite remainder bounds and the exclusion of
+an induced \(K_{6,6}\) follow from the two lemmas. Both use
+alternating paths and two successive insertions of exterior vertices
+with multiple attachments. At order 41 the same method from a
+complete \(K_{7,7}\) excludes that subgraph. A chord within a side
+would close an alternating path of length ten, so a \(K_{7,7}\)
+in a \(C_{11}\)-free graph is induced. Two dense-block lemmas~\cite{comp:S2}
+· Pivot certificate~\cite{comp:S3}.
+
+Suppose there is an induced \(K_{5,5}\). Enlarge it to a maximal
+induced bipartite core with minimum degree at least two and with
+all same-side lengths \(2,4,6,8\) and opposite-side lengths
+\(3,5,7,9\). Its order is at most 28. The cut to its complement is
+constrained by maximality and the available paths. Counting which
+exterior vertices can join through the original \(K_{5,5}\) couples
+the deficit in the core's cross-edges with the edge budget outside.
+The integer tests exclude every core at order 40. At order 41,
+1,676 profiles remain at maximal core orders 14 to 19 after the
+first refinement. Their final edge caps are respectively
+\(270,271,272,269,267,264\), all below 274. Thus both blocks
+exclude an induced \(K_{5,5}\). Coupled cut checks~\cite{comp:S1}
+· Order-41 certificate~\cite{comp:S4}.
+
+The cliques \(K_9\) are excluded by their ear lengths and the
+block edge floors. Any \(K_8\) must then have a length-three ear
+whose two internal vertices lie outside the clique. The path
+spectrum forces successive such ears to use the same pair of
+anchors, giving a core with \(28+5t\) edges for \(t\) ears.
+Short exterior paths and the complement budgets contradict the
+required edge floors in both the one-ear and multiple-ear cases.
+This gives clique number at most seven in both blocks.
+Large-clique certificate~\cite{comp:S5}.
+
+\section{The hereditary bound}\label{the-hereditary-bound}
+
+Consider induced subgraphs of \(B\). They have no \(C_{11}\),
+no induced \(K_{5,5}\), no \(K_8\), and independence number at
+most 16. Set \(T(20)=91\). Increase \(T\) by nine at each order
+21 through 30, by ten at orders 31 and 32, and by eight at all
+orders 33 through 41. This gives \(T(32)=201\), \(T(40)=265\),
+and \(T(41)=273\).
+
+At order 20 a nonbipartite \(C_{11}\)-free graph with a cycle of
+length at least 11 has at most 91 edges by Brandt's theorem~\cite{brandt}. If its
+circumference is at most ten, the short-circumference block
+budget gives the same cap using Kopylov's bound~\cite{kopylov}. For bipartite graphs,
+both sides have at most 16 vertices, and an induced \(K_{5,5}\)
+is equivalent to a \(K_{5,5}\) subgraph. The checker bounds
+the number of edges by summing \(\binom{d(v)}5\) over each side.
+Every five vertices on the opposite side have at most four
+common neighbours. Minimizing the sum for a fixed edge count
+uses the two consecutive degrees with that mean. Testing both
+orientations gives a cap at most \(T(n)\) at every bipartite
+order \(20\le n\le32\).
+
+If the hereditary bound fails, let \(H\) be a smallest induced
+counterexample and write \(n=|H|\). It follows that
+\(\delta(H)\ge T(n)-T(n-1)+1\). A separation of order \(s\le2\)
+gives two proper induced subgraphs of sizes \(a,c\ge\delta(H)+1\)
+with \(a+c=n+s\). The sum of their edge caps, using \(f\) below
+order 20 and \(T\) thereafter, lies below \(T(n)+1\) in every
+row. Hence \(H\) is 3-connected. Its edge count exceeds
+\(5(n-1)\), so the Erdős--Gallai bound~\cite{erdos-gallai} gives circumference at
+least 11. Brandt, Faudree and Goddard~\cite[Theorem 1.7]{bfg} eliminate orders
+21 through 28 and 31. The remaining order set is
+\(\{29,30,32,33,\ldots,41\}\).
+The density and separator checks are recorded in~\cite{comp:S3}.
+
+\begin{samepage}
+For a selected vertex set \(S\), write \(e(S)\) for the number
+of edges it induces. For \(n-|S|\ge20\), minimality gives the
+cut inequality
+
+\[
+e(S)+e(S,H-S)\ge T(n)+1-T(n-|S|).
+\]
+\end{samepage}
+
+For smaller remainders the corresponding bound uses \(f\).
+The minimum-degree bound gives the second inequality
+\(2e(S)+e(S,H-S)\ge |S|\delta(H)\). These two bounds are used
+together in the final case analysis.
+
+\section{Excluding the minimal graphs}\label{excluding-the-minimal-graphs}
+
+If \(H\) is triangle-free of order 29 or 32, the degree bound
+gives respectively \(\delta(H)\ge10\) and \(\delta(H)\ge11\).
+Both are strictly above \(n/3\). Brandt's triangle-free
+theorem, stated by Brandt, Faudree and Goddard~\cite[Theorem 1.8]{bfg},
+gives every cycle length from 4 through
+\(\min\{2(n-\alpha(H)),n\}\), which is at least 26 and 32
+in the two cases. Thus \(H\) contains a \(C_{11}\).
+The two applications are detailed in~\cite{comp:S6}.
+
+At the other orders, let \(g\) be the shortest odd cycle length.
+A shortest odd cycle is chordless. For \(g\ge5\), any vertex off
+the cycle has at most two neighbours on it. Three neighbours
+would give an odd arc of length at most \(g-4\), and the arc
+and two attachments would give a shorter odd cycle. Counting the
+cut yields \(\delta(H)g\le 2n\). Girth nine can only occur at
+order 41, where at least 31 vertices have double attachments.
+The attachment test makes them independent, contradicting
+\(\alpha(H)\le16\). In girth seven the paired attachment
+patterns bound the edges in the double-attachment class and
+its cut by \(d\) and \(2d+2w\), where \(d\) is the number of
+double attachments and \(w\) is the remaining exterior size.
+The resulting order-41 cap is 222. For girth five, the
+checker splits on two disjoint pentagons, a bipartite remainder
+after one pentagon, or a nonbipartite remainder with no second
+pentagon. Paths and cuts close all three cases. At order 41
+the last branch needs 197 edges in a remainder with at most 196.
+Odd-girth checks~\cite{comp:S1}.
+
+\subsection{Clique cases and finite verification}
+
+If \(H\) has a triangle, start with a maximum clique \(Q\) of
+order \(7,6,5,4,\) or \(3\). An ear has distinct endpoints in
+\(Q\) and its internal vertices outside \(Q\). A clique path
+of complementary length closes a \(C_{11}\), forbidding
+ear lengths \(12-|Q|,\ldots,10\). The cut inequality and
+distance-layer separations force short ears or rule out the
+case without them. The finite checks enumerate attachment
+masks and chords in the small induced subgraphs retained by the proof.
+For such a subgraph on \(S\), a mask records the neighbours in \(S\) of
+one exterior vertex. Two distinct vertices of the mask cannot be
+joined by a path of length nine inside \(S\). Likewise, a path of
+length \(d\) in \(H-S\) between two distinct exterior vertices rules out
+a path of length \(9-d\) inside \(S\) between their respective
+attachment vertices for \(1\le d\le8\). In both cases the two
+attachment edges would complete a \(C_{11}\). Upper bounds on the
+mask sizes or lower bounds on disjoint exterior neighbourhoods then
+contradict the hereditary cut or degree inequalities.
+The guide gives the structural case splits and the certificate index
+locates each census~\cite{comp:S1,comp:S8}.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}cX@{}}
+\toprule
+\(\omega(H)\) & Counts by ear length and stage \\
+\midrule
+7 & Length 4 gives \(5\,693\) ten-vertex candidates. \\
+6 & Lengths 5 and 4 give \(350\,347\) and \(84\,176\) candidates. \\
+5 & Lengths 6, 5 and 4 give \(12\), \(741\,060\) and \(17\,971\) candidates after chord screening. \\
+4 & Lengths 7 down to 4 give \(350\), \(2\,364\), \(100\,217\) and \(3\,049\) candidates after chord screening. \\
+3 & Lengths 8 down to 4 give \(14\,568\), \(2\,375\), \(484\,020\), \(6\,479\) and \(331\) candidates after chord screening. The certificate also treats the case without these ears. \\
+\bottomrule
+\end{tabularx}
+\caption{Selected intermediate counts from the five clique certificates.
+The proofs of coverage and the treatment of cases without the listed ears
+are given in the proof guide and the written reductions.}
+\label{tab:clique-census}
+\end{table}
+
+The minimal counterexample therefore does not exist.
+Applying the hereditary bound to \(B\) gives at most 265
+edges at order 40 and 273 at order 41. These contradict the
+required 273 and 274 edges, respectively. Together with the
+four-block colouring, this proves \(R_3(C_{11})=41\).
+
+\section{Reproduction and review}\label{sec:reproduction}
+
+Lean 4.34.1 verifies both bounds and the finite case analyses. The
+development uses Lean's bundled libraries and the required modules
+from the \(C_9\) development. It proves the forms of the graph and
+cycle bounds it uses. The reference checkers from the written
+argument can be replayed separately. Independent mathematical review remains pending.
+
+Extract the source archive, keeping the two directories side by side. From their parent directory, use Python 3.10 or later and the pinned Lean toolchain.
+\begin{verbatim}
+cd erdos-556-ramsey-c11/lean-consolidated
+python3 -B replay.py --jobs 1
+\end{verbatim}
+The consolidated proof uses 50 \(C_{11}\) sources and 38 shared \(C_9\) sources, with no \texttt{sorry} or \texttt{native\_decide}. Even with one worker, the driver requires at least 72~GiB of available memory for the largest module.
+\begin{LeanBlock}
+RamseyC11.ramseyNumber41 : RamseyC11.IsRamseyNumber 41
+'RamseyC11.ramseyNumber41' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{LeanBlock}
+
+The companion directory \texttt{erdos-556-ramsey-c11/proof/} contains the proof guide, two dense-block
+lemmas, the audit, and all 33 checkers and their reference outputs.
+From the extracted archive root, use Python 3.10 or later with assertions enabled and a C++20 compiler.
+\begin{verbatim}
+cd erdos-556-ramsey-c11/proof
+python3 -B replay.py --integrity-only
+python3 -B replay.py
+\end{verbatim}
+The integrity command checks the indexed SHA-256 digests. The full
+replay runs the 33 checkers and compares their outputs byte for byte
+with the reference JSON. All 33 comparisons have been reproduced
+from an isolated copy of the supplement. The README describes how
+to replay individual checks~\cite{comp:S7}.
+
+For review of the upper bound, the audit identifies the hypotheses
+of the external results, the coverage at orders 29 and 32 and the
+dependencies of the finite calculations~\cite{comp:S6}.
+Replay verifies the reported computations. The written proof supplies
+the reductions from the graphs to the enumerated cases and the deductions
+from their outputs.
+
+\section*{Research methodology and tool disclosure}
+
+Episteme carried out the proof exploration under the author's direction,
+with its reasoning engine Episteme-R coordinating the candidate
+reductions and exact checks.
+One check refuted an early bound of 156 edges at order 28. Identifying
+one vertex of \(K_{13,13}\) with one of \(K_3\) gives 172 edges,
+independence number 14 and no \(C_{11}\). This witness motivated the
+induced \(K_{5,5}\) exclusion in Section~\ref{induced-bicliques-and-large-cliques}.
+
+OpenAI Codex served as the natural-language interface for relaying the
+author's instructions and helped draft summaries. Other language
+models supplied informal feedback on intermediate strategies.
+External language models held no epistemic authority in the proof.
+Episteme-R assembled the formal proof from the reductions and received
+the verdicts of Episteme's Mathematical Formalizer. The Lean kernel
+verifies the theorem independently of the exploration tools.
+The author takes responsibility for the manuscript and its conclusions.
+
+\appendix
+\section{Formal statement}\label{app:formal-statement}
+
+The following definitions are taken from \texttt{RamseyC11/LowerBound/Part01.lean}.
+\begin{LeanBlock}
+abbrev EdgeColouring := RamseyC9.EdgeColouring
+-- RamseyC9.EdgeColouring n = Fin n \leanarrow{} Fin n \leanarrow{} Fin 3
+
+abbrev next (i : Fin 11) : Fin 11 := FourBlock.next i
+-- (FourBlock.next i).val = (i.val + 1) % 11, for i : Fin 11
+
+def MonochromaticC11 (colour : EdgeColouring n) : Prop :=
+  \leanexists{} vertices : Fin 11 \leanarrow{} Fin n, Function.Injective vertices \leanand{}
+    \leanexists{} c : Fin 3, \leanforall{} i, colour (vertices i) (vertices (next i)) = c
+
+def HasRamseyProperty (n : Nat) : Prop :=
+  \leanforall{} colour : EdgeColouring n, (\leanforall{} u v, colour u v = colour v u) \leanarrow{} MonochromaticC11 colour
+
+def IsRamseyNumber (n : Nat) : Prop :=
+  HasRamseyProperty n \leanand{} \leanforall{} m < n, \leannot{} HasRamseyProperty m
+\end{LeanBlock}
+
+Symmetry represents colourings of the unordered edges of the complete graph.
+The successor uses addition modulo eleven. Injectivity and the closing
+step give exactly a simple monochromatic cycle of length eleven.
+
+For a positive integer \(n\), put \(V_n=\{0,\ldots,n-1\}\),
+\(I=\{0,\ldots,10\}\), and \(\mathcal C=\{0,1,2\}\).
+Let \(E_n\) be the set of unordered two-element subsets of \(V_n\).
+An edge colouring is a function \(c:E_n\to\mathcal C\).
+Define \(P_{11}(n)\) to mean that for every such colouring \(c\)
+there exists an injective map \(v:I\to V_n\) and a colour
+\(a\in\mathcal C\) such that
+\[
+c\bigl(\{v(i),v((i+1)\bmod 11)\}\bigr)=a
+\qquad\text{for every }i\in I.
+\]
+Injectivity requires eleven distinct vertices. The edge for \(i=10\)
+closes the cycle, and the colours of chords are unrestricted.
+The theorem asserts \(P_{11}(41)\) and \(\neg P_{11}(40)\).
+Restricting the avoiding colouring on \(V_{40}\) to any smaller order
+gives \(\neg P_{11}(n)\) for all positive \(n<41\).
+
+\begingroup
+\small
+\setlength{\baselineskip}{11pt}
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{12}
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+\setlength{\parskip}{0pt}
+\bibitem{fss}
+R.~J. Faudree, A. Schelten and I. Schiermeyer,
+\emph{The Ramsey number \(r(C_7,C_7,C_7)\)}.
+Discuss. Math. Graph Theory \textbf{23} (2003), 141--158.
+\href{https://doi.org/10.7151/DMGT.1191}{doi:10.7151/DMGT.1191}.
+
+\bibitem{radziszowski}
+S.~P. Radziszowski, \emph{Small Ramsey numbers}.
+Electron. J. Combin., Dynamic Survey DS1.18 (24 April 2026).
+\href{https://doi.org/10.37236/21}{doi:10.37236/21}.
+
+\bibitem{hissibini-c9}
+C. Hissibini, \emph{The three-colour Ramsey number of the 9-cycle}.
+Manuscript and Lean~4 formalisation, November 2026. \href{https://doi.org/10.5281/zenodo.25518912}{doi:10.5281/zenodo.25518912}.
+
+\bibitem{nikiforov-schelp}
+V. Nikiforov and R.~H. Schelp, \emph{Cycles and stability}.
+J. Combin. Theory Ser. B \textbf{98} (2008), 69--84.
+\href{https://doi.org/10.1016/j.jctb.2007.05.001}{doi:10.1016/j.jctb.2007.05.001}.
+\href{https://arxiv.org/abs/math/0602627}{Full version}.
+
+\bibitem{bondy-erdos}
+J.~A. Bondy and P. Erdős, \emph{Ramsey numbers for cycles in graphs}.
+J. Combin. Theory Ser. B \textbf{14} (1973), 46--54.
+\href{https://doi.org/10.1016/S0095-8956(73)80005-X}{doi:10.1016/S0095-8956(73)80005-X}.
+
+\bibitem{furedi-gunderson}
+Z. Füredi and D.~S. Gunderson, \emph{Extremal numbers for odd cycles}.
+Combin. Probab. Comput. \textbf{24} (2015), 641--645.
+\href{https://doi.org/10.1017/S0963548314000601}{doi:10.1017/S0963548314000601}.
+
+\bibitem{kopylov}
+G.~N. Kopylov, \emph{On maximal paths and cycles in a graph}.
+Dokl. Akad. Nauk SSSR \textbf{234} (1977), 19--21.
+\href{https://www.mathnet.ru/eng/dan40958}{Math-Net.Ru}.
+
+\bibitem{brandt}
+S. Brandt, \emph{A sufficient condition for all short cycles}.
+Discrete Appl. Math. \textbf{79} (1997), 63--66.
+\href{https://doi.org/10.1016/S0166-218X(97)00032-2}{doi:10.1016/S0166-218X(97)00032-2}.
+
+\bibitem{fklv}
+Z. Füredi, A. Kostochka, R. Luo and J. Verstraëte,
+\emph{Stability in the Erdős--Gallai Theorem on cycles and paths, II}.
+\href{https://arxiv.org/abs/1704.02866v1}{arXiv:1704.02866v1} (2017).
+
+\bibitem{dirac}
+G.~A. Dirac, \emph{Some theorems on abstract graphs}.
+Proc. London Math. Soc. (3) \textbf{2} (1952), 69--81.
+\href{https://doi.org/10.1112/plms/s3-2.1.69}{doi:10.1112/plms/s3-2.1.69}.
+
+\bibitem{erdos-gallai}
+P. Erdős and T. Gallai, \emph{On maximal paths and circuits of graphs}.
+Acta Math. Acad. Sci. Hungar. \textbf{10} (1959), 337--356.
+\href{https://doi.org/10.1007/BF02024498}{doi:10.1007/BF02024498}.
+
+\bibitem{bfg}
+S. Brandt, R.~J. Faudree and W. Goddard, \emph{Weakly pancyclic graphs}.
+J. Graph Theory \textbf{27} (1998), 141--176.
+\href{https://doi.org/10.1002/\%28SICI\%291097-0118\%28199803\%2927\%3A3\%3C141\%3A\%3AAID-JGT3\%3E3.0.CO\%3B2-O}{{\footnotesize doi:10.1002/(SICI)1097-0118(199803)27:3<141::AID-JGT3>3.0.CO;2-O}}.
+\end{thebibliography}
+
+\renewcommand{\refname}{Supplement index}
+\begin{thebibliography}{S8}
+\setlength{\itemsep}{0pt}
+\bibitem[S1]{comp:S1} \texttt{PROOF-GUIDE.md}.
+\bibitem[S2]{comp:S2} \texttt{LEMMAS.md}.
+\bibitem[S3]{comp:S3} \texttt{evidence/block40-41-pivot-certificate.json}.
+\bibitem[S4]{comp:S4} \texttt{evidence/block41-k55-certificate.json}.
+\bibitem[S5]{comp:S5} \texttt{evidence/block40-41-k8-certificate.json}.
+\bibitem[S6]{comp:S6} \texttt{AUDIT.md}.
+\bibitem[S7]{comp:S7} \texttt{README.md}.
+\bibitem[S8]{comp:S8} \texttt{certificates.json}.
+\end{thebibliography}
+\endgroup
+
+\end{document}

@@ -1,0 +1,53 @@
+{
+  "blue_detours": {
+    "confined_support_paths_reused": 60,
+    "repeated_triple_with_spill": 72
+  },
+  "confined_small_cycles_at_P9": {
+    "2+4": 4,
+    "2+5": 4,
+    "3+4": 8,
+    "4+4": 16
+  },
+  "dominant_clique_insertion": {
+    "2": 11628,
+    "3": 3060,
+    "4": 680,
+    "5": 120,
+    "6": 15,
+    "7": 1
+  },
+  "dominant_cycles": {
+    "four_vertex_red_core": 562,
+    "three_vertex_red_core_at_P9": 36434
+  },
+  "few_large_supports": {
+    "profiles_of_five_pairs": 11628,
+    "profiles_of_four_pairs": 3060
+  },
+  "insertions": {
+    "forests_by_nontrivial_path_orders": {
+      "2+4": 180,
+      "3+3": 90,
+      "5": 360
+    },
+    "quadruples_by_possible_shapes_mask": {
+      "0": 42600,
+      "1": 96906,
+      "2": 5775,
+      "3": 38790,
+      "4": 2005,
+      "7": 301559
+    },
+    "support_quadruple_orbits": 1808
+  },
+  "large_support_profiles": {
+    "five_large_supports": {
+      "four_identical_triples": 580,
+      "union_at_most_four": 1850
+    },
+    "pair_spills_rejected": 16470
+  },
+  "schema_version": "episteme.research.erdos-556-c11-stable17-six.v1",
+  "status": "EXCLUDED"
+}

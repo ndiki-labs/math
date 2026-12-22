@@ -1,0 +1,34 @@
+{
+  "authored_by": "EPISTEME",
+  "source_sha256": "cbb256fc34716557b525338ab4ae201609d1f87e08abecd4d01ea9bebe7e0b20",
+  "reported_integer_assignments": [
+    [
+      [
+        16,
+        12
+      ],
+      [
+        17,
+        11
+      ],
+      [
+        18,
+        10
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    []
+  ],
+  "graph_implication_validated_by_this_projection": false
+}

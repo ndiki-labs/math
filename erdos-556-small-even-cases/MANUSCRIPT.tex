@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=23mm,vmargin=18mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Small Even Cases for Three-Colour Cycle Ramsey Bounds},pdflang={en-GB}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\begin{document}
+\begin{center}
+{\Large\bfseries Small Even Cases for Three-Colour Cycle Ramsey Bounds\par}
+\medskip
+Christian Hissibini \quad $\cdot$ \quad NDIKI Labs\\[3pt]
+{\small Technical supplement · 12 December 2026 · Not peer reviewed}
+\end{center}
+\section*{The four bounds}
+Let $R_3(C_n)$ be the least $N$ such that every three-colouring of the edges of $K_N$ contains a monochromatic cycle on $n$ distinct vertices. Chords are allowed. A colouring of a larger complete graph restricts to one on any chosen set of $N$ vertices. Thus each bound in the middle column implies $R_3(C_n)\le 4n-3$.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+$n$ & $R_3(C_n)$ & $4n-3$ \\
+\midrule
+4 & $11$ & 13\\
+6 & $12$ & 21\\
+8 & $16$ & 29\\
+10 & $\le 27$ & 37\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $n=4,6,8$ the entries are the diagonal three-colour values in Table XII of Radziszowski’s survey [1].
+\section*{Counting edges for the ten-cycle}
+Afzaly and McKay [2] list $\operatorname{ex}(27,C_{10})=111$. The entry carries no lower-bound mark. If a colouring of $K_{27}$ avoided a monochromatic $C_{10}$, each colour would span at most 111 edges. The three classes partition the edge set, yet
+\[
+3\cdot111=333<351=\binom{27}{2}.
+\]
+This contradiction proves the last inequality in the table.
+\section*{Scope of the calculation}
+Run \texttt{python3 -B check\_arithmetic.py} in the extracted directory and compare its output with \texttt{RESULT.json}. The script checks the inequalities conditional on the values in \texttt{SOURCES.json}. It does not reproduce the cited enumerations or supply a Lean proof.
+\section*{Research methodology and tool disclosure}
+Under the author’s direction, Episteme supported the mathematical investigation. Episteme-R coordinated the work. OpenAI Codex relayed the author’s instructions and assisted with drafting and translation. External language models held no epistemic authority in the proof. The author takes responsibility for this note and its conclusions.
+\section*{References}
+{\small
+[1] S. P. Radziszowski, \href{https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf\#page=61}{\emph{Small Ramsey Numbers}}, DS1.18 (2026), \S\,6.3.1, Table XII, p.~61. \href{https://doi.org/10.37236/21}{doi:10.37236/21}.\par
+[2] N. Afzaly and B. D. McKay, \href{https://users.cecs.anu.edu.au/~bdm/data/extremal.html}{\emph{Extremal Graphs and Turán numbers}}, $H=\{C_{10}\}$, $n=27$.}
+
+\par\smallskip{\footnotesize\copyright~2026 Christian Hissibini \quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} \quad $\cdot$ \quad Code MIT}
+\end{document}

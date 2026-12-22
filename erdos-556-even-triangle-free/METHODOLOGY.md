@@ -1,0 +1,3 @@
+# Research methodology and tool disclosure
+
+Episteme supported structured proof exploration under the author's direction. Episteme-R coordinated the reductions. Deterministic checks address the finite calculations stated in the proof materials. The mathematical justification rests on the written deductions and the checks whose scope is specified in the reproduction sections. OpenAI Codex served as the natural-language interface for relaying the author's instructions to Episteme and assisted with drafting, translation and editorial preparation. Other language models supplied informal feedback on intermediate strategies. External language models held no epistemic authority in the proof. The author takes responsibility for the manuscript and its conclusions.

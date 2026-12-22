@@ -1,0 +1,112 @@
+{
+  "aretes_du_complet": 1176,
+  "authored_by": "EPISTEME",
+  "longueur": 13,
+  "ordre_49": {
+    "derniers_profils": [
+      {
+        "longueur": 11,
+        "marques": 1,
+        "plafond": 391
+      },
+      {
+        "longueur": 11,
+        "marques": 0,
+        "plafond": 391
+      }
+    ],
+    "etapes": [
+      {
+        "clique": 5,
+        "exclus": 9,
+        "restants": 0,
+        "source": "certificat-c13-48-triangle-49-k5-retours.json"
+      },
+      {
+        "clique": 3,
+        "exclus": 108,
+        "restants": 19,
+        "source": "certificat-c13-ordre49-marque-fixee.json"
+      },
+      {
+        "clique": 4,
+        "exclus": 35,
+        "restants": 0,
+        "source": "certificat-c13-ordre49-marque-fixee.json"
+      },
+      {
+        "clique": 3,
+        "exclus": 16,
+        "restants": 3,
+        "source": "certificat-c13-ordre49-triangle-hauts-supports.json"
+      },
+      {
+        "clique": 3,
+        "exclus": 1,
+        "restants": 2,
+        "source": "certificat-c13-ordre49-triangle-cordes-jointes.json"
+      },
+      {
+        "clique": 3,
+        "exclus": 1,
+        "restants": 1,
+        "source": "certificat-c13-ordre49-ancre-commune.json"
+      },
+      {
+        "clique": 3,
+        "exclus": 1,
+        "restants": 0,
+        "source": "certificat-c13-ordre49-cordes-par-groupes.json"
+      }
+    ],
+    "initiaux": {
+      "3": 127,
+      "4": 35,
+      "5": 9
+    }
+  },
+  "ordre_superieur": 49,
+  "plafond_blocs_au_plus_35": 378,
+  "plancher_couleur_dense": 392,
+  "planchers_du_bloc": {
+    "36": 323,
+    "37": 325,
+    "38": 326,
+    "39": 337,
+    "40": 347,
+    "41": 356,
+    "42": 364,
+    "43": 371,
+    "44": 377,
+    "45": 382,
+    "46": 386,
+    "47": 389,
+    "48": 391,
+    "49": 392
+  },
+  "schema_version": "episteme.research.erdos-556-c13-exact.v1",
+  "temoin": {
+    "aretes": {
+      "bleu": 576,
+      "rouge": 264,
+      "vert": 288
+    },
+    "borne_inferieure": 49,
+    "composantes": {
+      "bleu": [
+        "K24,24"
+      ],
+      "rouge": [
+        "K12",
+        "K12",
+        "K12",
+        "K12"
+      ],
+      "vert": [
+        "K12,12",
+        "K12,12"
+      ]
+    },
+    "ordre": 48
+  }
+}

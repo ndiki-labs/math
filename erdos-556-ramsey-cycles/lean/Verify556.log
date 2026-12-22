@@ -1,0 +1,8 @@
+Erdos556External.MasterScopeR180.master : MasterStatement
+Erdos556External.MasterScopeR180.annexA (n : ℕ) : 4 ≤ n → AnnexA n (4 * n - 3)
+Erdos556External.MasterScopeR180.least_order (n : ℕ) : 4 ≤ n → ∃ r, IsCycleRamseyNumber n r ∧ r ≤ 4 * n - 3
+Erdos556External.OddEquality.odd_exact (n : ℕ) : 5 ≤ n → n % 2 = 1 → IsCycleRamseyNumber n (4 * n - 3)
+'Erdos556External.MasterScopeR180.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos556External.MasterScopeR180.annexA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos556External.MasterScopeR180.least_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos556External.OddEquality.odd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

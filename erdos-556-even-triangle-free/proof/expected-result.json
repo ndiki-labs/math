@@ -1,0 +1,1 @@
+{"rows": [{"bernstein_coefficients": [254160, 364320, 406980, 17640], "c": 1, "interval": [6, 21]}, {"bernstein_coefficients": [601264, 986736, 1229252, 94192], "c": 2, "interval": [10, 29]}, {"bernstein_coefficients": [1259496, 2233224, 3006990, 295704], "c": 3, "interval": [14, 37]}], "scope": "POLYNOMIAL_IDENTITIES_AND_BERNSTEIN_TABLE", "status": "PASS"}

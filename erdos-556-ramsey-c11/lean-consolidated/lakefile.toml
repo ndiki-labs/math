@@ -1,0 +1,9 @@
+name = "ramsey-c11"
+defaultTargets = ["RamseyC11"]
+
+[[require]]
+name = "ramsey-c9"
+path = "../../erdos-556-ramsey-c9/lean"
+
+[[lean_lib]]
+name = "RamseyC11"

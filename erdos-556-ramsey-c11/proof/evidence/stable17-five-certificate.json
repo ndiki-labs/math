@@ -1,0 +1,1071 @@
+{
+  "blue_detour_checks": {
+    "repeated_triple_with_spill": 35,
+    "singleton_with_two_large_supports": 60
+  },
+  "exceptional_red_checks": {
+    "red_cycles_with_one_contact_from_empty_support": 980,
+    "red_shapes": 140
+  },
+  "repeated_triple_red_cycles": 4,
+  "schema_version": "episteme.research.erdos-556-c11-stable17-five.v1",
+  "sizes_before_final_red_checks": [
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      14,
+      2
+    ]
+  ],
+  "status": "EXCLUDED",
+  "support_classification": {
+    "classes": [
+      {
+        "capacities": [
+          [
+            "01234",
+            3
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 1
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            2
+          ],
+          [
+            "0123",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 5
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0123",
+            2
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 5
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0123",
+            1
+          ],
+          [
+            "0124",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            2
+          ],
+          [
+            "0124",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "0124",
+            1
+          ],
+          [
+            "0134",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            2
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0123",
+            1
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "0124",
+            1
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0134",
+            1
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "0134",
+            1
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "0134",
+            2
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "0134",
+            1
+          ],
+          [
+            "0234",
+            1
+          ],
+          [
+            "012",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "012",
+            1
+          ],
+          [
+            "013",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "0124",
+            1
+          ],
+          [
+            "012",
+            1
+          ],
+          [
+            "013",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "0234",
+            1
+          ],
+          [
+            "012",
+            1
+          ],
+          [
+            "013",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "014",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 15
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "014",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "1234",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "014",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 15
+      },
+      {
+        "capacities": [
+          [
+            "012",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "014",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "023",
+            1
+          ],
+          [
+            "123",
+            1
+          ],
+          [
+            "014",
+            1
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            2
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0123",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "0124",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "0234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "0234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "0234",
+            2
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "0234",
+            1
+          ],
+          [
+            "1234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "0124",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 120
+      },
+      {
+        "capacities": [
+          [
+            "0234",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "1234",
+            1
+          ],
+          [
+            "023",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "012",
+            1
+          ],
+          [
+            "013",
+            1
+          ],
+          [
+            "014",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "123",
+            1
+          ],
+          [
+            "024",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "0234",
+            1
+          ],
+          [
+            "234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "023",
+            1
+          ],
+          [
+            "234",
+            1
+          ],
+          [
+            "01",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "013",
+            1
+          ],
+          [
+            "014",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "012",
+            4
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "12",
+            4
+          ]
+        ],
+        "kind": "one_unbounded_triple_and_at_most_one_other_large_support",
+        "orbit_size": 10
+      },
+      {
+        "capacities": [
+          [
+            "0134",
+            1
+          ],
+          [
+            "012",
+            4
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "12",
+            4
+          ]
+        ],
+        "kind": "one_unbounded_triple_and_at_most_one_other_large_support",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "012",
+            4
+          ],
+          [
+            "034",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "12",
+            4
+          ]
+        ],
+        "kind": "one_unbounded_triple_and_at_most_one_other_large_support",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "03",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 15
+      },
+      {
+        "capacities": [
+          [
+            "0124",
+            1
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "03",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "014",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "03",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 60
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            4
+          ],
+          [
+            "012",
+            4
+          ],
+          [
+            "013",
+            4
+          ],
+          [
+            "023",
+            4
+          ],
+          [
+            "123",
+            4
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "13",
+            4
+          ],
+          [
+            "23",
+            4
+          ]
+        ],
+        "kind": "multiple_supports_confined_to_four",
+        "orbit_size": 5
+      },
+      {
+        "capacities": [
+          [
+            "01234",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 5
+      },
+      {
+        "capacities": [
+          [
+            "0123",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "1234",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 5
+      },
+      {
+        "capacities": [
+          [
+            "123",
+            1
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "fewer_than_five_large_supports",
+        "orbit_size": 20
+      },
+      {
+        "capacities": [
+          [
+            "012",
+            4
+          ],
+          [
+            "01",
+            4
+          ],
+          [
+            "02",
+            4
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "03",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "one_unbounded_triple_and_at_most_one_other_large_support",
+        "orbit_size": 30
+      },
+      {
+        "capacities": [
+          [
+            "123",
+            4
+          ],
+          [
+            "12",
+            4
+          ],
+          [
+            "13",
+            4
+          ],
+          [
+            "23",
+            4
+          ],
+          [
+            "04",
+            4
+          ]
+        ],
+        "kind": "one_unbounded_triple_and_at_most_one_other_large_support",
+        "orbit_size": 10
+      }
+    ],
+    "classes_by_kind": {
+      "fewer_than_five_large_supports": 46,
+      "multiple_supports_confined_to_four": 1,
+      "one_unbounded_triple_and_at_most_one_other_large_support": 5
+    },
+    "forbidden_multisets": 16151,
+    "four_support_multisets": 23751,
+    "labelled_maximal_boxes": 1601
+  }
+}

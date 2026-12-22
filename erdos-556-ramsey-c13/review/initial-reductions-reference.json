@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "scope": "Conditional initial reductions only; no complete C13 or master certification",
+  "global_block_budget": {
+    "cap": 378,
+    "profiles": [
+      [
+        35,
+        12,
+        4
+      ]
+    ],
+    "partitions_visited": 916957
+  },
+  "block_floors": [
+    323,
+    325,
+    326,
+    337,
+    347,
+    356,
+    364,
+    371,
+    377,
+    382,
+    386,
+    389,
+    391,
+    392
+  ],
+  "circumference_lower_bounds": [
+    22,
+    22,
+    21,
+    22,
+    22,
+    21,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    18
+  ],
+  "without_K12_at36": {
+    "cap": 63,
+    "profiles": [
+      [
+        14
+      ]
+    ],
+    "partitions_visited": 369
+  },
+  "without_K12_at37": {
+    "cap": 59,
+    "profiles": [
+      [
+        13
+      ]
+    ],
+    "partitions_visited": 270
+  },
+  "equality37": {
+    "cap": 67,
+    "profiles": [
+      [
+        12,
+        2
+      ]
+    ],
+    "partitions_visited": 272
+  },
+  "stability_parameters": [
+    {
+      "stable_size": 22,
+      "beta": "4/13",
+      "pairs": [
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ]
+      ]
+    },
+    {
+      "stable_size": 21,
+      "beta": "5/13",
+      "pairs": [
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    }
+  ],
+  "chord_witnesses": {
+    "long_cycle_hole_cases": 685,
+    "parity_chord_hole_cases": 154,
+    "exceptional_chains": 13,
+    "skip_two_chord_checked": true
+  },
+  "prescribed_paths": {
+    "quasi_complete_K5_fixed_endpoint_cases": 200,
+    "K4_counterexample_checked": true,
+    "dense_bipartite_degree_cases": 760,
+    "degree_rows": [
+      {
+        "parts": [
+          16,
+          20
+        ],
+        "maximum_missing": 12,
+        "minimum_good_neighbour_choices": 3,
+        "minimum_last_intersection": 2
+      },
+      {
+        "parts": [
+          17,
+          19
+        ],
+        "maximum_missing": 15,
+        "minimum_good_neighbour_choices": 1,
+        "minimum_last_intersection": 3
+      },
+      {
+        "parts": [
+          18,
+          18
+        ],
+        "maximum_missing": 16,
+        "minimum_good_neighbour_choices": 1,
+        "minimum_last_intersection": 3
+      }
+    ]
+  },
+  "external_theorem_proofs_replayed": false,
+  "full_written_graph_audit_complete": false
+}

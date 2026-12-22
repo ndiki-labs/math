@@ -1,0 +1,20 @@
+{
+  "author": "Christian Hissibini",
+  "title": "Even Cycles in Triangle-Free Graphs at Ramsey Density",
+  "title_fr": "Cycles pairs dans les graphes sans triangle à la densité de Ramsey",
+  "version": "1.0.0",
+  "scientific_reference": "Written theorem of 2026-12-03",
+  "prepared_on": "2026-12-12",
+  "primary_language": "en",
+  "translation_language": "fr",
+  "status": "PREPRINT",
+  "peer_reviewed": false,
+  "verification_scope": "Written proof and exact rational polynomial checks; Bernstein table",
+  "same_scientific_version_for_translation": true,
+  "revision_reason": "Bilingual editorial revision, unchanged mathematics",
+  "licenses": {
+    "manuscripts_and_text": "CC-BY-4.0",
+    "python_programs": "MIT"
+  },
+  "revision_date": "2026-12-22"
+}

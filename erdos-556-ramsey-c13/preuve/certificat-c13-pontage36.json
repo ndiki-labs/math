@@ -1,0 +1,171 @@
+{
+  "authored_by": "EPISTEME",
+  "source_sha256": "a3f57f36629559106fdbe8e66ec6477e236347e9bc3693968510b9dcdbbcee46",
+  "replay": {
+    "long_witness_count": 5,
+    "parity": [
+      {
+        "chord": 4,
+        "exceptional_holes": 8,
+        "implications": 154
+      },
+      {
+        "chord": 6,
+        "exceptional_holes": 5,
+        "implications": 86
+      }
+    ],
+    "same_colour": [
+      {
+        "a": [
+          4,
+          7
+        ],
+        "b": [
+          5,
+          7
+        ],
+        "cap": 6,
+        "witness_minimum": 8
+      },
+      {
+        "a": [
+          4,
+          7
+        ],
+        "b": [
+          6,
+          6
+        ],
+        "cap": 6,
+        "witness_minimum": 8
+      },
+      {
+        "a": [
+          5,
+          6
+        ],
+        "b": [
+          5,
+          7
+        ],
+        "cap": 5,
+        "witness_minimum": 8
+      },
+      {
+        "a": [
+          5,
+          6
+        ],
+        "b": [
+          6,
+          6
+        ],
+        "cap": 4,
+        "witness_minimum": 8
+      },
+      {
+        "a": [
+          3,
+          7
+        ],
+        "b": [
+          5,
+          7
+        ],
+        "cap": 8,
+        "witness_minimum": 10
+      },
+      {
+        "a": [
+          3,
+          7
+        ],
+        "b": [
+          6,
+          6
+        ],
+        "cap": 8,
+        "witness_minimum": 10
+      },
+      {
+        "a": [
+          4,
+          6
+        ],
+        "b": [
+          5,
+          7
+        ],
+        "cap": 6,
+        "witness_minimum": 10
+      },
+      {
+        "a": [
+          4,
+          6
+        ],
+        "b": [
+          6,
+          6
+        ],
+        "cap": 6,
+        "witness_minimum": 10
+      },
+      {
+        "a": [
+          5,
+          5
+        ],
+        "b": [
+          5,
+          7
+        ],
+        "cap": 6,
+        "witness_minimum": 10
+      },
+      {
+        "a": [
+          5,
+          5
+        ],
+        "b": [
+          6,
+          6
+        ],
+        "cap": 4,
+        "witness_minimum": 10
+      }
+    ],
+    "small_block_bounds": [
+      80,
+      78,
+      79,
+      81,
+      84
+    ],
+    "stability": [
+      {
+        "minimum": 84,
+        "other_model": 69,
+        "size": 18,
+        "stability": 78
+      },
+      {
+        "minimum": 85,
+        "other_model": 71,
+        "size": 19,
+        "stability": 83
+      }
+    ],
+    "witnesses_after_removals": 8
+  },
+  "reported_integer_assignments": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "graph_implication_validated_by_this_projection": false
+}

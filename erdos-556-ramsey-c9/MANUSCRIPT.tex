@@ -1,0 +1,413 @@
+% arXiv processor: XeLaTeX
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[hmargin=1in,top=1in,bottom=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx}
+\usepackage{fontspec,fancyvrb}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={The Three-Colour Ramsey Number of the 9-Cycle},
+  pdfauthor={Christian Hissibini},pdflang={en-GB}
+}
+
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\setmonofont{lmmono10-regular.otf}
+\DeclareMathSizes{7}{8}{6}{5}
+\DeclareMathSizes{8}{8}{6}{5}
+\DeclareMathSizes{9}{10}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\DeclareMathSizes{12}{12}{8}{6}
+\newcommand{\symrightarrow}{\ensuremath{\rightarrow}}
+\newcommand{\symlangle}{\ensuremath{\langle}}
+\newcommand{\symrangle}{\ensuremath{\rangle}}
+\newcommand{\symexists}{\ensuremath{\exists}}
+\newcommand{\symwedge}{\ensuremath{\wedge}}
+\newcommand{\symforall}{\ensuremath{\forall}}
+\newcommand{\symneg}{\ensuremath{\neg}}
+\newcommand{\symnine}{\ensuremath{{}_9}}
+\DefineVerbatimEnvironment{LeanBox}{Verbatim}{fontsize=\footnotesize,commandchars=\\\{\}}
+
+\DefineVerbatimEnvironment{CodeBlock}{Verbatim}{fontsize=\footnotesize,frame=lines}
+\newtheorem{theorem}{Theorem}
+
+\title{The Three-Colour Ramsey Number of the 9-Cycle}
+\author{Christian Hissibini\\[2pt]\small NDIKI Labs}
+\date{29 November 2026 · Revised 22 December 2026\\\small Preprint · Independent review pending}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove that $R(C_9,C_9,C_9)=33$, settling the $n=9$ case of the
+Bondy--Erdős conjecture. An explicit four-block colouring of $K_{32}$ gives
+the lower bound. For the upper bound, an independence bound on the colour
+graphs and a hereditary density argument reduce a putative counterexample
+to a minimal dense induced subgraph. Exact finite checks of paths and
+attachment configurations around short cycles and cliques exclude the
+remaining cases. The Lean 4 kernel verifies both bounds, including the
+finite case analysis.
+\end{abstract}
+
+\section{Statement and lower bound}
+
+Write $R_3(C_9)$ for the least $N$ such that every colouring of the edges of
+$K_N$ with three colours contains a monochromatic cycle on nine distinct
+vertices. Copies of a cycle may have chords.
+
+\begin{theorem}\label{thm:ramsey}
+$R_3(C_9)=33$.
+\end{theorem}
+
+The case $n=9$ belongs to the conjecture of Bondy and Erdős that
+$R_3(C_n)\le 4n-3$ for every $n\ge4$, recorded as Erdős Problem
+556~\cite{erdos556}. Their 1973 work on two-colour cycle Ramsey numbers gives
+$R(C_9,C_9)=17$, which is used in the stable-set reduction~\cite{bondyerdos}.
+Faudree, Schelten and Schiermeyer proved $R_3(C_7)=25$ in 2003~\cite{fss}.
+The April 2026 revision of Radziszowski's survey recorded $C_9$ as the first
+open odd case~\cite[Section 6.3.1]{radziszowski}. Bosse and Song established
+the threshold of 33 for Gallai colourings, which exclude rainbow
+triangles~\cite{bossesong}.
+
+Theorem~\ref{thm:ramsey} is exported by the Lean module \texttt{RamseyC9}.
+\begin{LeanBox}
+RamseyC9.ramseyNumber33 : RamseyC9.IsRamseyNumber 33
+\end{LeanBox}
+The formal statement quantifies over all symmetric colourings of vertex
+pairs by three colours. A monochromatic cycle uses an injective sequence of
+nine vertices and includes the edge from the last vertex back to the first.
+The statement asserts that every such colouring on 33 vertices contains a
+monochromatic 9-cycle and that every smaller order admits a colouring
+avoiding one. Appendix~\ref{app:lean} gives the formal definitions.
+
+Partition the 32 vertices into four blocks of size eight, with blocks 1
+and 2 in one half and blocks 3 and 4 in the other. Use the first colour
+within each block, the second between the two blocks of either half, and
+the third between the halves. A cycle in the first colour stays within a
+single block, while each of the other colours is bipartite. Thus this
+colouring avoids monochromatic $C_9$, proving $R_3(C_9)\ge33$. Restricting
+it to any smaller vertex set gives the corresponding counterexample there.
+
+\section{Reduction to a dense block}\label{sec:block}
+
+Suppose a three-colouring of $K_{33}$ avoids monochromatic $C_9$. Each
+colour graph has independence number at most 12. The proof uses the
+two-colour stability results of Nikiforov and Schelp and the cycle-set
+Ramsey theorem of Wang and Chen~\cite{nikiforovschelp,wangchen}. It first
+rules out independent sets of sizes 16 and 15, then rules out size 14. It
+reduces a 13-set to two blue cliques with a green cross-cut, allowing
+prescribed blue stars. The closure uses two overlapping independent sets
+of different colours. In its Hall step, a clique of seven vertices supplies
+four distinct common neighbours along a path of five exterior vertices,
+giving a 9-cycle when the two ends of the path are joined. The full
+structural arguments are in the proof appendices \texttt{answer-4},
+\texttt{answer-5}, \texttt{answer-6} and \texttt{answer-33}, indexed as
+described in Section~\ref{sec:reproduction}.
+
+One colour graph $G$ has at least $\binom{33}{2}/3=176$ edges. Let
+$f(t)=\operatorname{ex}(t,C_9)$ and let $B$ be a largest block of $G$,
+counting bridges as blocks. Edge sets of blocks are disjoint and their
+orders satisfy $\sum_D(|D|-1)\le32$. The recurrence
+\[
+\begin{aligned}
+F_j(0) &= 0,\\
+F_j(t) &= \max\left(
+  F_j(t-1),\max_{1\le s\le\min(t,j-1)}
+    \{F_j(t-s)+f(s+1)\}
+  \right)
+\end{aligned}
+\]
+bounds the edge sum if the individual block orders are at most $j$.
+With the exact values of $f$~\cite[Theorem 1]{furedigunderson}, the bound
+$F_{24}(32)=175$ forces $b=|B|\ge25$. There cannot be two blocks of order at
+least 25. Identifying one vertex from each exterior block in an otherwise
+disjoint union preserves the total exterior edge count and creates no
+$C_9$. This gives $e(B)\ge176-f(34-b)$, as recorded in
+Table~\ref{tab:block} and in the proof appendix \texttt{answer-7}.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+$b$ & 25 & 26 & 27 & 28 & 29 & 30 & 31 & 32 & 33 \\
+\midrule
+Required $e(B)$ & 147 & 148 & 155 & 161 & 166 & 170 & 173 & 175 & 176 \\
+\bottomrule
+\end{tabular}
+\caption{Lower bounds on the edge count of the largest block.}
+\label{tab:block}
+\end{table}
+
+Since $b\ge25$ and $\alpha(B)\le12$, the block is nonbipartite. The argument
+in \texttt{answer-7} bounds its odd girth by seven. The exclusions of odd
+girths seven and five in \texttt{answer-8} and \texttt{answer-9} then force a
+triangle. The clique-attachment argument in \texttt{answer-10} rules out
+$K_6$ for $25\le b\le31$ and identifies a necessary three-edge ear for any
+$K_6$ at orders 32 and 33.
+
+At order 25, \texttt{answer-19} combines Brandt's edge
+threshold~\cite{brandt} with the circumference bound from
+\texttt{answer-8} to force a $C_9$. Orders 26--31 are excluded by the
+minimum-degree deletion arguments in \texttt{answer-22},
+\texttt{answer-24} and \texttt{answer-27} and their dependencies. At each
+deletion the argument either excludes a first bipartite remainder or
+controls its attachments in the original block.
+
+At orders 32 and 33, \texttt{answer-11} uses the necessary ear from
+\texttt{answer-10} to exclude $K_6$. The core estimates in \texttt{answer-33}
+and \texttt{answer-35} exclude induced bipartite subgraphs that supply paths
+of lengths $2,4,6$ between distinct vertices in the same part and $3,5,7$
+between vertices in opposite parts. An induced $K_{4,4}$ has this path
+property, so it too is excluded.
+
+\section{A minimal dense induced graph}
+
+Consider the hereditary class of graphs without $C_9$, $K_6$ or an induced
+$K_{4,4}$ and with independence number at most 12. Put $T(16)=57$ and
+$T(n)=7n-56$ for $17\le n\le33$. The block $B$ belongs to this class and
+exceeds $T(b)$ by Table~\ref{tab:block}. Choose a graph $H$ in the class of
+smallest order $n\in[16,33]$ satisfying $e(H)>T(n)$.
+
+For a bipartite graph in this class with parts $X,Y$ of sizes $p,q\le12$,
+counting four-subsets of neighbourhoods gives
+$\sum_{x\in X}\binom{d(x)}4\le3\binom q4$ and the corresponding inequality
+with the parts interchanged. Discrete convexity supplies the bipartite edge
+caps up to order 24. Larger bipartite graphs violate the independence cap.
+At order 16, the proof splits according to whether the graph has a cycle of
+length at least nine. If it does, Brandt's bound applies to the nonbipartite
+case~\cite{brandt}. For circumference at most eight, Kopylov's theorem and
+its stability refinement bound the contributions of the
+blocks~\cite[Theorem 2.1]{kopylovstability}. This proves the base case.
+
+Removing a vertex of degree at most $T(n)-T(n-1)$ would give a smaller
+counterexample. The resulting degree bound and weak pancyclicity rule out
+orders 17--22~\cite[Theorem 1.7]{bfg}. The separator argument in
+\texttt{answer-47} then gives $23\le n\le33$, $\delta(H)\ge8$, and
+3-connectivity. The consecutive-cycle theorem implies eight consecutive
+lengths, all at least ten, since a 9-cycle is
+forbidden~\cite[Theorem 1.2]{linwangzhou}. The shortest odd cycle has length
+three or five, by counting its external neighbours. If $n=23$ and $H$ is
+triangle-free, then $H$ is nonbipartite and $\delta(H)\ge8>23/3$.
+Theorem~1.8 of Brandt, Faudree and Goddard~\cite{bfg} gives weak pancyclicity
+from length four through $\min\{23,2(23-\alpha(H))\}\ge22$. This forces a
+$C_9$. For orders 24--33 the pentagon argument in \texttt{answer-48}
+excludes odd girth five. Thus $H$ contains a triangle.
+
+For $1\le |S|\le n-17$, subtracting the bound on $H-S$ gives
+\[
+e(H[S])+e(S,H-S)\ge 7|S|+1.
+\]
+The lower bound is $7|S|$ when $|H-S|=16$. Hence cliques of sizes 3, 4 and 5
+have cuts of size at least 19, 23 and 26, respectively. An eight-vertex set
+is incident with at least 49 edges at order 23, at least 56 at order 24,
+and at least 57 thereafter. These thresholds are used in the remaining
+cases.
+
+\section{Clique cases and finite verification}\label{sec:cliques}
+
+An ear of a clique is a simple path whose two endpoints are distinct clique
+vertices and whose interior is outside the clique. A path within the
+clique closes an ear of a complementary length to give a $C_9$. The
+short-ear cases are checked on eight-vertex nuclei containing the clique
+and the ear. The finite tests use possible external neighbourhoods as
+subsets of this eight-vertex set. For example, two distinct labels in the
+same neighbourhood cannot be joined by a path of length seven inside the
+set. More generally, an exterior path of length $d$ between two exterior
+vertices forbids a path of length $7-d$ inside the set between their
+respective attachment labels. When neighbourhoods must be disjoint,
+minimum degree gives a lower bound on the number of exterior vertices they
+would require.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}c>{\raggedright\arraybackslash}X@{}}
+\toprule
+Maximum clique & Argument and finite appendix \\
+\midrule
+5 & A $K_5$ forces an ear of length four. Of 1,094 candidate eight-vertex
+sets, 815 fail the attachment cap, 278 fail the neighbourhood-size bound,
+and the remaining case fails a cut count. \texttt{answer-49}. \\[4pt]
+4 & A $K_4$ forces an ear of length four or five. The checker examines
+15,191 nuclei for length five and 2,716 for length four after excluding
+length five. \texttt{answer-50}. \\[4pt]
+3 & A triangle has at least 19 outgoing edges, and its deletion leaves
+minimum degree at least six. The preliminary counts are 43,590, 3,999,
+1,021 and 54 nuclei for longest available short ears of lengths six, five,
+four and three, respectively. Counting unmarked vertices completes the
+length-three case and the case with no short ear. \texttt{answer-51}. \\
+\bottomrule
+\end{tabularx}
+\caption{The finite clique cases in the archived computational argument.}
+\label{tab:cliques}
+\end{table}
+
+For the triangle branch the sets around exterior vertices with at least
+three attachments are pairwise disjoint when the distance between such
+vertices is at least five. Choose a neighbour $y$ in the exterior of each
+such vertex. The set consisting of $y$ and all of its exterior neighbours
+has size at least seven, since $y$ has at most two attachments to the
+eight-vertex set. The exterior has at most 25 vertices, so there are at most
+three of these disjoint sets. The detailed count for each type of
+attachment is in the terminal appendix \texttt{answer-51}.
+
+The case analysis in Table~\ref{tab:cliques} rules out the minimal graph
+$H$. Consequently every three-colouring of $K_{33}$ contains a
+monochromatic $C_9$. Combining this upper bound with the construction on
+$K_{32}$ gives $R_3(C_9)=33$.
+
+\section{Reproduction and review}\label{sec:reproduction}
+
+Sections~\ref{sec:block}--\ref{sec:cliques} outline the archived
+computational argument. The Lean development proves the equality using
+\texttt{Std} as its only library dependency. It establishes the required
+block decomposition, two-colour cycle bounds, the forms of Kopylov's and
+Brandt's bounds used in the proof, and the clique exclusions within Lean.
+The kernel checks the finite certificate calculations.
+
+Extract the accompanying archive and open \texttt{erdos-556-ramsey-c9/}.
+The earlier software release (\href{https://doi.org/10.5281/zenodo.24605340}{doi:10.5281/zenodo.24605340}) predates the complete formalisation supplied here. Use the pinned Lean~4.34.1 toolchain.
+\begin{LeanBox}
+cd lean
+lake build
+lake env lean --stdin <<'EOF'
+import RamseyC9
+#check RamseyC9.ramseyNumber33
+#print axioms RamseyC9.ramseyNumber33
+EOF
+\end{LeanBox}
+The theorem audit reports the following output.
+\begin{LeanBox}
+RamseyC9.ramseyNumber33 : RamseyC9.IsRamseyNumber 33
+'RamseyC9.ramseyNumber33' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{LeanBox}
+
+The 28 archived checkers reproduced their outputs byte for byte.
+The Lean sources use neither \texttt{sorry} nor \texttt{native\_decide}. The SHA-256 digests are in \texttt{certificates.json}.
+
+\begin{samepage}
+\section*{Research methodology and tool disclosure}
+
+Episteme carried out the main proof exploration under the author's
+direction. Episteme-R (Episteme Reasoning) coordinated the work on the
+independence bounds, hereditary density reduction and finite clique cases.
+Exact checks tested intermediate claims and preserved counterexamples.
+
+OpenAI Codex relayed the author's instructions and helped draft summaries.
+Feedback from other language models informed intermediate strategies.
+External language models held no epistemic authority in the proof.
+Episteme's Mathematical Formalizer submitted the proof obligations to Lean.
+The Lean 4 kernel verifies the theorem, including the finite cases.
+The author takes responsibility for the manuscript and its conclusions.
+\end{samepage}
+
+\clearpage\appendix
+\section{Formal statement}\label{app:lean}
+
+The following definitions are reproduced from
+\texttt{RamseyC9/Statement.lean}.
+\begin{LeanBox}
+import Std
+
+namespace RamseyC9
+
+abbrev EdgeColouring (n : Nat) := Fin n \symrightarrow{} Fin n \symrightarrow{} Fin 3
+
+def next (i : Fin 9) : Fin 9 := \symlangle{}(i.val + 1) % 9, by omega\symrangle{}
+
+/-- A copy of the cycle uses nine distinct vertices. The closing edge is included. -/
+def MonochromaticC9 (colour : EdgeColouring n) : Prop :=
+  \symexists{} vertices : Fin 9 \symrightarrow{} Fin n, Function.Injective vertices \symwedge{}
+    \symexists{} c : Fin 3, \symforall{} i, colour (vertices i) (vertices (next i)) = c
+
+/-- Symmetric colourings represent all edge colourings of the complete graph. -/
+def HasRamseyProperty (n : Nat) : Prop :=
+  \symforall{} colour : EdgeColouring n, (\symforall{} u v, colour u v = colour v u) \symrightarrow{} MonochromaticC9 colour
+
+/-- The order is the least at which every three-colouring has a monochromatic C\symnine{}. -/
+def IsRamseyNumber (n : Nat) : Prop :=
+  HasRamseyProperty n \symwedge{} \symforall{} m < n, \symneg{} HasRamseyProperty m
+
+end RamseyC9
+\end{LeanBox}
+
+\begin{thebibliography}{12}
+\small
+\raggedright
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+
+\bibitem{erdos556}
+Erdős Problems.
+\newblock Problem 556.
+\newblock \url{https://www.erdosproblems.com/556}.
+
+\bibitem{bondyerdos}
+J.~A. Bondy and P.~Erdős.
+\newblock Ramsey numbers for cycles in graphs.
+\newblock \emph{J. Combin. Theory Ser. B} \textbf{14} (1973), 46--54.
+\newblock \href{https://doi.org/10.1016/S0095-8956(73)80005-X}{doi:10.1016/S0095-8956(73)80005-X}.
+
+\bibitem{fss}
+R.~J. Faudree, A.~Schelten and I.~Schiermeyer.
+\newblock The Ramsey number $r(C_7,C_7,C_7)$.
+\newblock \emph{Discuss. Math. Graph Theory} \textbf{23} (2003), 141--158.
+\newblock \href{https://doi.org/10.7151/DMGT.1191}{doi:10.7151/DMGT.1191}.
+
+\bibitem{radziszowski}
+S.~P. Radziszowski.
+\newblock Small Ramsey numbers.
+\newblock \emph{Electron. J. Combin.}, Dynamic Survey DS1, revision 18
+(24 April 2026).
+\newblock \href{https://doi.org/10.37236/21}{doi:10.37236/21}.
+
+\bibitem{bossesong}
+C.~Bosse and Z.-X. Song.
+\newblock Multicolor Gallai-Ramsey numbers of $C_9$ and $C_{11}$.
+\newblock \href{https://arxiv.org/abs/1802.06503}{arXiv:1802.06503}, 2018.
+
+\bibitem{nikiforovschelp}
+V.~Nikiforov and R.~H. Schelp.
+\newblock Cycles and stability.
+\newblock \href{https://arxiv.org/abs/math/0602627}{arXiv:math/0602627}, 2006.
+
+\bibitem{wangchen}
+L.~Wang and Y.~Chen.
+\newblock The Ramsey numbers of two sets of cycles.
+\newblock \emph{J. Graph Theory} \textbf{96} (2021), 129--136.
+\newblock \href{https://doi.org/10.1002/jgt.22564}{doi:10.1002/jgt.22564}.
+
+\bibitem{furedigunderson}
+Z.~Füredi and D.~S. Gunderson.
+\newblock Extremal numbers for odd cycles.
+\newblock \emph{Combin. Probab. Comput.} \textbf{24} (2015), 641--645.
+\newblock \href{https://arxiv.org/abs/1310.6766}{arXiv:1310.6766}.
+
+\bibitem{brandt}
+S.~Brandt.
+\newblock A sufficient condition for all short cycles.
+\newblock \emph{Discrete Appl. Math.} \textbf{79} (1997), 63--66.
+\newblock \href{https://doi.org/10.1016/S0166-218X(97)00032-2}{doi:10.1016/S0166-218X(97)00032-2}.
+
+\bibitem{kopylovstability}
+Z.~Füredi, A.~Kostochka, R.~Luo and J.~Verstraëte.
+\newblock Stability in the Erdős--Gallai theorem on cycles and paths, II.
+\newblock \href{https://arxiv.org/abs/1704.02866}{arXiv:1704.02866}, 2017.
+
+\bibitem{bfg}
+S.~Brandt, R.~J. Faudree and W.~Goddard.
+\newblock Weakly pancyclic graphs.
+\newblock \emph{J. Graph Theory} \textbf{27} (1998), 141--176.
+\newblock \href{https://doi.org/10.1002/\%28SICI\%291097-0118\%28199803\%2927\%3A3\%3C141\%3A\%3AAID-JGT3\%3E3.0.CO\%3B2-O}{{\footnotesize doi:10.1002/(SICI)1097-0118(199803)27:3<141::AID-JGT3>3.0.CO;2-O}}.
+
+\bibitem{linwangzhou}
+H.~Lin, G.~Wang and W.~Zhou.
+\newblock A strengthening on consecutive odd cycles in graphs of given
+minimum degree.
+\newblock \emph{J. Graph Theory} \textbf{110} (2025), 431--436.
+\newblock \href{https://doi.org/10.1002/jgt.23281}{doi:10.1002/jgt.23281}.
+
+\end{thebibliography}
+\end{document}

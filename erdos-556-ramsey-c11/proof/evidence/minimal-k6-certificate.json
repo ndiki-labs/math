@@ -1,0 +1,714 @@
+{
+  "ear_census": {
+    "4": {
+      "attachment_cap_histogram": {
+        "1": 53301,
+        "2": 18809,
+        "3": 6624,
+        "4": 2256,
+        "6": 1301,
+        "7": 1885
+      },
+      "core_count": 84176,
+      "order_checks": {
+        "29": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 72527,
+          "excluded_by_neighborhood_size": 11649,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "30": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 78556,
+          "excluded_by_neighborhood_size": 5620,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "32": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 74363,
+          "excluded_by_neighborhood_size": 9813,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "33": {
+          "excluded_by_attachment_deficit": 117,
+          "excluded_by_incident_edges": 72122,
+          "excluded_by_neighborhood_size": 11937,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "34": {
+          "excluded_by_attachment_deficit": 116,
+          "excluded_by_incident_edges": 72110,
+          "excluded_by_neighborhood_size": 11949,
+          "remaining_added_vertices_touch_only_middle": 1
+        },
+        "35": {
+          "excluded_by_attachment_deficit": 69,
+          "excluded_by_incident_edges": 72110,
+          "excluded_by_neighborhood_size": 11949,
+          "remaining_added_vertices_touch_only_middle": 48
+        },
+        "36": {
+          "excluded_by_attachment_deficit": 52,
+          "excluded_by_incident_edges": 72110,
+          "excluded_by_neighborhood_size": 11949,
+          "remaining_added_vertices_touch_only_middle": 65
+        },
+        "37": {
+          "excluded_by_attachment_deficit": 18,
+          "excluded_by_incident_edges": 72068,
+          "excluded_by_neighborhood_size": 11973,
+          "remaining_added_vertices_touch_only_middle": 117
+        },
+        "38": {
+          "excluded_by_attachment_deficit": 318,
+          "excluded_by_incident_edges": 68760,
+          "excluded_by_neighborhood_size": 14981,
+          "remaining_added_vertices_touch_only_middle": 117
+        },
+        "39": {
+          "excluded_by_attachment_deficit": 1631,
+          "excluded_by_incident_edges": 58302,
+          "excluded_by_neighborhood_size": 24126,
+          "remaining_added_vertices_touch_only_middle": 117
+        },
+        "40": {
+          "excluded_by_attachment_deficit": 3057,
+          "excluded_by_incident_edges": 53497,
+          "excluded_by_neighborhood_size": 27493,
+          "remaining_added_vertices_touch_only_middle": 129
+        },
+        "41": {
+          "excluded_by_attachment_deficit": 2527,
+          "excluded_by_incident_edges": 53301,
+          "excluded_by_neighborhood_size": 27689,
+          "remaining_added_vertices_touch_only_middle": 659
+        }
+      }
+    },
+    "5": {
+      "attachment_cap_histogram": {
+        "1": 318945,
+        "2": 27820,
+        "3": 3582
+      },
+      "core_count": 350347,
+      "order_checks": {
+        "29": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 347430,
+          "excluded_by_neighborhood_size": 2917,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "30": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 350295,
+          "excluded_by_neighborhood_size": 52,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "32": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 348687,
+          "excluded_by_neighborhood_size": 1660,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "33": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 346848,
+          "excluded_by_neighborhood_size": 3499,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "34": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 346765,
+          "excluded_by_neighborhood_size": 3582,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "35": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 346765,
+          "excluded_by_neighborhood_size": 3582,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "36": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 346765,
+          "excluded_by_neighborhood_size": 3582,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "37": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 346643,
+          "excluded_by_neighborhood_size": 3704,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "38": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 342046,
+          "excluded_by_neighborhood_size": 8301,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "39": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 327963,
+          "excluded_by_neighborhood_size": 22384,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "40": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 319650,
+          "excluded_by_neighborhood_size": 30697,
+          "remaining_added_vertices_touch_only_middle": 0
+        },
+        "41": {
+          "excluded_by_attachment_deficit": 0,
+          "excluded_by_incident_edges": 318945,
+          "excluded_by_neighborhood_size": 31402,
+          "remaining_added_vertices_touch_only_middle": 0
+        }
+      }
+    }
+  },
+  "hereditary_budgets": {
+    "29": {
+      "core_incident_floor": 82,
+      "k6_cut_floor": 40,
+      "k6_exterior_vertices": 23,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        },
+        "4": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        },
+        "5": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        }
+      },
+      "minimum_degree": 10,
+      "minimum_required_edges": 173,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          7,
+          18,
+          155
+        ],
+        "tested_sizes": 50
+      }
+    },
+    "30": {
+      "core_incident_floor": 91,
+      "k6_cut_floor": 40,
+      "k6_exterior_vertices": 24,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        },
+        "4": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        },
+        "5": {
+          "maximizing_row": null,
+          "tested_sizes": 0
+        }
+      },
+      "minimum_degree": 10,
+      "minimum_required_edges": 182,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          7,
+          19,
+          164
+        ],
+        "tested_sizes": 55
+      }
+    },
+    "32": {
+      "core_incident_floor": 93,
+      "k6_cut_floor": 42,
+      "k6_exterior_vertices": 26,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            6,
+            9,
+            17,
+            178
+          ],
+          "tested_sizes": 3
+        },
+        "4": {
+          "maximizing_row": [
+            6,
+            13,
+            13,
+            180
+          ],
+          "tested_sizes": 3
+        },
+        "5": {
+          "maximizing_row": [
+            6,
+            17,
+            9,
+            178
+          ],
+          "tested_sizes": 3
+        }
+      },
+      "minimum_degree": 11,
+      "minimum_required_edges": 202,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          8,
+          20,
+          175
+        ],
+        "tested_sizes": 55
+      }
+    },
+    "33": {
+      "core_incident_floor": 92,
+      "k6_cut_floor": 41,
+      "k6_exterior_vertices": 27,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            17,
+            193
+          ],
+          "tested_sizes": 6
+        },
+        "4": {
+          "maximizing_row": [
+            7,
+            13,
+            13,
+            182
+          ],
+          "tested_sizes": 6
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            17,
+            9,
+            193
+          ],
+          "tested_sizes": 6
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 210,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          23,
+          199
+        ],
+        "tested_sizes": 80
+      }
+    },
+    "34": {
+      "core_incident_floor": 91,
+      "k6_cut_floor": 40,
+      "k6_exterior_vertices": 28,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            18,
+            202
+          ],
+          "tested_sizes": 9
+        },
+        "4": {
+          "maximizing_row": [
+            8,
+            13,
+            13,
+            200
+          ],
+          "tested_sizes": 10
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            18,
+            9,
+            202
+          ],
+          "tested_sizes": 9
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 218,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          24,
+          208
+        ],
+        "tested_sizes": 85
+      }
+    },
+    "35": {
+      "core_incident_floor": 90,
+      "k6_cut_floor": 39,
+      "k6_exterior_vertices": 29,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            19,
+            211
+          ],
+          "tested_sizes": 12
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            13,
+            218
+          ],
+          "tested_sizes": 15
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            19,
+            9,
+            211
+          ],
+          "tested_sizes": 12
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 226,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          25,
+          217
+        ],
+        "tested_sizes": 90
+      }
+    },
+    "36": {
+      "core_incident_floor": 89,
+      "k6_cut_floor": 38,
+      "k6_exterior_vertices": 30,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            20,
+            220
+          ],
+          "tested_sizes": 15
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            14,
+            227
+          ],
+          "tested_sizes": 20
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            20,
+            9,
+            220
+          ],
+          "tested_sizes": 15
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 234,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          26,
+          226
+        ],
+        "tested_sizes": 95
+      }
+    },
+    "37": {
+      "core_incident_floor": 88,
+      "k6_cut_floor": 36,
+      "k6_exterior_vertices": 31,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            21,
+            229
+          ],
+          "tested_sizes": 18
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            15,
+            236
+          ],
+          "tested_sizes": 25
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            21,
+            9,
+            229
+          ],
+          "tested_sizes": 18
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 242,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          27,
+          236
+        ],
+        "tested_sizes": 100
+      }
+    },
+    "38": {
+      "core_incident_floor": 87,
+      "k6_cut_floor": 34,
+      "k6_exterior_vertices": 32,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            22,
+            238
+          ],
+          "tested_sizes": 21
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            16,
+            245
+          ],
+          "tested_sizes": 30
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            22,
+            9,
+            238
+          ],
+          "tested_sizes": 21
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 250,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          28,
+          246
+        ],
+        "tested_sizes": 105
+      }
+    },
+    "39": {
+      "core_incident_floor": 86,
+      "k6_cut_floor": 34,
+      "k6_exterior_vertices": 33,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            23,
+            247
+          ],
+          "tested_sizes": 24
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            17,
+            254
+          ],
+          "tested_sizes": 35
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            23,
+            9,
+            247
+          ],
+          "tested_sizes": 24
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 258,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          29,
+          254
+        ],
+        "tested_sizes": 110
+      }
+    },
+    "40": {
+      "core_incident_floor": 85,
+      "k6_cut_floor": 34,
+      "k6_exterior_vertices": 34,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 0,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            24,
+            257
+          ],
+          "tested_sizes": 27
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            18,
+            263
+          ],
+          "tested_sizes": 40
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            24,
+            9,
+            257
+          ],
+          "tested_sizes": 27
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 266,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          30,
+          262
+        ],
+        "tested_sizes": 115
+      }
+    },
+    "41": {
+      "core_incident_floor": 83,
+      "k6_cut_floor": 34,
+      "k6_exterior_vertices": 35,
+      "maximum_empty_profiles_if_no_ear4_or_ear5": 1,
+      "middle_layer_separator_checks": {
+        "3": {
+          "maximizing_row": [
+            7,
+            9,
+            25,
+            267
+          ],
+          "tested_sizes": 30
+        },
+        "4": {
+          "maximizing_row": [
+            9,
+            13,
+            19,
+            272
+          ],
+          "tested_sizes": 45
+        },
+        "5": {
+          "maximizing_row": [
+            7,
+            25,
+            9,
+            267
+          ],
+          "tested_sizes": 30
+        }
+      },
+      "minimum_degree": 9,
+      "minimum_required_edges": 274,
+      "required_exterior_vertices_from_middle_layers": 33,
+      "separator_order_at_most_four": {
+        "maximizing_row": [
+          4,
+          6,
+          31,
+          270
+        ],
+        "tested_sizes": 120
+      }
+    }
+  },
+  "k6_excluded_in_minimal_graph": true,
+  "remaining_minimal_clique_numbers": [
+    3,
+    4,
+    5
+  ],
+  "schema_version": "episteme.research.erdos-556-c11-minimal-k6.v1"
+}

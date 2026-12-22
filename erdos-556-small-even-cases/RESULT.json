@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "Arithmetic conditional on cited external results",
+  "rows": [
+    {
+      "n": 4,
+      "upper_bound": 11,
+      "master_target": 13
+    },
+    {
+      "n": 6,
+      "upper_bound": 12,
+      "master_target": 21
+    },
+    {
+      "n": 8,
+      "upper_bound": 16,
+      "master_target": 29
+    },
+    {
+      "n": 10,
+      "upper_bound": 27,
+      "master_target": 37
+    }
+  ],
+  "c10_colour_edge_cap": 333,
+  "c10_complete_edges": 351,
+  "external_proofs_replayed": false
+}

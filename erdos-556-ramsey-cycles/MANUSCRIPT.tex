@@ -1,0 +1,752 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.5pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\newcommand{\code}[1]{\texttt{#1}}
+\hypersetup{pdfauthor={Christian Hissibini},pdftitle={Three-colour Ramsey bounds for cycles}}
+\ifdefined\XeTeXrevision
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+  \setmonofont{lmmono10-regular.otf}
+\fi
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10}{8}{6}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\R}{R_3}
+\newcommand{\ext}{\operatorname{ex}}
+\title{Three-colour Ramsey bounds for cycles}
+\author{Christian Hissibini\\NDIKI Labs}
+\date{First version 12 December 2026 · Revised 22 December 2026\\\small Preprint · Proof verified by Lean on 21 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove \(R_3(C_n)\le 4n-3\) for every \(n\ge4\), with equality for odd
+\(n\ge5\). The Lean~4 kernel has verified both the upper bound (\code{master})
+and equality for odd lengths (\code{odd\_exact}) using only the three
+standard axioms. We start with a minimal induced subgraph of high
+minimum degree. For even lengths, counting quadrilaterals forces a
+triangle that lets us adjust the cycle length. For odd lengths, we grow
+a bipartite subgraph in layers. The other colours yield two incompatible
+cuts or a return path through distinct witnesses. Finite checks connect
+the small cases to the uniform arguments. A four-class colouring gives
+the matching lower bound for odd lengths.
+This paper explains the main arguments of the formal proof and shows where to check the finite cases.
+\end{abstract}
+
+\section{Statement and proof outline}\label{sec:statement}
+For a finite graph \(F\), let \(R_3(F)\) be the least order of a complete
+graph in which every edge-colouring with three colours contains a
+monochromatic copy of \(F\). A cycle has distinct vertices and includes
+its closing edge. Its vertices may have chords.
+The bound below is Erd\H{o}s Problem \#556~\cite{erdos}.
+
+For sufficiently large odd lengths, Kohayakawa, Simonovits and
+Skokan~\cite{kss} proved the formula \(R_3(C_n)=4n-3\) conjectured
+by Bondy and Erdős. Jenssen and Skokan~\cite{js} treated any fixed
+number of colours. For sufficiently large even lengths, Benevides and
+Skokan~\cite{bs} proved \(R_3(C_n)=2n\). Here we seek a bound valid
+from \(n=4\) onwards without an unspecified asymptotic threshold.
+
+\begin{theorem}\label{thm:main}
+For every integer \(n\ge4\), every three-colouring of the edges of
+\(K_{4n-3}\) contains a simple monochromatic cycle of length \(n\).
+In particular,
+\[
+ R_3(C_n)\le 4n-3 \quad(n\ge4),\qquad
+ R_3(C_n)=4n-3 \quad(n\ge5\text{ odd}).
+\]
+\end{theorem}
+
+\paragraph{Lower bound for odd lengths.}
+Partition the \(4n-4\) vertices into four classes of size \(n-1\),
+indexed by two bits. Colour edges within a class red, edges between
+classes with different first bits blue, and all remaining edges green.
+Each red component has \(n-1\) vertices. The first bit gives a
+bipartition of the blue graph. Within either half, the second bit gives
+a bipartition of the green graph. No colour contains an odd cycle of
+length \(n\). Restricting this colouring to fewer vertices also rules
+out every order below \(4n-3\). It remains to prove the upper bound.
+
+The proof of the upper bound starts with a common hereditary reduction
+(Section~\ref{sec:reduction}). For even lengths, a four-cycle count
+forces the triangle used to reach the exact length
+(Section~\ref{sec:even}). For odd lengths, the other two colours
+provide returns through or around a dense bipartite cut
+(Section~\ref{sec:odd}). Section~\ref{sec:assembly} gives the coverage
+and the scope of the Lean proofs. Appendices~\ref{app:formal}
+and~\ref{app:evidence} give the quantified statement and evidence index.
+
+\paragraph{Contemporary work.}
+On 27~November~2026 we made our preliminary study of \(C_9\) public~\cite{hc9}.
+Our first private draft of the general proof dates from 12 December.
+The manuscripts released by vinnor~\cite{vinnor} on 14~December and by
+A.~J.~D.~Russell~\cite{russell} on \mbox{16 December} present proofs of the same
+bound. For long odd cycles, vinnor distributes weight among the eight
+binary triples. Russell assigns distinct binary triples to the vertices
+common to three bipartite subgraphs, so there are at most eight such
+vertices. For odd lengths from 49 to 581, we count missing edges across
+two cuts. For larger odd lengths, we close paths using distinct
+exterior witnesses.
+
+\section{The hereditary reduction}\label{sec:reduction}
+
+Write \(N=4n-3\) and let \(G\) be a densest colour in a putative
+counterexample. Then \(e(G)\ge\lceil\binom{N}{2}/3\rceil\).
+Suppose an edge cap \(F(N)\) is strictly below this threshold. In an
+induced subgraph \(H\) of least order \(s\) exceeding the
+corresponding cap, deletion of one vertex gives
+\[
+  \delta(H)\ge F(s)+1-F(s-1).
+\]
+The same minimality can be used when a separator splits \(H\)
+into two smaller induced graphs. If their orders are \(a,b\), and
+their intersection is a separator of order \(j\), write
+\(D_a=\binom a2-F(a)\) and \(D_b=\binom b2-F(b)\). The three
+independent edge bounds are
+\[
+ F(a)+F(b),\qquad F(a)+\binom b2-\binom j2,\qquad
+ F(b)+\binom a2-\binom j2 .
+\]
+Taking their minimum deducts
+\(\max(0,\binom j2-\min(D_a,D_b))\) from the sum of the caps.
+Vertices private to a side keep their degree bound on that side.
+An anchor in the separator requires its own incidence count.
+
+The degree and separation tests lead to paths of the exact length
+required. Fix an odd reference cycle and two anchors on it that
+split it into arcs of lengths \(r,r+1\). A standard path of length
+\(p\) meeting the reference at its ends gives cycles of lengths
+\(p+r,p+r+1\). Their union is called a bicycle. With the target
+length \(n\) absent, a bicycle of largest length at most \(n-1\)
+cannot gain one or two edges. The attachment counts on disjoint
+paths of Brandt, Faudree and Goddard~\cite{bfg} can therefore be applied with
+the relevant order and degree after removal of the reference
+vertices. Two links at distance \(\mu\) on the standard path
+allow a replacement of gain one or two if their internal path,
+before the two end attachments, has length \(\mu-1\) or \(\mu\).
+The exact-length part of the proof ensures this window and keeps
+the interior disjoint. See the proof appendix under
+\emph{Common lemmas} and \emph{The two uniform ranges}.
+
+\section{Even lengths}\label{sec:even}
+
+\subsection{The four-cycle count}
+Write \(n=2k\), \(c=k-2\). For \(k\ge6\), let \(H\) be a graph
+of order \(s\) containing neither a triangle nor a \(C_{2k}\). Adapting the double count in~\cite{htriangle}, we obtain
+\[
+ e(H)\le
+ \frac{(8c+3)^2\binom{s}{2}+27c(2c+1)^2s}
+ {216c^2+48c+(8c+3)^2}.
+ \tag{1}
+\]
+Put \(Q=\binom s2\), \(e=e(H)\) and \(S=\sum_v\binom{d_v}2\),
+where \(d_v\) is the degree of \(v\). Let \(q_4\) count the
+quadrilaterals. The ends of every two-edge path are nonadjacent.
+Summing the number \(j\) of common neighbours over nonadjacent pairs
+therefore gives \(S\), while summing \(\binom j2\) gives \(2q_4\).
+For \(r=4c/3\) and \(T=(r+1/2)^2/2\), we have
+\(\binom j2\ge rj-T\), whence \(2q_4\ge rS-T(Q-e)\).
+
+For each edge \(uv\), the neighbourhoods of \(u,v\) with \(v,u\)
+removed respectively are disjoint. An alternating path of \(2k-3\)
+edges between the two sets would close through \(u,v\) to form
+a \(C_{2k}\). The bound of Gyárfás, Rousseau and Schelp~\cite{grs}
+gives at most \(c(a+b-2c)+c(2c-a)_++c(2c-b)_+\) edges between
+the sets, where \(a=d_u-1\), \(b=d_v-1\) and \(x_+=\max(x,0)\).
+Summing over the edges counts each quadrilateral four times, so
+\[
+ 4q_4\le 2c(S-ce)+c\sum_v d_v(2c+1-d_v)_+.
+\]
+Combining the estimates gives \(\sum_v f(d_v)+(T+c^2)e\le TQ\),
+where \(f(d)=(r-c)\binom d2-\frac c2d(2c+1-d)_+\).
+For \(\lambda=c^2+c/3\) and \(J=3c(c+1/2)^2/2\), we have
+\[
+ f(d)-\lambda d+J=
+ \begin{cases}
+ \frac{2c}{3}\bigl(d-\frac32(c+1/2)\bigr)^2 & d\le2c+1,\\
+ \frac c6\bigl(d-3(c+1/2)\bigr)^2 & d\ge2c+1.
+ \end{cases}
+\]
+Thus \((2\lambda+T+c^2)e\le TQ+Js\), giving (1).
+
+\subsection{The uniform even bound}
+For \(k\ge116\), use the base
+\(F(4k-2)=4k^2-6k+3\), and use increments
+\(\lceil s/4\rceil+C\) with \(C=\lfloor(k-2)/6\rfloor\).
+If \(r=k-6C-2\), the terminal comparison is
+\[
+ \binom{8k-3}{2}-3F(8k-3)=2kr+3(C-19)+54>0.
+ \tag{2}
+\]
+The base and separation comparisons rule out the bipartite
+and low-connectivity alternatives or give a direct cycle
+through a small separator. Inequality (1), compared with
+the ramp at the actual order of the induced graph, gives a
+triangle in the remaining case. A terminal block and Menger's
+theorem give 26 disjoint links from the bicycle, at least 25
+from the standard path. In three intervals of diameter at most
+\(\lfloor p/3\rfloor\), one interval has at least nine
+departures. Its extremes give an admissible gap
+\(8\le\mu\le\lfloor p/3\rfloor\).
+The initial detour is shortened to at most eight edges and
+can then be lengthened in steps of one or two. At the first
+step reaching \(\mu-1\), it has length \(\mu-1\) or \(\mu\).
+The edge cases with at most two vertices per exterior
+component use the independent set of successors on the
+standard path. This is the uniform argument in the
+even proof appendix, under \emph{Threshold 116}.
+
+\subsection{Finite ramps and the small cases}
+For \(8\le k\le115\), the proof uses the same minimality and
+exact-length tests, with terminal block and separator bounds
+at the smaller degree excesses. Here a short route has a
+small set of attachment positions. Two shifted supports
+would give a longer route by reversing the intervening arc.
+Counting the allowed supports bounds the surplus of
+attachments. One useful refinement is to remove two known
+witnesses from the outside reservoir. This removes at most
+two incidences as well as two available vertices. The strict
+incidence surplus is preserved. The supplement proves the
+short-route cases, including explicit seven-edge replacements
+at degree excess sixteen. The ledger places each finite
+interval under its appropriate separator and path budget.
+For \(C_{16}\) the final comparison is \(609<610\).
+For \(C_{56}\) it is \(8103<8104\).
+
+The remaining even cases use the published values~\cite{radziszowski} for
+\(C_4,C_6,C_8\), the extremal bound
+\(\ext(27,C_{10})=111\)~\cite{mckay}, and the finite proofs for
+\(C_{12},C_{14}\). In particular, three colours each
+of at most 111 edges could only cover 333 edges on
+\(K_{27}\), which has 351. The supplement~\cite{hsmall} collects the four cases from \(C_4\) through \(C_{10}\).
+
+\section{Odd lengths}\label{sec:odd}
+\subsection{The odd ramp}
+
+Write \(n=2m+1\). A bipartite colour can carry the full
+density required of one colour. The argument therefore
+keeps track of the two other colours on its independent
+sets. \paragraph{Why the other two colours matter.}
+Suppose no colour contains \(C_{2m+1}\) on \(8m+1\) vertices.
+We use \(\alpha(G_c)\le4m-4\) for every colour \(c\) when \(m\ge6\).
+Indeed, a red-independent set of \(4m-3\) vertices carries only blue and green.
+Apply the two-colour stability theorem~\cite[Theorem~2]{ns} with
+\(\beta=5/(2m+1)\). Its order is
+\(2(2m+1)-5=4m-3\) and \(5\le m\). After deleting one vertex and
+possibly exchanging the colours, we obtain two blue cliques with a
+complete green cut. Each clique has at most \(2m\) vertices, so the
+only unordered sizes are
+\[
+ (2m-4,2m),\qquad (2m-3,2m-1),\qquad (2m-2,2m-2).
+\]
+In the first case the deleted vertex cannot have a green neighbour
+on both sides. An alternating path of \(2m-1\) edges would close through
+it. It must therefore join one clique in blue, necessarily the smaller one.
+The remaining obstruction concerns the edges to the rest of the host.
+For \(m=6\), the three cases are the first reduction of~\cite{hc13}.
+For \(m\ge7\), \code{SmallStableCap.lean}, in
+\code{cycle\_from\_stable\_list}, carries out this reduction and invokes
+the two-clique argument on the full colouring. The hypothesis on the
+host matters here. Two disjoint blue cliques of order \(2m\) with a green
+cut alone would avoid the target.
+
+\paragraph{The uniform range.}
+For \(m\ge1499\), start at \(F(4m)=4m^2\) and set
+\(F(s)-F(s-1)=\lceil s/4\rceil+249\).
+Since the sum of the ceilings from \(4m+1\) to \(8m+1\) is
+\(6m^2+4m+1\), we get \(F(8m+1)=10m^2+1000m+250\) and
+\[
+ \tfrac13\binom{8m+1}{2}-F(8m+1)
+ =\frac{2m^2-2996m-750}{3}>0.
+ \tag{3}
+\]
+The numerator is \(-750\) at \(1498\), is \(2248\) at \(1499\),
+and increases thereafter. Take a densest colour and a smallest induced
+\(H\) of order \(s\ge4m\) with more than \(F(s)\) edges.
+The base case follows from~\cite[Theorem~1]{fg}. Thus \(s>4m\) and
+\(\delta(H)\ge\lceil s/4\rceil+250\).
+
+\paragraph{Excluding a separation.}
+Write \(E(u)=\ext(u,C_{2m+1})\). By~\cite[Theorem~1]{fg},
+\(E(u)\le m(u-1)\) for \(1\le u\le4m-1\). Indeed the extremal
+count there is a sum of \(\binom h2\) with \(h\le2m\) and
+\(\sum(h-1)=u-1\). At \(u=4m,4m+1\), the value
+\(\lfloor u^2/4\rfloor\) is at most \((m+1)(u-1)\).
+If \(H\) is not 2-connected, split it into two proper induced
+subgraphs sharing one vertex and covering all edges, of orders
+\(a\ge b\), \(a+b=s+1\). If \(H\) is disconnected, adjoin one vertex of a component
+to the union of the other components. Since
+\(\delta(H)\ge1\), its component has another vertex and both
+subgraphs are proper.
+Here \(b\le4m+1\). If \(a<4m\), the two bounds sum to at most
+\(m(s-1)<F(s)\). Otherwise minimality gives
+\[
+ e(H)\le F(a)+(m+1)(b-1)\le F(s),
+\]
+since the last \(b-1\) increments exceed \(m+1\). Both cases contradict
+the choice of \(H\).
+
+\paragraph{Forcing the odd length.}
+Dirac's circumference bound~\cite{dirac} gives a cycle of length at
+least \(\min(s,2\delta(H))\ge2m+1\). The girth is at most four,
+since otherwise a vertex and its first two distance layers contain at
+least \(1+\delta(H)^2>s\) vertices. If \(H\) is nonbipartite,
+Brandt, Faudree and Goddard~\cite[Theorem~1.4]{bfg} apply with
+\(\delta(H)\ge s/4+250\). The graph contains all lengths from its
+girth to its circumference, or, in the odd-girth-seven exception, all
+lengths from four to its circumference except five. Either conclusion
+gives \(C_{2m+1}\). Thus \(H\) is bipartite. For the shorter finite
+ramps the bicycle argument replaces this degree theorem.
+
+\subsection{Growing a bipartite subgraph}
+
+Let \(A,B\) be the two sides of a bipartite departure in
+blue. A blue path of length \(2m-1\) between the sides
+prevents an exterior vertex from attaching to both. An
+exterior vertex with several blue attachments can be
+added to the opposite side. Two added vertices on the
+same side cannot be joined in blue, by a path of
+\(2m-2\) edges in the original cut. The same operation
+transports the prescribed lengths: for a new end, take
+one blue edge to an old anchor and use the correspondingly
+shorter path in the old cut. Distinct anchors can be
+chosen because each new end has at least two attachments.
+
+At order \(t=|A|+|B|\), with \(p=8m+1-t\) exterior
+vertices and \(q\) with multiple blue attachments, the
+global count is
+\[
+ e(G_{\rm blue})\le
+ \left\lfloor t^2/4\right\rfloor+p+(4m-5)q
+       +\ext(p,C_{2m+1}).
+ \tag{4}
+\]
+Indeed the \(p-q\) vertices with at most one attachment contribute
+at most \(p-q\) edges into the cut. Each other vertex meets only one
+side, which is blue-independent, and contributes at most \(4m-4\).
+The total across this boundary is therefore at most
+\((p-q)+(4m-4)q=p+(4m-5)q\).
+The extremal term is given by Füredi and Gunderson~\cite{fg} on
+the relevant range. Equation (4) forces a minimum
+growth at every step until the cut is large. A layer
+costs at most two units at the bottom of the path-length
+range. The growth bound therefore controls both the
+attained order and the lengths still available at
+saturation. A large side yields a red--green nucleus.
+The other side and the simple exterior attachments
+give the tricolour return of odd length. The remaining
+cuts are handled by the following two methods.
+
+\subsection{The overlap of two cuts}
+
+Consider two cuts of different colours, with exterior orders \(p,q\).
+The bound of \(3m\) vertices on each side gives \(p,q\ge 2m+1\).
+The cases retained in the calculation satisfy
+\(\lambda=5m+1-p-q>0\). Each row and each column in the table of
+four intersections sums to at least \(\lambda\). The total is at
+least \(8m+1-p-q\ge4\lambda\).
+
+Write the rows as \((x,y)\) and \((z,w)\) so that
+\(x+y\ge z+w=d\) and \(x\ge y\). The number of pairs crossing
+both cuts is
+\[
+ T=xw+yz=yd+(x-y)w.
+\]
+If \(y\ge\lambda\), then \(yd\ge\lambda^2\). Otherwise
+\(w\ge\lambda-y\). For \(y\le\lambda/2\), we have
+\(x+y\ge2\lambda\), whence
+\(T\ge\lambda y+2(\lambda-y)^2\ge\lambda^2\).
+For \(\lambda/2\le y<\lambda\), first replace \(w\) by its lower
+bound \(\lambda-y\), then use \(x-y\ge4\lambda-d-2y\).
+The coefficient of \(d\) is now \(2y-\lambda\ge0\).
+Using \(d\ge\lambda\) gives \(T\ge\lambda^2+2(\lambda-y)^2\).
+
+Each of these pairs is missing from at least one of the prescribed
+colours. To bound the missing pairs of a cut, add its capacity to
+the upper bound on edges outside the cut and subtract the actual
+number of edges of that colour. The calculation in the supplement
+gives a combined deficit strictly below \(\lambda^2\) for the 267
+odd lengths from 49 through 581.
+
+\subsection{A return through exterior witnesses}
+For the higher ranges, one cut and its exterior
+suffice. The blue edge budget gives a high-degree
+core of simple exterior witnesses. Paths of two and
+three edges in this core, combined with the two
+retained path lengths in the cut, show that its blue
+attachments use at most one anchor in the cut. Delete
+this anchor. The two sides and all their links to
+the core are now red--green.
+
+Choose a colour that supplies \(g\) witnesses of
+at least half the available degree. For the main
+return, a path of \(d=2m+1-2g\) edges is joined
+back by alternating through the \(g\) witnesses.
+Two consecutive witnesses with many common anchors
+form a strong transition. A small cover by strong
+paths, interspersed with pivots, gives a cyclic order.
+The reserve of anchors has enough choices for the
+three transitions that change when this order is
+opened at prescribed ends.
+
+To force compatible ends, use the path--cycle Ramsey
+bound of Faudree, Lawrence, Parsons and Schelp~\cite{flps}. On
+\(s\) available vertices it gives a path on
+\[
+ \min\!\left(\left\lfloor(s+1)/2\right\rfloor,
+                2(s-2m)+1\right)
+\]
+vertices in the required colour whenever the
+formula is used. If the path has \(q\) vertices
+and the desired distance is \(D<q\le2D\), the
+\(q-D\) pairs of ends of the windows are disjoint.
+Failure charges a different unsuitable end to
+each window. These ends supply anchors for the
+opposite colour. The next return starts with that
+reserve and consumes anchors from the other side
+first. When an odd seed is available, several short
+paths and singleton anchors can be joined by distinct
+witnesses. A missing seed gives cliques and an
+opposite-colour path with eligible ends.
+
+The coupled-order verification keeps the exterior
+order, the two side sizes, the recruited core and
+the return capacity in the same calculation. In
+particular, if the real sides have sizes \(a\le b\)
+with \(a+b\ge M\), one may use
+\((i,M-i)\), where \(i=\min(a,\lfloor M/2\rfloor)\).
+Both coordinates are bounded by the real sizes.
+The exact reserve and window calculations for
+\(291\le m\le1498\) are given in the supplement and
+its three fixed-threshold sources. The uniform
+reserve proof applies from \(m=1499\) by (3).
+
+\section{Assembly, reproduction and review}\label{sec:assembly}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Parity & Indices & Proof used \\
+\midrule
+Even \(n=2k\) & \(2\le k\le7\) & Small cases and the \(C_{12},C_{14}\) dossiers \\
+              & \(8\le k\le115\) & Finite hereditary ramps \\
+              & \(k\ge116\) & Uniform even ramp \\
+Odd  \(n=2m+1\) & \(2\le m\le6\) & Small odd cases through \(C_{13}\) \\
+                & \(7\le m\le23\) & Short ramps and tricolour departures \\
+                & \(24\le m\le290\) & Two cuts \\
+                & \(291\le m\le1498\) & Coupled orders and pivot reserves \\
+                & \(m\ge1499\) & Uniform odd ramp and return \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Small lengths.}
+The values \(R_3(C_5)=17\) and \(R_3(C_7)=25\) are
+known~\cite{radziszowski}. The next two proofs already give the
+exact values \(R_3(C_9)=33\)~\cite{hc9} and \(R_3(C_{11})=41\)~\cite{hc11}. For \(C_{13}\),
+the upper bound of 49 and the four-class colouring give
+\(R_3(C_{13})=49\)~\cite{hc13}. For even lengths we only need \(R_3(C_{10})\le37\),
+\(R_3(C_{12})\le45\) and \(R_3(C_{14})\le53\). For the first three short odd ramps, the calculations for \(C_{15}\), \(C_{17}\) and \(C_{19}\) give
+\(531<532\), \(693<694\) and \(874<876\), respectively.
+
+\paragraph{Coverage.}
+The table groups the arguments by method. The ledger cited in
+Appendix~\ref{app:evidence} partitions the indices into 29 even and
+36 odd intervals. For each parity the first index is 2, every subsequent
+interval starts at the successor of the last index of the preceding
+one, and the last interval is unbounded. This gives the upper bound
+for every \(n\ge4\). Together with the construction in
+Section~\ref{sec:statement}, this proves Theorem~\ref{thm:main}.
+
+\clearpage
+\pdfbookmark[2]{Verification in Lean 4}{checklean}
+\subsection*{Verification in Lean 4}
+The table groups lengths by mathematical method. The first split in
+\code{MasterScopeR180.master} instead asks whether \(n\ge582\).
+If so, \code{MasterTail582.\allowbreak annexA\_all\_from582} splits again by parity.
+It calls \code{EvenVariableCycle291} for \(n=2k\) and
+\code{CoupledOddBand291} for \(n=2m+1\). Both indices start at 291,
+so the first lengths are 582 and 583. Thus 582 marks a shared entry
+point in Lean. The thresholds \(2\cdot116=232\) and
+\(2\cdot1499+1=2999\) mark the uniform estimates in the table.
+Below 582 the master combines individual cases and finite ranges.
+
+The theorem \code{Erdos556External.MasterScopeR180.master} gives
+a cycle for every symmetric colouring.
+The theorem \code{annexA} uses the unordered pairs of
+Appendix~\ref{app:formal}, and \code{least\_order} gives a least
+order \(r\le4n-3\). For odd \(n\ge5\), the four-class construction
+from the \(C_{11}\) proof excludes every \(N<4n-3\).
+The corollary \code{Erdos556External.OddEquality.odd\_exact}
+combines this lower bound with \code{master}.
+
+\paragraph{Kernel checks.}
+Starting from an empty environment, the Lean~4.34.1 kernel replayed
+690\,718 declarations for the three upper-bound statements.
+A separate replay from an empty environment checked 1\,924 declarations
+for the lower bound and the implications used to derive equality.
+Lean then checked \code{odd\_exact} locally against the same \code{master}.
+
+\paragraph{Axioms and source checks.}
+For each of the four declarations, \mbox{\code{\#print axioms}} reports only
+\code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+In particular, neither \code{sorryAx} nor an axiom for native evaluation
+occurs among their dependencies. A source scan of the 8\,471 project
+modules found no use of \code{sorry} or \code{native\_decide}.
+Seven graph theory modules come from the \code{D5} directory of
+\href{https://github.com/the-omega-institute/trureturing/tree/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph}{\code{trureturing}} (revision \code{d89d310fc52b}). They cover connectivity,
+paths and vertex colouring. With 1\,290 further library modules, the
+total is 9\,768. The four test modules are counted separately.
+
+\pdfbookmark[1]{Research methodology and tool disclosure}{method}
+\section*{Research methodology and tool disclosure}
+Episteme carried out the proof exploration under the author's direction.
+Its reasoning engine Episteme-R coordinated candidate reductions and
+exact checks. For example, the disjoint union of \(K_{12}\) and
+\(K_{18,19}\) has 408 edges on 49 vertices, has independence number 20,
+and contains no \(C_{13}\). The density threshold of 392 edges and the
+independence bound alone therefore leave room for a colour class
+avoiding the target cycle. The odd argument uses information from
+the other two colours to address this obstruction.
+
+OpenAI Codex served as the natural-language interface for relaying the
+author's instructions and assisted with drafting and translation.
+Other language models supplied informal feedback on intermediate
+strategies. External language models held no epistemic authority in the proof.
+
+Episteme-R coordinated the assembly of the reductions and tracked the
+proof obligations. Episteme's Mathematical Formalizer submitted the
+statements and proofs to Lean and returned the verdicts to Episteme-R.
+Deterministic checkers verified the finite calculations. The Lean~4
+kernel independently checked the proof terms. The author takes responsibility for the manuscript and its
+conclusions.
+
+\clearpage
+\appendix
+\section{Formal statement}\label{app:formal}
+For each integer \(n\ge4\), put \(V=\{0,\ldots,4n-4\}\) and
+\(I=\{0,\ldots,n-1\}\). For every map
+\(\chi:\binom V2\to\{0,1,2\}\), there are an injective map
+\(v:I\to V\) and a colour \(a\in\{0,1,2\}\) such that
+\[
+ \chi(\{v(i),v((i+1)\bmod n)\})=a\qquad (i\in I).
+\]
+The index \(n-1\) accounts for the closing edge. This is the upper
+bound of Theorem~\ref{thm:main}.
+
+For odd \(n\ge5\), every integer \(0\le r<4n-3\) admits a colouring
+of \(K_r\) with no monochromatic \(C_n\). Restrict the four-class
+colouring of \(K_{4n-4}\) to any \(r\) vertices. This is the negative
+quantifier in \code{odd\_exact} below.
+
+\paragraph{Definitions.}
+In the \code{Erdos556} directory, \code{Statement.lean} and \code{RamseyBridge.lean} use \code{Fin N} for the first
+\(N\) natural numbers. A pair in \code{Edge} lists its smaller end
+first. Injectivity and \(n\ge4\) ensure that the diagonal value of
+\code{edgeColour} is never used.
+\begingroup
+\catcode`\∀=13 \catcode`\∃=13 \catcode`\→=13 \catcode`\≤=13
+\catcode`\∧=13 \catcode`\¬=13 \catcode`\⟨=13 \catcode`\⟩=13 \catcode`\×=13
+\def∀{\ensuremath{\forall}}\def∃{\ensuremath{\exists}}\def→{\ensuremath{\rightarrow}}
+\def≤{\ensuremath{\leq}}\def∧{\ensuremath{\wedge}}\def¬{\ensuremath{\neg}}
+\def⟨{\ensuremath{\langle}}\def⟩{\ensuremath{\rangle}}\def×{\ensuremath{\times}}
+\fontsize{8.6}{10.25}\selectfont
+\begin{verbatim}
+abbrev EdgeColouring (N : Nat) := Fin N → Fin N → Fin 3
+
+def next (i : Fin n) : Fin n :=
+  ⟨(i.val+1)%n, Nat.mod_lt _ (Nat.zero_lt_of_lt i.isLt)⟩
+def MonochromaticCycle (n : Nat) (colour : EdgeColouring N) : Prop :=
+  ∃ vertices : Fin n → Fin N, Function.Injective vertices ∧
+    ∃ c : Fin 3, ∀ i, colour (vertices i) (vertices (next i)) = c
+
+def RamseyProperty (n N : Nat) : Prop :=
+  ∀ colour : EdgeColouring N,
+    (∀ u v, colour u v = colour v u) → MonochromaticCycle n colour
+def MasterStatement : Prop := ∀ n : Nat, 4 ≤ n → RamseyProperty n (4*n-3)
+abbrev Edge (N : Nat) := {p : Fin N × Fin N // p.1 < p.2}
+
+def edgeColour (chi : Edge N → Fin 3) (u v : Fin N) : Fin 3 :=
+  if h : u < v then chi ⟨(u,v), h⟩
+  else if h' : v < u then chi ⟨(v,u), h'⟩ else 0
+def AnnexA (n N : Nat) : Prop :=
+  ∀ chi : Edge N → Fin 3, MonochromaticCycle n (edgeColour chi)
+def IsCycleRamseyNumber (n r : Nat) : Prop :=
+  RamseyProperty n r ∧ ∀ M < r, ¬ RamseyProperty n M
+\end{verbatim}
+\endgroup
+
+\paragraph{Checked statements.}
+Each \code{example} in this excerpt from \code{Verify556.lean} asks
+Lean to use a named proof at the displayed type. In particular, the
+first test expands the closing edge and the last tests minimality.
+\begingroup
+\catcode`\∀=13 \catcode`\∃=13 \catcode`\→=13 \catcode`\≤=13
+\catcode`\∧=13 \catcode`\¬=13 \catcode`\⟨=13 \catcode`\⟩=13 \catcode`\×=13
+\def∀{\ensuremath{\forall}}\def∃{\ensuremath{\exists}}\def→{\ensuremath{\rightarrow}}
+\def≤{\ensuremath{\leq}}\def∧{\ensuremath{\wedge}}\def¬{\ensuremath{\neg}}
+\def⟨{\ensuremath{\langle}}\def⟩{\ensuremath{\rangle}}\def×{\ensuremath{\times}}
+\fontsize{8.6}{10.25}\selectfont
+\begin{verbatim}
+open Erdos556
+open Erdos556External.MasterScopeR180
+open Erdos556External.OddEquality
+
+example : ∀ (n : Nat) (hn : 4 ≤ n),
+    ∀ colour : Fin (4*n-3) → Fin (4*n-3) → Fin 3,
+      (∀ a b, colour a b = colour b a) →
+      ∃ v : Fin n → Fin (4*n-3), Function.Injective v ∧
+        ∃ c : Fin 3, ∀ i, colour (v i)
+          (v ⟨(i.val+1)%n, Nat.mod_lt _ (Nat.lt_of_lt_of_le (by decide : 0 < 4) hn)⟩) = c :=
+  master
+
+example : ∀ n : Nat, 4 ≤ n → ∀ chi : Edge (4*n-3) → Fin 3,
+    MonochromaticCycle n (edgeColour chi) := annexA
+example : ∀ n : Nat, 4 ≤ n →
+    ∃ r : Nat, IsCycleRamseyNumber n r ∧ r ≤ 4*n-3 := least_order
+example : ∀ n : Nat, 5 ≤ n → n % 2 = 1 →
+    RamseyProperty n (4*n-3) ∧ ∀ r < 4*n-3, ¬ RamseyProperty n r := odd_exact
+\end{verbatim}
+\endgroup
+
+\section{Index of proof materials}\label{app:evidence}
+\begingroup\small\raggedright\setlength{\parskip}{0pt}
+\paragraph{Reading the proof.}
+The companion files are organised by task. In \code{proof/},
+\code{PROOF-GUIDE.md} outlines the argument and the bilingual
+\code{COUVERTURE.md} maps each interval to the corresponding Lean case.
+The notes in \code{proof/notes/} give the separator estimates
+(\code{common-lemmas.md}), the uniform even argument
+(\code{threshold-116.md}), the growth of the bipartite cut
+(\code{layers.md} and \code{transport.md}) and the final choice of
+distinct witnesses (\code{uniform-odd.md}).
+
+\paragraph{Following the formal proof.}
+Start with \code{Verify556.lean} in the extracted source directory.
+In \code{src/}, \code{ExactTypes.lean} checks the three upper-bound
+statements and \code{ExactOddTypes.lean} checks the odd equality.
+The equivalence of the two notions of colouring is proved by
+\code{annexA\_iff\_ramseyProperty} for \(n\ge2\).
+\code{MasterScopeR180.lean} assembles the upper bound.
+\code{OddExact556.lean} applies the implication in
+\code{OddLower556.lean} to this bound.
+
+\paragraph{How to check the transition at 582.}
+These four consecutive inputs locate the change of proof in
+\code{MasterScopeR180.lean}. The last two go through
+\code{MasterKnownCases} and \code{MasterTail582}, then diverge.
+\begin{center}
+\begin{tabular}{@{}rrll@{}}
+\toprule
+\(n\) & \(4n-3\) & Index & Lean declaration \\
+\midrule
+580 & 2317 & \(k=290\) & \code{Even116Ramsey.from232} \\
+581 & 2321 & \(m=290\) & \code{Odd188Ramsey.ramsey\_extension} \\
+582 & 2325 & \(k=291\) & \code{EvenVariableCycle291.annexA\_all\_even\_from582} \\
+583 & 2329 & \(m=291\) & \code{CoupledOddBand291.annexA\_all\_odd\_from583} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Reproduction from source.}
+The companion archive is \code{lean/sources-lean-556.tar.gz}.
+Check its SHA-256 against \code{lean/SHA256SUMS}. With Lean~4.34.1
+and Python~3.11 or later, run the following commands from \code{lean/}
+in a fresh working directory.
+\begin{verbatim}
+tar -xzf sources-lean-556.tar.gz
+cd erdos-556-lean
+python3 -B replay.py --jobs 4 --build-dir ../verification-556
+\end{verbatim}
+A successful source run exits with code zero and records
+\code{SOURCE\_PASSED} in \code{result.json}. Check the four statements
+and the axiom lists in \code{Verify556.log}. The job count and memory allowance are adjustable. In the extracted
+\code{erdos-556-lean/} directory, the English guide \code{README.en.md}
+and the French guide \code{README.md} explain how to resume a run,
+set resource limits and request the optional additional kernel check.
+
+\paragraph{Files and citation.}
+Both editions, the proof notes and the Lean sources are available on Zenodo
+at \href{https://doi.org/10.5281/zenodo.25523638}{\code{doi:10.5281/zenodo.25523638}}. The Lean archive can also be
+downloaded separately from the same record.
+
+\paragraph{Source verification.}
+The 9\,768 modules were rebuilt from source with Lean~4.34.1 at
+trust level zero. The final run rechecked the records of 9\,765 modules
+from this build and recompiled the three concluding modules.
+It returned \code{SOURCE\_PASSED}. The SHA-256 digest of the archive is
+\begin{verbatim}
+abad9a46f9bb79d7bef80ee4af9c273c7c0bd9cb93e9a860a8082e3f515f07d5
+\end{verbatim}
+\par\endgroup
+
+\clearpage\small\raggedright\begin{thebibliography}{19}\setlength{\itemsep}{4pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{erdos} T. F. Bloom, \emph{Erd\H{o}s Problems}, problem~556. \url{https://www.erdosproblems.com/556}.
+\bibitem{kss} Y. Kohayakawa, M. Simonovits and J. Skokan,
+The 3-colored Ramsey number of odd cycles,
+\emph{Electron. Notes Discrete Math.} 19 (2005), 397--402.
+\href{https://doi.org/10.1016/j.endm.2005.05.053}{\mbox{doi:10.1016/j.endm.2005.05.053}}.
+\bibitem{js} M. Jenssen and J. Skokan,
+\href{https://arxiv.org/abs/1608.05705}{Exact Ramsey numbers of odd cycles via nonlinear optimisation},
+\emph{Adv. Math.} 376 (2021), article 107444.
+\href{https://doi.org/10.1016/j.aim.2020.107444}{\mbox{doi:10.1016/j.aim.2020.107444}}.
+\bibitem{bs} F. S. Benevides and J. Skokan,
+The 3-colored Ramsey number of even cycles,
+\emph{J. Combin. Theory Ser. B} 99 (2009), 690--708.
+\href{https://doi.org/10.1016/j.jctb.2008.12.002}{\mbox{doi:10.1016/j.jctb.2008.12.002}}.
+\bibitem{radziszowski} S. P. Radziszowski, \emph{Small Ramsey numbers},
+\emph{Electron. J. Combin.}, Dynamic Survey DS1.
+\href{https://doi.org/10.37236/21}{\mbox{doi:10.37236/21}}.
+\bibitem{mckay} N. Afzaly and B. D. McKay, \emph{Extremal graphs},
+\(H=\{C_{10}\}\), \(n=27\), \(e=111\). \url{https://users.cecs.anu.edu.au/~bdm/data/extremal.html}.
+
+\bibitem{bfg} S. Brandt, R. J. Faudree and W. Goddard,
+Weakly pancyclic graphs, \emph{J. Graph Theory} 27 (1998), 141--176.
+\href{https://doi.org/10.1002/(SICI)1097-0118(199803)27:3%3C141::AID-JGT3%3E3.0.CO;2-O}{\mbox{doi:10.1002/(SICI)1097-0118(199803)27:3<141::AID-JGT3>3.0.CO;2-O}}.
+\bibitem{grs} A. Gy\'arf\'as, C. C. Rousseau and R. H. Schelp,
+An extremal problem for paths in bipartite graphs,
+\emph{J. Graph Theory} 8 (1984), 83--95.
+\href{https://doi.org/10.1002/jgt.3190080109}{\mbox{doi:10.1002/jgt.3190080109}}.
+\bibitem{fg} Z. Füredi and D. S. Gunderson,
+\href{https://arxiv.org/abs/1310.6766}{Extremal numbers for odd cycles}, \emph{Combin. Probab. Comput.} 24 (2015), 641--645.
+\href{https://doi.org/10.1017/S0963548314000601}{\mbox{doi:10.1017/S0963548314000601}}.
+\bibitem{flps} R. J. Faudree, S. L. Lawrence, T. D. Parsons and R. H. Schelp,
+Path-cycle Ramsey numbers, \emph{Discrete Math.} 10 (1974), 269--277.
+\href{https://doi.org/10.1016/0012-365X(74)90122-8}{\mbox{doi:10.1016/0012-365X(74)90122-8}}.
+\bibitem{htriangle} C. Hissibini, \emph{Even Cycles in Triangle-Free Graphs at Ramsey Density},
+NDIKI Labs, preprint v1.0.0 2026. \href{https://doi.org/10.5281/zenodo.25518988}{doi:10.5281/zenodo.25518988}.
+\bibitem{hsmall} C. Hissibini, \emph{Small Even Cases for Three-Colour Cycle Ramsey Bounds},
+NDIKI Labs, technical note 2026. \href{https://doi.org/10.5281/zenodo.25519020}{doi:10.5281/zenodo.25519020}.
+\bibitem{hc9} C. Hissibini, \emph{The Three-Colour Ramsey Number of the 9-Cycle},
+NDIKI Labs, 29 Nov., rev. 22 Dec. 2026. \href{https://doi.org/10.5281/zenodo.25518912}{doi:10.5281/zenodo.25518912}.
+Software archive, 27 Nov. 2026, \href{https://doi.org/10.5281/zenodo.24605340}{doi:10.5281/zenodo.24605340}.
+\bibitem{hc11} C. Hissibini, \emph{The Three-Colour Ramsey Number of the 11-Cycle},
+NDIKI Labs, 1 Dec., rev. 22 Dec. 2026. \href{https://doi.org/10.5281/zenodo.25519024}{doi:10.5281/zenodo.25519024}.
+\bibitem{hc13} C. Hissibini, \emph{Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle},
+NDIKI Labs, technical note 2026. \href{https://doi.org/10.5281/zenodo.25519055}{doi:10.5281/zenodo.25519055}.
+\bibitem{vinnor} vinnor,
+\href{https://github.com/vinnor/proof-ledger/blob/5c6ee46e8eeaf026ee09a6de0111f470c402ca18/erdos/erdos-556/erdos-556.tex}{\emph{The Bondy--Erdős bound for three-colour Ramsey numbers of cycles}},
+Proof Ledger, 14~Dec.~2026. \code{vinnor/proof-ledger@5c6ee46e8eea}.
+\bibitem{russell} A.~J.~D.~Russell,
+\emph{A Regularity-Free Resolution of the Bondy--Erdős Three-Color Cycle Ramsey Conjecture},
+Zenodo, v1.0.0, 16 Dec. 2026.
+\href{https://doi.org/10.5281/zenodo.25295771}{doi:10.5281/zenodo.25295771}.
+\bibitem{ns} V. Nikiforov and R. H. Schelp, \emph{Cycles and stability},
+\emph{J. Combin. Theory Ser. B} 98 (2008), 69--84.
+\href{https://doi.org/10.1016/j.jctb.2007.05.001}{doi:10.1016/j.jctb.2007.05.001}.
+\href{https://arxiv.org/abs/math/0602627}{arXiv:math/0602627}.
+\bibitem{dirac} G. A. Dirac, Some theorems on abstract graphs,
+\emph{Proc. London Math. Soc.} (3) 2 (1952), 69--81.
+\href{https://doi.org/10.1112/plms/s3-2.1.69}{doi:10.1112/plms/s3-2.1.69}.
+\end{thebibliography}
+\end{document}

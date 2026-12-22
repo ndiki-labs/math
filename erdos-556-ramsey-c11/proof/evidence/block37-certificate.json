@@ -1,0 +1,738 @@
+{
+  "bipartite_transition_profiles": [
+    {
+      "attachment_cap_without_direct_extension": 75,
+      "block_edge_cap_without_extension": 256,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 60,
+      "complement_inside_block_order": 15,
+      "defect_cap": 7,
+      "edge_floor": 114,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 10,
+      "minimum_degree_for_paths": 3,
+      "minimum_degree_from_defect_alone": 4,
+      "order": 22,
+      "parts": [
+        11,
+        11
+      ],
+      "uncoupled_block_edge_cap": 256,
+      "vertices_needed_for_direct_extension": 7
+    },
+    {
+      "attachment_cap_without_direct_extension": 81,
+      "block_edge_cap_without_extension": 261,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 60,
+      "complement_inside_block_order": 15,
+      "defect_cap": 6,
+      "edge_floor": 114,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 4,
+      "minimum_degree_from_defect_alone": 4,
+      "order": 22,
+      "parts": [
+        12,
+        10
+      ],
+      "uncoupled_block_edge_cap": 261,
+      "vertices_needed_for_direct_extension": 7
+    },
+    {
+      "attachment_cap_without_direct_extension": 87,
+      "block_edge_cap_without_extension": 263,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 60,
+      "complement_inside_block_order": 15,
+      "defect_cap": 3,
+      "edge_floor": 114,
+      "equality": {
+        "complete_kernel_order": 22,
+        "edges_within_exterior_at_equality": 60,
+        "enlarged_complete_parts": [
+          13,
+          15
+        ],
+        "enlarged_complete_paths": [
+          {
+            "parts": [
+              13,
+              15
+            ],
+            "paths_per_pair": {
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 1
+            }
+          },
+          {
+            "parts": [
+              15,
+              13
+            ],
+            "paths_per_pair": {
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 1
+            }
+          }
+        ],
+        "final_extension_order": 29,
+        "multiple_to_single_edges_floor": 24,
+        "saturated_attachments_per_multiple_vertex": 13,
+        "single_attachment_vertices": 9
+      },
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 3,
+      "minimum_degree_from_defect_alone": 6,
+      "order": 22,
+      "parts": [
+        13,
+        9
+      ],
+      "uncoupled_block_edge_cap": 264,
+      "vertices_needed_for_direct_extension": 7
+    },
+    {
+      "attachment_cap_without_direct_extension": 69,
+      "block_edge_cap_without_extension": 256,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 55,
+      "complement_inside_block_order": 14,
+      "defect_cap": 10,
+      "delete_if_degree_at_most": 3,
+      "edge_floor": 122,
+      "edge_floor_after_deletion": 119,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_paths": 4,
+      "order": 23,
+      "parts": [
+        12,
+        11
+      ],
+      "uncoupled_block_edge_cap": 256,
+      "vertices_needed_for_direct_extension": 6
+    },
+    {
+      "attachment_cap_without_direct_extension": 74,
+      "block_edge_cap_without_extension": 259,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 55,
+      "complement_inside_block_order": 14,
+      "defect_cap": 8,
+      "delete_if_degree_at_most": 3,
+      "edge_floor": 122,
+      "edge_floor_after_deletion": 119,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 4,
+      "order": 23,
+      "parts": [
+        13,
+        10
+      ],
+      "uncoupled_block_edge_cap": 259,
+      "vertices_needed_for_direct_extension": 6
+    },
+    {
+      "attachment_cap_without_direct_extension": 79,
+      "block_edge_cap_without_extension": 260,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 55,
+      "complement_inside_block_order": 14,
+      "defect_cap": 4,
+      "delete_if_degree_at_most": 2,
+      "edge_floor": 122,
+      "edge_floor_after_deletion": 120,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 3,
+      "order": 23,
+      "parts": [
+        14,
+        9
+      ],
+      "uncoupled_block_edge_cap": 260,
+      "vertices_needed_for_direct_extension": 6
+    },
+    {
+      "attachment_cap_without_direct_extension": 57,
+      "block_edge_cap_without_extension": 252,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 51,
+      "complement_inside_block_order": 13,
+      "defect_cap": 14,
+      "delete_if_degree_at_most": 4,
+      "edge_floor": 130,
+      "edge_floor_after_deletion": 126,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_paths": 5,
+      "order": 24,
+      "parts": [
+        12,
+        12
+      ],
+      "uncoupled_block_edge_cap": 252,
+      "vertices_needed_for_direct_extension": 5
+    },
+    {
+      "attachment_cap_without_direct_extension": 61,
+      "block_edge_cap_without_extension": 255,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 51,
+      "complement_inside_block_order": 13,
+      "defect_cap": 13,
+      "delete_if_degree_at_most": 4,
+      "edge_floor": 130,
+      "edge_floor_after_deletion": 126,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 5,
+      "order": 24,
+      "parts": [
+        13,
+        11
+      ],
+      "uncoupled_block_edge_cap": 255,
+      "vertices_needed_for_direct_extension": 5
+    },
+    {
+      "attachment_cap_without_direct_extension": 65,
+      "block_edge_cap_without_extension": 256,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 51,
+      "complement_inside_block_order": 13,
+      "defect_cap": 10,
+      "delete_if_degree_at_most": 4,
+      "edge_floor": 130,
+      "edge_floor_after_deletion": 126,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 5,
+      "order": 24,
+      "parts": [
+        14,
+        10
+      ],
+      "uncoupled_block_edge_cap": 256,
+      "vertices_needed_for_direct_extension": 5
+    },
+    {
+      "attachment_cap_without_direct_extension": 69,
+      "block_edge_cap_without_extension": 255,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 51,
+      "complement_inside_block_order": 13,
+      "defect_cap": 5,
+      "delete_if_degree_at_most": 2,
+      "edge_floor": 130,
+      "edge_floor_after_deletion": 128,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 3,
+      "order": 24,
+      "parts": [
+        15,
+        9
+      ],
+      "uncoupled_block_edge_cap": 255,
+      "vertices_needed_for_direct_extension": 5
+    },
+    {
+      "attachment_cap_without_direct_extension": 48,
+      "block_edge_cap_without_extension": 252,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 48,
+      "complement_inside_block_order": 12,
+      "defect_cap": 18,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 138,
+      "edge_floor_after_deletion": 133,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 6,
+      "order": 25,
+      "parts": [
+        13,
+        12
+      ],
+      "uncoupled_block_edge_cap": 252,
+      "vertices_needed_for_direct_extension": 4
+    },
+    {
+      "attachment_cap_without_direct_extension": 51,
+      "block_edge_cap_without_extension": 253,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 48,
+      "complement_inside_block_order": 12,
+      "defect_cap": 16,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 138,
+      "edge_floor_after_deletion": 133,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 6,
+      "order": 25,
+      "parts": [
+        14,
+        11
+      ],
+      "uncoupled_block_edge_cap": 253,
+      "vertices_needed_for_direct_extension": 4
+    },
+    {
+      "attachment_cap_without_direct_extension": 54,
+      "block_edge_cap_without_extension": 252,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 48,
+      "complement_inside_block_order": 12,
+      "defect_cap": 12,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 138,
+      "edge_floor_after_deletion": 133,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 6,
+      "minimum_degree_for_paths": 6,
+      "order": 25,
+      "parts": [
+        15,
+        10
+      ],
+      "uncoupled_block_edge_cap": 252,
+      "vertices_needed_for_direct_extension": 4
+    },
+    {
+      "attachment_cap_without_direct_extension": 57,
+      "block_edge_cap_without_extension": 249,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 48,
+      "complement_inside_block_order": 12,
+      "defect_cap": 6,
+      "delete_if_degree_at_most": 3,
+      "edge_floor": 138,
+      "edge_floor_after_deletion": 135,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 4,
+      "order": 25,
+      "parts": [
+        16,
+        9
+      ],
+      "uncoupled_block_edge_cap": 249,
+      "vertices_needed_for_direct_extension": 4
+    },
+    {
+      "attachment_cap_without_direct_extension": 35,
+      "block_edge_cap_without_extension": 250,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 46,
+      "complement_inside_block_order": 11,
+      "defect_cap": 22,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 147,
+      "edge_floor_after_deletion": 142,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_paths": 6,
+      "order": 26,
+      "parts": [
+        13,
+        13
+      ],
+      "uncoupled_block_edge_cap": 250,
+      "vertices_needed_for_direct_extension": 3
+    },
+    {
+      "attachment_cap_without_direct_extension": 37,
+      "block_edge_cap_without_extension": 251,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 46,
+      "complement_inside_block_order": 11,
+      "defect_cap": 21,
+      "delete_if_degree_at_most": 6,
+      "edge_floor": 147,
+      "edge_floor_after_deletion": 141,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 7,
+      "order": 26,
+      "parts": [
+        14,
+        12
+      ],
+      "uncoupled_block_edge_cap": 251,
+      "vertices_needed_for_direct_extension": 3
+    },
+    {
+      "attachment_cap_without_direct_extension": 39,
+      "block_edge_cap_without_extension": 250,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 46,
+      "complement_inside_block_order": 11,
+      "defect_cap": 18,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 147,
+      "edge_floor_after_deletion": 142,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 6,
+      "order": 26,
+      "parts": [
+        15,
+        11
+      ],
+      "uncoupled_block_edge_cap": 250,
+      "vertices_needed_for_direct_extension": 3
+    },
+    {
+      "attachment_cap_without_direct_extension": 41,
+      "block_edge_cap_without_extension": 247,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 46,
+      "complement_inside_block_order": 11,
+      "defect_cap": 13,
+      "delete_if_degree_at_most": 5,
+      "edge_floor": 147,
+      "edge_floor_after_deletion": 142,
+      "good_vertex_missing_neighbour_limit": 2,
+      "good_vertices_per_side_floor": 6,
+      "minimum_degree_for_paths": 6,
+      "order": 26,
+      "parts": [
+        16,
+        10
+      ],
+      "uncoupled_block_edge_cap": 247,
+      "vertices_needed_for_direct_extension": 3
+    },
+    {
+      "attachment_cap_without_direct_extension": 23,
+      "block_edge_cap_without_extension": 250,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 45,
+      "complement_inside_block_order": 10,
+      "defect_cap": 26,
+      "delete_if_degree_at_most": 6,
+      "edge_floor": 156,
+      "edge_floor_after_deletion": 150,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 7,
+      "order": 27,
+      "parts": [
+        14,
+        13
+      ],
+      "uncoupled_block_edge_cap": 250,
+      "vertices_needed_for_direct_extension": 2
+    },
+    {
+      "attachment_cap_without_direct_extension": 24,
+      "block_edge_cap_without_extension": 249,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 45,
+      "complement_inside_block_order": 10,
+      "defect_cap": 24,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 156,
+      "edge_floor_after_deletion": 149,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 6,
+      "minimum_degree_for_paths": 8,
+      "order": 27,
+      "parts": [
+        15,
+        12
+      ],
+      "uncoupled_block_edge_cap": 249,
+      "vertices_needed_for_direct_extension": 2
+    },
+    {
+      "attachment_cap_without_direct_extension": 25,
+      "block_edge_cap_without_extension": 246,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 45,
+      "complement_inside_block_order": 10,
+      "defect_cap": 20,
+      "delete_if_degree_at_most": 6,
+      "edge_floor": 156,
+      "edge_floor_after_deletion": 150,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 6,
+      "minimum_degree_for_paths": 7,
+      "order": 27,
+      "parts": [
+        16,
+        11
+      ],
+      "uncoupled_block_edge_cap": 246,
+      "vertices_needed_for_direct_extension": 2
+    },
+    {
+      "attachment_cap_without_direct_extension": 9,
+      "block_edge_cap_without_extension": 241,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 36,
+      "complement_inside_block_order": 9,
+      "defect_cap": 31,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 165,
+      "edge_floor_after_deletion": 158,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 8,
+      "order": 28,
+      "parts": [
+        14,
+        14
+      ],
+      "uncoupled_block_edge_cap": 241,
+      "vertices_needed_for_direct_extension": 1
+    },
+    {
+      "attachment_cap_without_direct_extension": 9,
+      "block_edge_cap_without_extension": 240,
+      "common_neighbours_after_excluding_two_floor": 3,
+      "complement_inside_block_edge_cap": 36,
+      "complement_inside_block_order": 9,
+      "defect_cap": 30,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 165,
+      "edge_floor_after_deletion": 158,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 8,
+      "order": 28,
+      "parts": [
+        15,
+        13
+      ],
+      "uncoupled_block_edge_cap": 240,
+      "vertices_needed_for_direct_extension": 1
+    },
+    {
+      "attachment_cap_without_direct_extension": 9,
+      "block_edge_cap_without_extension": 237,
+      "common_neighbours_after_excluding_two_floor": 4,
+      "complement_inside_block_edge_cap": 36,
+      "complement_inside_block_order": 9,
+      "defect_cap": 27,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 165,
+      "edge_floor_after_deletion": 158,
+      "good_vertex_missing_neighbour_limit": 3,
+      "good_vertices_per_side_floor": 6,
+      "minimum_degree_for_paths": 8,
+      "order": 28,
+      "parts": [
+        16,
+        12
+      ],
+      "uncoupled_block_edge_cap": 237,
+      "vertices_needed_for_direct_extension": 1
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 4,
+      "defect_cap": 35,
+      "delete_if_degree_at_most": 8,
+      "edge_floor": 175,
+      "edge_floor_after_deletion": 167,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 9,
+      "order": 29,
+      "parts": [
+        15,
+        14
+      ]
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 3,
+      "defect_cap": 33,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 175,
+      "edge_floor_after_deletion": 168,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 8,
+      "order": 29,
+      "parts": [
+        16,
+        13
+      ]
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 3,
+      "defect_cap": 40,
+      "delete_if_degree_at_most": 7,
+      "edge_floor": 185,
+      "edge_floor_after_deletion": 178,
+      "good_vertex_missing_neighbour_limit": 5,
+      "good_vertices_per_side_floor": 9,
+      "minimum_degree_for_paths": 8,
+      "order": 30,
+      "parts": [
+        15,
+        15
+      ]
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 4,
+      "defect_cap": 39,
+      "delete_if_degree_at_most": 8,
+      "edge_floor": 185,
+      "edge_floor_after_deletion": 177,
+      "good_vertex_missing_neighbour_limit": 4,
+      "good_vertices_per_side_floor": 7,
+      "minimum_degree_for_paths": 9,
+      "order": 30,
+      "parts": [
+        16,
+        14
+      ]
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 3,
+      "defect_cap": 45,
+      "delete_if_degree_at_most": 8,
+      "edge_floor": 195,
+      "edge_floor_after_deletion": 187,
+      "good_vertex_missing_neighbour_limit": 5,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 9,
+      "order": 31,
+      "parts": [
+        16,
+        15
+      ]
+    },
+    {
+      "common_neighbours_after_excluding_two_floor": 4,
+      "defect_cap": 50,
+      "delete_if_degree_at_most": 9,
+      "edge_floor": 206,
+      "edge_floor_after_deletion": 197,
+      "good_vertex_missing_neighbour_limit": 5,
+      "good_vertices_per_side_floor": 8,
+      "minimum_degree_for_paths": 10,
+      "order": 32,
+      "parts": [
+        16,
+        16
+      ]
+    }
+  ],
+  "block_edge_caps_when_extension_fails": {
+    "22": 263,
+    "23": 260,
+    "24": 256,
+    "25": 253,
+    "26": 251,
+    "27": 250,
+    "28": 241
+  },
+  "core_extension_routes": {
+    "new_new_opposite_sides": [
+      5,
+      7
+    ],
+    "new_new_same_side": [
+      4,
+      6
+    ],
+    "old_new_opposite_sides": [
+      6,
+      8
+    ],
+    "old_new_same_side": [
+      5,
+      7
+    ]
+  },
+  "excluded_largest_block_order": 37,
+  "peeling": [
+    [
+      37,
+      264
+    ],
+    [
+      36,
+      252
+    ],
+    [
+      35,
+      240
+    ],
+    [
+      34,
+      228
+    ],
+    [
+      33,
+      217
+    ],
+    [
+      32,
+      206
+    ],
+    [
+      31,
+      195
+    ],
+    [
+      30,
+      185
+    ],
+    [
+      29,
+      175
+    ],
+    [
+      28,
+      165
+    ],
+    [
+      27,
+      156
+    ],
+    [
+      26,
+      147
+    ],
+    [
+      25,
+      138
+    ],
+    [
+      24,
+      130
+    ],
+    [
+      23,
+      122
+    ],
+    [
+      22,
+      114
+    ]
+  ],
+  "remaining_largest_block_orders": [
+    38,
+    39,
+    40,
+    41
+  ],
+  "schema_version": "episteme.research.erdos-556-c11-block37.v1"
+}

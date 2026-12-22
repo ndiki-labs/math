@@ -1,0 +1,13 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "«ramsey-c9»",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../../erdos-556-ramsey-c9/lean",
+   "configFile": "lakefile.toml"}],
+ "name": "«ramsey-c11»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

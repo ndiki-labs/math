@@ -1,0 +1,46 @@
+module
+import all Erdos556External.ActualBipartiteLayers
+
+/-! Private #556, Christian Hissibini.
+r85 IMPAIRS-REDUCTION-COUCHES.md, "Duree du transport" and three
+phase budgets, m>=1499. Their sum actually leaves the stronger room
+needed by LayerBlueAnchor.one_touched_anchor: lengths2m-4 and2m-3.
+The actual stopping index being within those budgets REMAINS A PREMISE.
+This proves real retained paths on the recruited stages, not just a
+ceiling arithmetic check. No statement about the coupled finite ramps.
+-/
+namespace Erdos556External.TailLayerLengths
+open Erdos556 BipartiteLayerTransport ActualBipartiteLayers
+set_option autoImplicit false
+
+def sourceSteps (m : Nat) : Nat := (m+2)/3+(m+99)/100+(3*m+4)/5
+
+private theorem stronger_room {m j : Nat} (tail : 1499 ≤ m) (budget : j ≤ sourceSteps m) :
+    6+2*j ≤ 2*m-4 := by
+  unfold sourceSteps at budget
+  omega
+
+/-- The two actual path lengths required at the J-cleaning interface
+survive all stages within the source's three-phase tail budget. -/
+theorem retained_J_paths_after_tail_steps {N m j : Nat} (tail : 1499 ≤ m)
+    (initial : Bool → List (Fin N))
+    (colour : EdgeColouring N) (symmetric : ∀ x y,colour x y=colour y x) (blue : Fin 3)
+    (initialPaths : ExactPaths (fun x y => colour x y=blue) initial 6 (2*m-1))
+    (initialDistinct : ∀ i,(initial i).Nodup)
+    (initialApart : ∀ i,∀ x ∈ initial i,∀ y ∈ initial (!i),x ≠ y)
+    (initialIndependent : ∀ i,∀ x ∈ initial i,∀ y ∈ initial i,x ≠ y → colour x y ≠ blue)
+    (cycleFree : ¬ MonochromaticCycle (2*m+1) colour)
+    (stoppingIndexBudget : j ≤ sourceSteps m) :
+    6+2*j ≤ 2*m-4 ∧ ExactPaths (fun x y => colour x y=blue)
+      (stage initial colour blue j) (2*m-4) (2*m-3) := by
+  have room := stronger_room tail stoppingIndexBudget
+  obtain ⟨_,_,_,paths⟩ := clean_actual_layers (by omega) initial colour symmetric blue
+    initialPaths initialDistinct initialApart initialIndependent (by omega) cycleFree j (by omega)
+  refine ⟨room,?_⟩
+  intro i k x hx y hy different length lower upper wantedParity
+  exact paths i k x hx y hy different length (by omega) (by omega) wantedParity
+
+#check retained_J_paths_after_tail_steps
+#print axioms retained_J_paths_after_tail_steps
+
+end Erdos556External.TailLayerLengths

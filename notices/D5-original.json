@@ -1,0 +1,96 @@
+{
+  "repository": "https://github.com/the-omega-institute/trureturing",
+  "commit": "d89d310fc52b31f6be3359832a1ecf46c7c14159",
+  "modules": {
+    "D5.S3.Combinatorics.Graph.Walks.HamiltonConnected": {
+      "file": "D5/S3/Combinatorics/Graph/Walks/HamiltonConnected.lean",
+      "sha256": "d790e1cc9d3939a08fbf9e265e2198c10b768e97b227aaaa6302a3ca5fd0c2a9",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Walks/HamiltonConnected.lean",
+      "imports": [
+        "D5.S3.Combinatorics.Graph.Walks.ConnectivityFan",
+        "D5.S3.Combinatorics.Graph.Walks.OrderedTwoCutSlicing",
+        "Mathlib.Combinatorics.SimpleGraph.Hamiltonian"
+      ],
+      "included_source_sha256": "d790e1cc9d3939a08fbf9e265e2198c10b768e97b227aaaa6302a3ca5fd0c2a9",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Walks.ConnectivityFan": {
+      "file": "D5/S3/Combinatorics/Graph/Walks/ConnectivityFan.lean",
+      "sha256": "b234b4bef5d83e5dcedabd3879a85276c6476a76858d696e6bea9010e00129d4",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Walks/ConnectivityFan.lean",
+      "imports": [
+        "D5.S3.Combinatorics.Graph.Walks.MengerCertificates",
+        "Mathlib.Combinatorics.SimpleGraph.Finite",
+        "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+        "D5.S3.Combinatorics.Graph.Brooks.ColoringExtension",
+        "Mathlib.Combinatorics.SimpleGraph.Acyclic"
+      ],
+      "included_source_sha256": "b234b4bef5d83e5dcedabd3879a85276c6476a76858d696e6bea9010e00129d4",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Walks.MengerCertificates": {
+      "file": "D5/S3/Combinatorics/Graph/Walks/MengerCertificates.lean",
+      "sha256": "90321c13116ac0678ec57ea29ba274b1f75e5d0a2e686eae3cc3e991d39c0951",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Walks/MengerCertificates.lean",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Paths",
+        "Mathlib.Data.Set.Card",
+        "Mathlib.Data.Fintype.Pigeonhole",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Tactic.Choose",
+        "Mathlib.Tactic.Push"
+      ],
+      "included_source_sha256": "90321c13116ac0678ec57ea29ba274b1f75e5d0a2e686eae3cc3e991d39c0951",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Brooks.ColoringExtension": {
+      "file": "D5/S3/Combinatorics/Graph/Brooks/ColoringExtension.lean",
+      "sha256": "fc9d6d02ae57105049e0b753ca0bcd7500bcdec301c0dcd9fd14520f22dbb6a8",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Brooks/ColoringExtension.lean",
+      "imports": [
+        "D5.S3.Combinatorics.Graph.Brooks.Coloring",
+        "Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions",
+        "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+        "Mathlib.Combinatorics.SimpleGraph.Operations"
+      ],
+      "included_source_sha256": "fc9d6d02ae57105049e0b753ca0bcd7500bcdec301c0dcd9fd14520f22dbb6a8",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Brooks.Coloring": {
+      "file": "D5/S3/Combinatorics/Graph/Brooks/Coloring.lean",
+      "sha256": "b562b9b98723a009349774cc9aa32882df4428a23fa406573ee1feb0e23a3145",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Brooks/Coloring.lean",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Combinatorics.SimpleGraph.Metric",
+        "Mathlib.Tactic.GCongr",
+        "Mathlib.Tactic.Ring"
+      ],
+      "included_source_sha256": "b562b9b98723a009349774cc9aa32882df4428a23fa406573ee1feb0e23a3145",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Walks.OrderedTwoCutSlicing": {
+      "file": "D5/S3/Combinatorics/Graph/Walks/OrderedTwoCutSlicing.lean",
+      "sha256": "ea37674b7e32f5c4de3a7cd9bc002ce6fda9ff6429891827b389bb4bd65f0ced",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Walks/OrderedTwoCutSlicing.lean",
+      "imports": [
+        "D5.S3.Combinatorics.Graph.Walks.EdgeSlicing",
+        "Mathlib.Data.List.TakeDrop"
+      ],
+      "included_source_sha256": "ea37674b7e32f5c4de3a7cd9bc002ce6fda9ff6429891827b389bb4bd65f0ced",
+      "changed_in_port": false
+    },
+    "D5.S3.Combinatorics.Graph.Walks.EdgeSlicing": {
+      "file": "D5/S3/Combinatorics/Graph/Walks/EdgeSlicing.lean",
+      "sha256": "55acae141a4e20d3dc5ad0288a4df69169a18d166de8062d7f683dfd7d177f2c",
+      "url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5/S3/Combinatorics/Graph/Walks/EdgeSlicing.lean",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+        "Mathlib.Combinatorics.SimpleGraph.Connectivity.Subgraph"
+      ],
+      "included_source_sha256": "55acae141a4e20d3dc5ad0288a4df69169a18d166de8062d7f683dfd7d177f2c",
+      "changed_in_port": false
+    }
+  }
+}

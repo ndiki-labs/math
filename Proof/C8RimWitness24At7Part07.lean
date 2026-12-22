@@ -1,0 +1,136 @@
+module
+import all C8CertifiedRimRecords
+
+/-! Christian Hissibini, private. The kernel checks these shared rim witnesses once. -/
+namespace Erdos556External.C8CertifiedRimRecords
+
+set_option autoImplicit false
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+
+def w24at7_1320 : Witness 24 := ⟨⟨4,20,(0,5),1,false,false⟩,by decide +kernel⟩
+def w24at7_1321 : Witness 24 := ⟨⟨4,8,(1,10),3,true,false⟩,by decide +kernel⟩
+def w24at7_1322 : Witness 24 := ⟨⟨4,8,(2,11),2,true,false⟩,by decide +kernel⟩
+def w24at7_1323 : Witness 24 := ⟨⟨4,8,(8,23),5,true,false⟩,by decide +kernel⟩
+def w24at7_1324 : Witness 24 := ⟨⟨8,11,(3,11),5,true,false⟩,by decide +kernel⟩
+def w24at7_1325 : Witness 24 := ⟨⟨0,11,(1,7),1,false,true⟩,by decide +kernel⟩
+def w24at7_1326 : Witness 24 := ⟨⟨4,16,(5,20),1,false,false⟩,by decide +kernel⟩
+def w24at7_1327 : Witness 24 := ⟨⟨8,21,(5,23),3,true,false⟩,by decide +kernel⟩
+def w24at7_1328 : Witness 24 := ⟨⟨8,21,(4,22),4,true,false⟩,by decide +kernel⟩
+def w24at7_1329 : Witness 24 := ⟨⟨11,21,(6,21),5,true,false⟩,by decide +kernel⟩
+def w24at7_1330 : Witness 24 := ⟨⟨11,21,(7,22),4,true,false⟩,by decide +kernel⟩
+def w24at7_1331 : Witness 24 := ⟨⟨8,21,(4,20),4,true,true⟩,by decide +kernel⟩
+def w24at7_1332 : Witness 24 := ⟨⟨8,21,(0,6),2,true,false⟩,by decide +kernel⟩
+def w24at7_1333 : Witness 24 := ⟨⟨8,19,(3,19),5,true,false⟩,by decide +kernel⟩
+def w24at7_1334 : Witness 24 := ⟨⟨0,4,(5,20),4,true,false⟩,by decide +kernel⟩
+def w24at7_1335 : Witness 24 := ⟨⟨0,4,(7,22),2,true,false⟩,by decide +kernel⟩
+def w24at7_1336 : Witness 24 := ⟨⟨4,8,(0,9),4,true,false⟩,by decide +kernel⟩
+def w24at7_1337 : Witness 24 := ⟨⟨8,13,(7,9),1,true,true⟩,by decide +kernel⟩
+def w24at7_1338 : Witness 24 := ⟨⟨4,15,(8,14),4,false,true⟩,by decide +kernel⟩
+def w24at7_1339 : Witness 24 := ⟨⟨8,13,(4,12),4,true,true⟩,by decide +kernel⟩
+def w24at7_1340 : Witness 24 := ⟨⟨0,5,(9,23),1,true,false⟩,by decide +kernel⟩
+def w24at7_1341 : Witness 24 := ⟨⟨0,9,(1,5),1,false,true⟩,by decide +kernel⟩
+def w24at7_1342 : Witness 24 := ⟨⟨0,5,(8,22),2,true,false⟩,by decide +kernel⟩
+def w24at7_1343 : Witness 24 := ⟨⟨0,9,(0,4),0,false,true⟩,by decide +kernel⟩
+def w24at7_1344 : Witness 24 := ⟨⟨0,9,(7,21),3,true,true⟩,by decide +kernel⟩
+def w24at7_1345 : Witness 24 := ⟨⟨0,5,(0,10),0,false,false⟩,by decide +kernel⟩
+def w24at7_1346 : Witness 24 := ⟨⟨9,14,(7,11),2,true,true⟩,by decide +kernel⟩
+def w24at7_1347 : Witness 24 := ⟨⟨9,14,(4,14),5,true,false⟩,by decide +kernel⟩
+def w24at7_1348 : Witness 24 := ⟨⟨9,20,(5,21),4,true,false⟩,by decide +kernel⟩
+def w24at7_1349 : Witness 24 := ⟨⟨9,20,(4,20),5,true,false⟩,by decide +kernel⟩
+def w24at7_1350 : Witness 24 := ⟨⟨9,20,(6,18),3,true,true⟩,by decide +kernel⟩
+def w24at7_1351 : Witness 24 := ⟨⟨10,14,(8,11),2,true,true⟩,by decide +kernel⟩
+def w24at7_1352 : Witness 24 := ⟨⟨10,14,(5,14),5,true,false⟩,by decide +kernel⟩
+def w24at7_1353 : Witness 24 := ⟨⟨7,10,(7,15),0,false,false⟩,by decide +kernel⟩
+def w24at7_1354 : Witness 24 := ⟨⟨7,10,(4,8),3,true,true⟩,by decide +kernel⟩
+def w24at7_1355 : Witness 24 := ⟨⟨7,10,(9,13),2,false,false⟩,by decide +kernel⟩
+def w24at7_1356 : Witness 24 := ⟨⟨10,19,(10,14),0,false,true⟩,by decide +kernel⟩
+def w24at7_1357 : Witness 24 := ⟨⟨10,19,(13,17),3,false,true⟩,by decide +kernel⟩
+def w24at7_1358 : Witness 24 := ⟨⟨10,19,(7,17),3,true,true⟩,by decide +kernel⟩
+def w24at7_1359 : Witness 24 := ⟨⟨14,19,(10,20),4,true,false⟩,by decide +kernel⟩
+def w24at7_1360 : Witness 24 := ⟨⟨0,15,(11,23),1,true,true⟩,by decide +kernel⟩
+def w24at7_1361 : Witness 24 := ⟨⟨7,15,(11,14),4,false,true⟩,by decide +kernel⟩
+def w24at7_1362 : Witness 24 := ⟨⟨5,15,(8,17),3,false,false⟩,by decide +kernel⟩
+def w24at7_1363 : Witness 24 := ⟨⟨5,15,(10,15),5,false,false⟩,by decide +kernel⟩
+def w24at7_1364 : Witness 24 := ⟨⟨12,15,(8,16),4,true,false⟩,by decide +kernel⟩
+def w24at7_1365 : Witness 24 := ⟨⟨12,19,(11,15),1,true,true⟩,by decide +kernel⟩
+def w24at7_1366 : Witness 24 := ⟨⟨5,10,(8,12),3,false,false⟩,by decide +kernel⟩
+def w24at7_1367 : Witness 24 := ⟨⟨7,12,(5,15),2,true,false⟩,by decide +kernel⟩
+def w24at7_1368 : Witness 24 := ⟨⟨12,19,(8,18),4,true,true⟩,by decide +kernel⟩
+def w24at7_1369 : Witness 24 := ⟨⟨10,19,(12,16),2,false,true⟩,by decide +kernel⟩
+def w24at7_1370 : Witness 24 := ⟨⟨12,17,(9,19),3,true,false⟩,by decide +kernel⟩
+def w24at7_1371 : Witness 24 := ⟨⟨12,17,(12,22),0,false,false⟩,by decide +kernel⟩
+def w24at7_1372 : Witness 24 := ⟨⟨7,22,(3,7),0,false,false⟩,by decide +kernel⟩
+def w24at7_1373 : Witness 24 := ⟨⟨7,22,(0,4),3,true,false⟩,by decide +kernel⟩
+def w24at7_1374 : Witness 24 := ⟨⟨0,5,(7,21),3,true,false⟩,by decide +kernel⟩
+def w24at7_1375 : Witness 24 := ⟨⟨7,22,(0,10),3,false,false⟩,by decide +kernel⟩
+def w24at7_1376 : Witness 24 := ⟨⟨7,22,(3,23),4,true,false⟩,by decide +kernel⟩
+def w24at7_1377 : Witness 24 := ⟨⟨17,22,(0,20),3,false,false⟩,by decide +kernel⟩
+def w24at7_1378 : Witness 24 := ⟨⟨17,22,(3,17),0,false,false⟩,by decide +kernel⟩
+def w24at7_1379 : Witness 24 := ⟨⟨10,19,(9,23),1,true,false⟩,by decide +kernel⟩
+def w24at7_1380 : Witness 24 := ⟨⟨10,19,(5,19),5,true,false⟩,by decide +kernel⟩
+def w24at7_1381 : Witness 24 := ⟨⟨10,19,(8,22),2,true,false⟩,by decide +kernel⟩
+def w24at7_1382 : Witness 24 := ⟨⟨0,17,(20,22),2,true,false⟩,by decide +kernel⟩
+def w24at7_1383 : Witness 24 := ⟨⟨10,19,(7,21),3,true,false⟩,by decide +kernel⟩
+def w24at7_1384 : Witness 24 := ⟨⟨10,19,(0,10),0,false,false⟩,by decide +kernel⟩
+def w24at7_1385 : Witness 24 := ⟨⟨7,20,(10,18),3,false,true⟩,by decide +kernel⟩
+def w24at7_1386 : Witness 24 := ⟨⟨14,17,(11,15),3,true,true⟩,by decide +kernel⟩
+def w24at7_1387 : Witness 24 := ⟨⟨5,14,(8,12),3,false,true⟩,by decide +kernel⟩
+def w24at7_1388 : Witness 24 := ⟨⟨14,22,(15,18),1,false,true⟩,by decide +kernel⟩
+def w24at7_1389 : Witness 24 := ⟨⟨0,14,(12,21),3,true,true⟩,by decide +kernel⟩
+def w24at7_1390 : Witness 24 := ⟨⟨12,22,(17,22),5,false,false⟩,by decide +kernel⟩
+def w24at7_1391 : Witness 24 := ⟨⟨14,22,(18,21),4,false,true⟩,by decide +kernel⟩
+def w24at7_1392 : Witness 24 := ⟨⟨12,22,(0,15),3,false,false⟩,by decide +kernel⟩
+def w24at7_1393 : Witness 24 := ⟨⟨7,15,(10,13),3,false,true⟩,by decide +kernel⟩
+def w24at7_1394 : Witness 24 := ⟨⟨7,15,(6,11),1,true,true⟩,by decide +kernel⟩
+def w24at7_1395 : Witness 24 := ⟨⟨5,19,(7,16),2,false,true⟩,by decide +kernel⟩
+def w24at7_1396 : Witness 24 := ⟨⟨10,21,(2,10),0,false,false⟩,by decide +kernel⟩
+def w24at7_1397 : Witness 24 := ⟨⟨8,21,(1,7),1,true,false⟩,by decide +kernel⟩
+def w24at7_1398 : Witness 24 := ⟨⟨8,22,(7,18),1,true,true⟩,by decide +kernel⟩
+def w24at7_1399 : Witness 24 := ⟨⟨8,19,(10,16),2,false,true⟩,by decide +kernel⟩
+def w24at7_1400 : Witness 24 := ⟨⟨8,17,(10,14),2,false,true⟩,by decide +kernel⟩
+def w24at7_1401 : Witness 24 := ⟨⟨10,15,(13,17),3,false,false⟩,by decide +kernel⟩
+def w24at7_1402 : Witness 24 := ⟨⟨10,15,(7,17),3,true,false⟩,by decide +kernel⟩
+def w24at7_1403 : Witness 24 := ⟨⟨10,15,(10,20),0,false,false⟩,by decide +kernel⟩
+def w24at7_1404 : Witness 24 := ⟨⟨0,8,(10,21),3,true,false⟩,by decide +kernel⟩
+def w24at7_1405 : Witness 24 := ⟨⟨10,20,(13,18),3,false,true⟩,by decide +kernel⟩
+def w24at7_1406 : Witness 24 := ⟨⟨14,19,(18,20),4,false,false⟩,by decide +kernel⟩
+def w24at7_1407 : Witness 24 := ⟨⟨14,19,(15,23),1,false,false⟩,by decide +kernel⟩
+def w24at7_1408 : Witness 24 := ⟨⟨5,14,(6,10),1,false,true⟩,by decide +kernel⟩
+def w24at7_1409 : Witness 24 := ⟨⟨5,21,(9,20),4,false,true⟩,by decide +kernel⟩
+def w24at7_1410 : Witness 24 := ⟨⟨5,21,(6,17),1,false,true⟩,by decide +kernel⟩
+def w24at7_1411 : Witness 24 := ⟨⟨12,15,(13,19),1,false,false⟩,by decide +kernel⟩
+def w24at7_1412 : Witness 24 := ⟨⟨12,20,(10,23),2,true,false⟩,by decide +kernel⟩
+def w24at7_1413 : Witness 24 := ⟨⟨0,12,(9,22),2,true,true⟩,by decide +kernel⟩
+def w24at7_1414 : Witness 24 := ⟨⟨10,22,(1,12),2,false,false⟩,by decide +kernel⟩
+def w24at7_1415 : Witness 24 := ⟨⟨0,10,(4,9),4,false,true⟩,by decide +kernel⟩
+def w24at7_1416 : Witness 24 := ⟨⟨0,10,(1,6),1,false,true⟩,by decide +kernel⟩
+def w24at7_1417 : Witness 24 := ⟨⟨5,10,(5,15),0,false,false⟩,by decide +kernel⟩
+def w24at7_1418 : Witness 24 := ⟨⟨17,22,(15,19),2,true,true⟩,by decide +kernel⟩
+def w24at7_1419 : Witness 24 := ⟨⟨17,22,(12,22),5,true,false⟩,by decide +kernel⟩
+def w24at7_1420 : Witness 24 := ⟨⟨12,20,(14,17),2,false,true⟩,by decide +kernel⟩
+def w24at7_1421 : Witness 24 := ⟨⟨10,20,(13,22),3,false,false⟩,by decide +kernel⟩
+def w24at7_1422 : Witness 24 := ⟨⟨12,20,(15,18),3,false,true⟩,by decide +kernel⟩
+def w24at7_1423 : Witness 24 := ⟨⟨0,10,(12,21),3,true,false⟩,by decide +kernel⟩
+def w24at7_1424 : Witness 24 := ⟨⟨5,13,(6,17),1,false,false⟩,by decide +kernel⟩
+def w24at7_1425 : Witness 24 := ⟨⟨5,15,(7,12),2,false,true⟩,by decide +kernel⟩
+def w24at7_1426 : Witness 24 := ⟨⟨5,10,(9,11),4,false,false⟩,by decide +kernel⟩
+def w24at7_1427 : Witness 24 := ⟨⟨0,21,(1,17),1,false,true⟩,by decide +kernel⟩
+def w24at7_1428 : Witness 24 := ⟨⟨8,21,(2,8),0,false,false⟩,by decide +kernel⟩
+def w24at7_1429 : Witness 24 := ⟨⟨8,19,(12,18),4,false,true⟩,by decide +kernel⟩
+def w24at7_1430 : Witness 24 := ⟨⟨10,13,(9,17),1,true,false⟩,by decide +kernel⟩
+def w24at7_1431 : Witness 24 := ⟨⟨11,20,(10,16),1,true,true⟩,by decide +kernel⟩
+def w24at7_1432 : Witness 24 := ⟨⟨8,11,(6,14),2,true,false⟩,by decide +kernel⟩
+def w24at7_1433 : Witness 24 := ⟨⟨11,15,(13,18),2,false,false⟩,by decide +kernel⟩
+def w24at7_1434 : Witness 24 := ⟨⟨8,15,(11,13),3,false,true⟩,by decide +kernel⟩
+def w24at7_1435 : Witness 24 := ⟨⟨8,11,(8,16),0,false,false⟩,by decide +kernel⟩
+def w24at7_1436 : Witness 24 := ⟨⟨8,15,(12,14),4,false,true⟩,by decide +kernel⟩
+def w24at7_1437 : Witness 24 := ⟨⟨13,20,(10,18),3,true,true⟩,by decide +kernel⟩
+def w24at7_1438 : Witness 24 := ⟨⟨8,11,(7,15),1,true,false⟩,by decide +kernel⟩
+def w24at7_1439 : Witness 24 := ⟨⟨13,20,(13,15),0,false,true⟩,by decide +kernel⟩
+def w24at7_1440 : Witness 24 := ⟨⟨8,13,(9,17),1,false,false⟩,by decide +kernel⟩
+def w24at7_1441 : Witness 24 := ⟨⟨17,20,(12,20),5,true,false⟩,by decide +kernel⟩
+def w24at7_1442 : Witness 24 := ⟨⟨10,21,(13,19),3,false,true⟩,by decide +kernel⟩
+def w24at7_1443 : Witness 24 := ⟨⟨0,10,(13,22),2,true,false⟩,by decide +kernel⟩
+
+end Erdos556External.C8CertifiedRimRecords

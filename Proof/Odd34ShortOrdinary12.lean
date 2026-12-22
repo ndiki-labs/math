@@ -1,0 +1,39 @@
+module
+import all Odd34CloseDetour12
+import all Erdos556External.OddRamp83ExteriorRoutes
+
+/-! Adapted for C125/C127 from Odd64ShortStandard (Christian Hissibini), private. The short standard path at the weakest
+post-seed surplus uses the triangle-free graph and a separation of eight. -/
+namespace Erdos556External.Odd34ShortOrdinary12
+
+open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension EvenDepartureSpan
+open OddRamp83ExteriorRoutes Even47Bicycle
+set_option autoImplicit false
+
+theorem extend {V : Type} [Fintype V] {m p δ : Nat} (G : SimpleGraph V) (short : Odd34CloseDetour12.ShortDetours)
+    (range : 34≤m)
+    (degreeFloor : 42≤δ) (density : Fintype.card V+12≤4*δ)
+   
+    (ambient : 4*m-4≤Fintype.card V) (minimum : ∀ v,δ≤degree G.Adj v)
+    (connected : ∀ D : Set V,D.ncard<p+1 → (G.induce Dᶜ).Connected)
+    (P : Path G.Adj (p+1)) (lower : 10≤p) (upper : p≤16) : Extends P := by
+  classical
+  by_contra absent
+  have estimate : p+6≤4*(δ-(p+2-1)) := by omega
+  rcases EvenExteriorBlock.recruit (threshold := p+2) G minimum
+    (by omega) P estimate absent with ⟨⟨block⟩⟩ | small
+  · have ready : Enough p 8 (p+2-1) := by
+      rw [Enough,ite_eq_left (by decide : 8<14)]
+      unfold shortCapacity
+      omega
+    obtain ⟨i,j,far,near,q,long,Q,apart,enter,leave⟩ :=
+      EvenAdaptiveExteriorRoutes.route_from_block G
+        (fun D few=>connected D (by omega)) P block
+        (by omega) (by omega) (by omega) ready
+    apply absent
+    apply Odd34CloseDetour12.close_detour (span := 8) G short minimum density degreeFloor lower (by omega) long P Q apart (fun r lo hi _ _=>by omega) i j far (by omega) enter leave
+  rcases BicycleLengthBound.path_length_cases G minimum P absent small with all|few <;> omega
+
+#check extend
+#print axioms extend
+end Erdos556External.Odd34ShortOrdinary12

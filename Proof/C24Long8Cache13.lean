@@ -1,0 +1,203 @@
+module
+public meta import Lean.PrivateName
+import all C26Long8Cache7
+import all C26Long8Cache9
+import all C28Long8Cache7
+import all C28Long8Cache9
+import all C24LongNumeric
+import all C28LongCover
+
+namespace Erdos556External.TeamC24Long8
+open C28LongRuleData C24LongTree
+universe u
+set_option maxRecDepth 18000
+set_option maxHeartbeats 5000000
+
+macro "C24Long8Cache13Imported%" moduleName:ident declaration:ident : term =>
+  pure (Lean.mkIdent (Lean.mkPrivateNameCore moduleName.getId.eraseMacroScopes
+    declaration.getId.eraseMacroScopes))
+
+private theorem qRoof : 8≤9 := by decide
+
+private def r554 : Rule 8 := ⟨1,36344967696,6,6636321,1,6,[⟨(1,2),581519485200⟩,⟨(1,5),581524595520⟩,⟨(1,6),580412336400⟩,⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(3,4),581519880720⟩,⟨(3,6),580379906880⟩,⟨(4,5),581524795920⟩,⟨(4,6),580412597520⟩,⟨(5,6),581587710480⟩],[⟨[⟨(1,3),36344967696,1,3⟩,⟨(2,4),36344967696,2,4⟩,⟨(3,5),36344967696,3,5⟩],[⟨(1,3),(2,4),2,9304319080720⟩,⟨(1,3),(3,5),1,580383909184⟩,⟨(2,4),(3,5),2,9304412557840⟩]⟩,⟨[⟨(1,4),36344967696,1,4⟩,⟨(2,5),36344967696,2,5⟩],[⟨(1,4),(2,5),2,9304411425040⟩]⟩]⟩
+private theorem ready554 : r554.valid (C28ChordBounds.chord 1329238137067089541494669843538116626)=true :=
+  C28LongCover.complete r554 (C28ChordBounds.chord 1329238137067089541494669843538116626) (by decide +kernel) (C28LongCover.check_sound r554 (by decide +kernel))
+theorem value554 : Target.{u} 8 21 4 1329238137067089541494669843538116626 1329258419940924249780061105429414390 :=
+  C24LongNumeric.leaf r554 (by decide) (by decide) (by decide) ready554 (by decide +kernel) (by decide +kernel)
+private abbrev r555 : Rule 8 :=
+  C24Long8Cache13Imported% C26Long8Cache9 Erdos556External.TeamC26Long8.r412
+private theorem ready555 : r555.valid (C28ChordBounds.chord 1329238137067089541503676493037043730)=true :=
+  C24Long8Cache13Imported% C26Long8Cache9 Erdos556External.TeamC26Long8.ready412
+theorem value555 : Target.{u} 8 21 4 1329238137067089541503676493037043730 1329258419940924249789068304683106806 :=
+  C24LongNumeric.leaf r555 (by decide) (by decide) (by decide) ready555 (by decide +kernel) (by decide +kernel)
+private def r556 : Rule 8 := ⟨1,36344967696,6,6636321,1,6,[⟨(1,2),581519485200⟩,⟨(1,4),581518367040⟩,⟨(1,5),581524595520⟩,⟨(1,6),581583385920⟩,⟨(2,3),581519512080⟩,⟨(2,4),581518529040⟩,⟨(2,5),581524665360⟩,⟨(2,6),581584507920⟩,⟨(3,4),581519880720⟩,⟨(3,5),581524726080⟩,⟨(3,6),581585474880⟩,⟨(4,5),581524795920⟩,⟨(4,6),581586727440⟩,⟨(5,6),581587710480⟩],[⟨[⟨(1,3),36344967696,1,3⟩],[]⟩]⟩
+private theorem ready556 : r556.valid (C28ChordBounds.chord 1329238137067089541503676493038092306)=true :=
+  C28LongCover.complete r556 (C28ChordBounds.chord 1329238137067089541503676493038092306) (by decide +kernel) (C28LongCover.check_sound r556 (by decide +kernel))
+theorem value556 : Target.{u} 8 21 4 1329238137067089541503676493038092306 1329258419940924249789068304684155382 :=
+  C24LongNumeric.leaf r556 (by decide) (by decide) (by decide) ready556 (by decide +kernel) (by decide +kernel)
+private abbrev r557 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache9 Erdos556External.TeamC28Long8.r359
+private theorem ready557 : r557.valid (C28ChordBounds.chord 1329238137067089541494669431221256210)=true :=
+  C24Long8Cache13Imported% C28Long8Cache9 Erdos556External.TeamC28Long8.ready359
+theorem value557 : Target.{u} 8 21 4 1329238137067089541494669431221256210 1329258419940924249789068442118390262 :=
+  C24LongNumeric.leaf r557 (by decide) (by decide) (by decide) ready557 (by decide +kernel) (by decide +kernel)
+private def r559 : Rule 8 := ⟨1,36344767296,6,7754802,2,7,[⟨(1,2),581519485200⟩,⟨(1,3),581517284160⟩,⟨(1,5),581524595520⟩,⟨(1,6),581583577920⟩,⟨(1,7),582259909440⟩,⟨(2,3),581519512080⟩,⟨(2,5),581453816640⟩,⟨(2,6),581584504080⟩,⟨(2,7),582273488400⟩,⟨(3,5),581450437440⟩,⟨(3,6),581585621520⟩,⟨(3,7),582289024320⟩,⟨(5,6),581587710480⟩,⟨(5,7),582326756160⟩,⟨(6,7),582342685200⟩],[]⟩
+private theorem ready559 : r559.valid (C28ChordBounds.chord 1329238137067089541494669431225450514)=true :=
+  C28LongCover.complete r559 (C28ChordBounds.chord 1329238137067089541494669431225450514) (by decide +kernel) (C28LongCover.check_sound r559 (by decide +kernel))
+theorem value559 : Target.{u} 8 21 4 1329238137067089541494669431225450514 1329258419940924249789068442123108854 :=
+  C24LongNumeric.leaf r559 (by decide) (by decide) (by decide) ready559 (by decide +kernel) (by decide +kernel)
+private abbrev r560 : Rule 8 :=
+  C24Long8Cache13Imported% C26Long8Cache9 Erdos556External.TeamC26Long8.r415
+private theorem ready560 : r560.valid (C28ChordBounds.chord 1329238137067089541512683692291784722)=true :=
+  C24Long8Cache13Imported% C26Long8Cache9 Erdos556External.TeamC26Long8.ready415
+theorem value560 : Target.{u} 8 21 4 1329238137067089541512683692291784722 1329258419786181744896409756514386422 :=
+  C24LongNumeric.leaf r560 (by decide) (by decide) (by decide) ready560 (by decide +kernel) (by decide +kernel)
+private def r561 : Rule 8 := ⟨1,36344967696,6,8872993,1,8,[⟨(1,2),581519485200⟩,⟨(1,4),581266708800⟩,⟨(1,6),581272937280⟩,⟨(1,7),582255600960⟩,⟨(1,8),588716078400⟩,⟨(2,4),581266870800⟩,⟨(2,6),581233447440⟩,⟨(2,7),582271460160⟩,⟨(2,8),588969894720⟩,⟨(4,6),581273137680⟩,⟨(4,7),582309261840⟩,⟨(4,8),589575893520⟩,⟨(6,7),582342685200⟩,⟨(6,8),590144090640⟩,⟨(7,8),590395748880⟩],[]⟩
+private theorem ready561 : r561.valid (C28ChordBounds.chord 1329238137221832046423356226654175250)=true :=
+  C28LongCover.complete r561 (C28ChordBounds.chord 1329238137221832046423356226654175250) (by decide +kernel) (C28LongCover.check_sound r561 (by decide +kernel))
+theorem value561 : Target.{u} 8 21 4 1329238137221832046423356226654175250 1329258419940924249807082290876776950 :=
+  C24LongNumeric.leaf r561 (by decide) (by decide) (by decide) ready561 (by decide +kernel) (by decide +kernel)
+private def r562 : Rule 8 := ⟨1,36344967696,7,106181136,0,6,[⟨(0,1),581519483280⟩,⟨(0,2),581486056080⟩,⟨(0,4),581516276880⟩,⟨(0,6),580379752080⟩,⟨(1,2),581519485200⟩,⟨(1,3),580383892800⟩,⟨(1,4),580414425360⟩,⟨(1,5),581524595520⟩,⟨(1,6),580412336400⟩,⟨(2,3),581519512080⟩,⟨(2,4),581484234000⟩,⟨(2,5),581486088720⟩,⟨(2,6),581584504080⟩,⟨(3,4),581519880720⟩,⟨(3,6),580379906880⟩,⟨(4,5),581524795920⟩,⟨(4,6),580414686480⟩,⟨(5,6),581587710480⟩],[⟨[⟨(0,3),36344967696,0,3⟩],[]⟩,⟨[⟨(0,5),36342732096,0,2⟩],[]⟩,⟨[⟨(3,5),36344967696,3,5⟩],[]⟩]⟩
+private theorem ready562 : r562.valid (C28ChordBounds.chord 1329238137067089541512684242047598610)=true :=
+  C28LongCover.complete r562 (C28ChordBounds.chord 1329238137067089541512684242047598610) (by decide +kernel) (C28LongCover.check_sound r562 (by decide +kernel))
+theorem value562 : Target.{u} 8 21 4 1329238137067089541512684242047598610 1329258419940924249807082840632590838 :=
+  C24LongNumeric.leaf r562 (by decide) (by decide) (by decide) ready562 (by decide +kernel) (by decide +kernel)
+private abbrev r563 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.r287
+private theorem ready563 : r563.valid (C28ChordBounds.chord 1329238137067089541494669568660209666)=true :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.ready287
+theorem value563 : Target.{u} 8 21 4 1329238137067089541494669568660209666 1329258419940921888569798485157872066 :=
+  C24LongNumeric.leaf r563 (by decide) (by decide) (by decide) ready563 (by decide +kernel) (by decide +kernel)
+private abbrev r564 : Rule 8 :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.r330
+private theorem ready564 : r564.valid (C28ChordBounds.chord 1329238137067089541494669568660209698)=true :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.ready330
+theorem value564 : Target.{u} 8 21 4 1329238137067089541494669568660209698 1329258419940921888569798485157872098 :=
+  C24LongNumeric.leaf r564 (by decide) (by decide) (by decide) ready564 (by decide +kernel) (by decide +kernel)
+private abbrev r565 : Rule 8 :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.r331
+private theorem ready565 : r565.valid (C28ChordBounds.chord 1329238137067089541494669568660209670)=true :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.ready331
+theorem value565 : Target.{u} 8 21 4 1329238137067089541494669568660209670 1329258419940921888569798485157872102 :=
+  C24LongNumeric.leaf r565 (by decide) (by decide) (by decide) ready565 (by decide +kernel) (by decide +kernel)
+private def r566 : Rule 8 := ⟨1,36344967696,6,5517840,0,5,[⟨(0,1),581519483280⟩,⟨(0,2),581486056080⟩,⟨(0,3),581466145680⟩,⟨(0,4),581516276880⟩,⟨(1,2),581519485200⟩,⟨(1,5),581468182800⟩,⟨(2,3),581519512080⟩,⟨(2,4),581484234000⟩,⟨(2,5),581486088720⟩,⟨(3,4),581519880720⟩,⟨(4,5),581524795920⟩],[⟨[⟨(0,5),36341761296,0,2⟩,⟨(1,3),36344967696,1,3⟩],[⟨(0,5),(1,3),2,9303463511440⟩]⟩,⟨[⟨(1,4),36344967696,1,4⟩,⟨(3,5),36344967696,3,5⟩],[⟨(1,4),(3,5),2,9303497197840⟩]⟩]⟩
+private theorem ready566 : r566.valid (C28ChordBounds.chord 1329238137067089541512683967169691650)=true :=
+  C28LongCover.complete r566 (C28ChordBounds.chord 1329238137067089541512683967169691650) (by decide +kernel) (C28LongCover.check_sound r566 (by decide +kernel))
+theorem value566 : Target.{u} 8 21 4 1329238137067089541512683967169691650 1329258419940921888587812883667354086 :=
+  C24LongNumeric.leaf r566 (by decide) (by decide) (by decide) ready566 (by decide +kernel) (by decide +kernel)
+private def r567 : Rule 8 := ⟨1,36344967696,6,5517840,0,5,[⟨(0,1),581519483280⟩,⟨(0,2),581516407440⟩,⟨(0,3),581519352720⟩,⟨(0,4),581516276880⟩,⟨(0,5),581468165520⟩,⟨(1,2),581519485200⟩,⟨(1,5),581468182800⟩,⟨(2,3),581519512080⟩,⟨(2,5),581524665360⟩,⟨(3,4),581519880720⟩,⟨(3,5),581468509200⟩,⟨(4,5),581524795920⟩],[⟨[⟨(1,3),36344967696,1,3⟩,⟨(2,4),36344967696,2,4⟩],[⟨(1,3),(2,4),2,9304319080720⟩]⟩,⟨[⟨(1,4),36344967696,1,4⟩],[]⟩]⟩
+private theorem ready567 : r567.valid (C28ChordBounds.chord 1329238137067089541494669568661258242)=true :=
+  C28LongCover.complete r567 (C28ChordBounds.chord 1329238137067089541494669568661258242) (by decide +kernel) (C28LongCover.check_sound r567 (by decide +kernel))
+theorem value567 : Target.{u} 8 21 4 1329238137067089541494669568661258242 1329258419940921888587811784156774886 :=
+  C24LongNumeric.leaf r567 (by decide) (by decide) (by decide) ready567 (by decide +kernel) (by decide +kernel)
+private def r568 : Rule 8 := ⟨1,36344967696,6,7614992,0,7,[⟨(0,1),581519483280⟩,⟨(0,2),581516407440⟩,⟨(0,3),581519352720⟩,⟨(0,4),581516276880⟩,⟨(0,7),559219566480⟩,⟨(1,2),581519485200⟩,⟨(1,7),559223830800⟩,⟨(2,3),581519512080⟩,⟨(3,4),581519880720⟩,⟨(3,7),582291382800⟩,⟨(4,7),582306915600⟩],[⟨[⟨(1,3),36344967696,1,3⟩,⟨(2,4),36344967696,2,4⟩],[⟨(1,3),(2,4),2,9304319080720⟩]⟩,⟨[⟨(1,4),36344967696,1,4⟩,⟨(2,7),36341761296,5,7⟩],[⟨(1,4),(2,7),1,582545131792⟩]⟩]⟩
+private theorem ready568 : r568.valid (C28ChordBounds.chord 1329238137067089541494670668172886018)=true :=
+  C28LongCover.complete r568 (C28ChordBounds.chord 1329238137067089541494670668172886018) (by decide +kernel) (C28LongCover.check_sound r568 (by decide +kernel))
+theorem value568 : Target.{u} 8 21 4 1329238137067089541494670668172886018 1329258419940921888587812883668402662 :=
+  C24LongNumeric.leaf r568 (by decide) (by decide) (by decide) ready568 (by decide +kernel) (by decide +kernel)
+private abbrev r569 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.r289
+private theorem ready569 : r569.valid (C28ChordBounds.chord 1329238137067089541494669568660733954)=true :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.ready289
+theorem value569 : Target.{u} 8 21 4 1329238137067089541494669568660733954 1329258419940921888587812746213196262 :=
+  C24LongNumeric.leaf r569 (by decide) (by decide) (by decide) ready569 (by decide +kernel) (by decide +kernel)
+private def r570 : Rule 8 := ⟨1,36344967696,6,7684896,0,7,[⟨(0,2),581519479440⟩,⟨(0,3),581466145680⟩,⟨(0,4),581516276880⟩,⟨(0,5),581466015120⟩,⟨(0,7),555463370640⟩,⟨(2,3),581519512080⟩,⟨(2,4),581519876880⟩,⟨(2,5),581474534160⟩,⟨(2,7),582276694800⟩,⟨(3,4),581519880720⟩,⟨(3,7),582291382800⟩,⟨(4,5),581524795920⟩,⟨(4,7),582309258000⟩],[⟨[⟨(3,5),36344967696,3,5⟩],[]⟩,⟨[⟨(5,7),36344967696,5,7⟩],[]⟩]⟩
+private theorem ready570 : r570.valid (C28ChordBounds.chord 1329238137067089541494669568677511170)=true :=
+  C28LongCover.complete r570 (C28ChordBounds.chord 1329238137067089541494669568677511170) (by decide +kernel) (C28LongCover.check_sound r570 (by decide +kernel))
+theorem value570 : Target.{u} 8 21 4 1329238137067089541494669568677511170 1329258419940921888587812746229973478 :=
+  C24LongNumeric.leaf r570 (by decide) (by decide) (by decide) ready570 (by decide +kernel) (by decide +kernel)
+private def r571 : Rule 8 := ⟨1,36344967696,6,5517840,0,5,[⟨(0,1),581519483280⟩,⟨(0,2),581519479440⟩,⟨(0,3),581466145680⟩,⟨(0,4),581517259920⟩,⟨(0,5),581466015120⟩,⟨(1,2),581519485200⟩,⟨(1,3),581470271760⟩,⟨(1,4),581517396240⟩,⟨(1,5),581468182800⟩,⟨(2,3),581519512080⟩,⟨(2,4),581519876880⟩,⟨(2,5),581474534160⟩,⟨(3,4),581519880720⟩,⟨(4,5),581524795920⟩],[⟨[⟨(3,5),36344967696,3,5⟩],[]⟩]⟩
+private theorem ready571 : r571.valid (C28ChordBounds.chord 1329238137067089541494669706099687426)=true :=
+  C28LongCover.complete r571 (C28ChordBounds.chord 1329238137067089541494669706099687426) (by decide +kernel) (C28LongCover.check_sound r571 (by decide +kernel))
+theorem value571 : Target.{u} 8 21 4 1329238137067089541494669706099687426 1329258419940921888587812883668926950 :=
+  C24LongNumeric.leaf r571 (by decide) (by decide) (by decide) ready571 (by decide +kernel) (by decide +kernel)
+private abbrev r572 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache9 Erdos556External.TeamC28Long8.r361
+private theorem ready572 : r572.valid (C28ChordBounds.chord 1329238137067089541494669568660209682)=true :=
+  C24Long8Cache13Imported% C28Long8Cache9 Erdos556External.TeamC28Long8.ready361
+theorem value572 : Target.{u} 8 21 4 1329238137067089541494669568660209682 1329258419940921888587812883668402678 :=
+  C24LongNumeric.leaf r572 (by decide) (by decide) (by decide) ready572 (by decide +kernel) (by decide +kernel)
+private def r573 : Rule 8 := ⟨1,36344967696,7,124076833,1,7,[⟨(1,2),581519485200⟩,⟨(1,3),581468493120⟩,⟨(1,5),581468182800⟩,⟨(1,7),582258926400⟩,⟨(2,3),581519512080⟩,⟨(2,4),581519876880⟩,⟨(2,5),581474534160⟩,⟨(2,6),581584504080⟩,⟨(2,7),582276694800⟩,⟨(3,4),581519880720⟩,⟨(3,5),581466166080⟩,⟨(3,6),581585474880⟩,⟨(3,7),582291382800⟩,⟨(4,5),581524795920⟩,⟨(4,7),582309258000⟩,⟨(5,6),581587710480⟩,⟨(5,7),582326817600⟩,⟨(6,7),582342685200⟩],[⟨[⟨(1,4),36344967696,1,4⟩],[]⟩,⟨[⟨(1,6),36344767296,4,6⟩],[]⟩,⟨[⟨(4,6),36344967696,4,6⟩],[]⟩]⟩
+private theorem ready573 : r573.valid (C28ChordBounds.chord 1329238137067089541494669568660733970)=true :=
+  C28LongCover.complete r573 (C28ChordBounds.chord 1329238137067089541494669568660733970) (by decide +kernel) (C28LongCover.check_sound r573 (by decide +kernel))
+theorem value573 : Target.{u} 8 21 4 1329238137067089541494669568660733970 1329258419940921888587812883668926966 :=
+  C24LongNumeric.leaf r573 (by decide) (by decide) (by decide) ready573 (by decide +kernel) (by decide +kernel)
+private def r574 : Rule 8 := ⟨1,36344967696,7,141972530,2,8,[⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(2,8),589002401040⟩,⟨(3,4),581519880720⟩,⟨(3,5),580954448400⟩,⟨(3,6),580985106960⟩,⟨(3,7),582291382800⟩,⟨(3,8),589256148240⟩,⟨(4,5),581524795920⟩,⟨(4,7),582306915600⟩,⟨(5,6),581587710480⟩,⟨(5,8),589860975120⟩,⟨(6,7),582342685200⟩,⟨(7,8),590395748880⟩],[⟨[⟨(2,4),36344967696,2,4⟩],[]⟩,⟨[⟨(2,5),36344967696,2,5⟩,⟨(4,6),36344967696,4,6⟩],[⟨(2,5),(4,6),2,9305653941520⟩]⟩,⟨[⟨(2,7),36341761296,5,7⟩,⟨(4,8),36309198096,6,8⟩],[⟨(2,7),(4,8),2,9501316441360⟩]⟩,⟨[⟨(5,7),36344967696,5,7⟩,⟨(6,8),36344967696,6,8⟩],[⟨(5,7),(6,8),2,9511093154320⟩]⟩]⟩
+private theorem ready574 : r574.valid (C28ChordBounds.chord 1329238137067091902677911003482816514)=true :=
+  C28LongCover.complete r574 (C28ChordBounds.chord 1329238137067091902677911003482816514) (by decide +kernel) (C28LongCover.check_sound r574 (by decide +kernel))
+theorem value574 : Target.{u} 8 21 4 1329238137067091902677911003482816514 1329238137531320598100630371240247766 :=
+  C24LongNumeric.leaf r574 (by decide) (by decide) (by decide) ready574 (by decide +kernel) (by decide +kernel)
+private def r575 : Rule 8 := ⟨1,36344967696,7,140854049,1,8,[⟨(1,2),581519485200⟩,⟨(1,3),580984650000⟩,⟨(1,4),581468197200⟩,⟨(1,5),581468182800⟩,⟨(1,6),580947186000⟩,⟨(1,8),588715947600⟩,⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(2,8),589002401040⟩,⟨(3,4),581519880720⟩,⟨(3,5),580954448400⟩,⟨(3,6),580985106960⟩,⟨(3,8),589256148240⟩,⟨(4,5),581524795920⟩,⟨(4,6),581586592080⟩,⟨(5,6),581587710480⟩,⟨(5,8),589860975120⟩,⟨(6,8),590142972240⟩],[⟨[⟨(2,4),36344967696,2,4⟩],[]⟩,⟨[⟨(2,5),36344967696,2,5⟩,⟨(4,8),36309198096,6,8⟩],[⟨(2,5),(4,8),1,593903325712⟩]⟩]⟩
+private theorem ready575 : r575.valid (C28ChordBounds.chord 1329238137067091902677911003482816546)=true :=
+  C28LongCover.complete r575 (C28ChordBounds.chord 1329238137067091902677911003482816546) (by decide +kernel) (C28LongCover.check_sound r575 (by decide +kernel))
+theorem value575 : Target.{u} 8 21 4 1329238137067091902677911003482816546 1329238137531320598100630371240247798 :=
+  C24LongNumeric.leaf r575 (by decide) (by decide) (by decide) ready575 (by decide +kernel) (by decide +kernel)
+private def r576 : Rule 8 := ⟨1,36344967696,7,124076832,0,7,[⟨(0,3),577477092240⟩,⟨(0,4),581516276880⟩,⟨(0,5),577475057040⟩,⟨(0,6),580946843280⟩,⟨(0,7),576886884240⟩,⟨(2,3),581519512080⟩,⟨(2,5),577475089680⟩,⟨(2,6),581584504080⟩,⟨(2,7),577557972240⟩,⟨(3,4),581519880720⟩,⟨(3,5),577477620240⟩,⟨(3,6),580985106960⟩,⟨(3,7),576942846480⟩,⟨(4,5),581524795920⟩,⟨(4,7),582306915600⟩,⟨(5,6),581587710480⟩,⟨(5,7),577561178640⟩,⟨(6,7),582342685200⟩],[⟨[⟨(0,2),36344967696,0,2⟩,⟨(4,6),36344967696,4,6⟩],[⟨(0,2),(4,6),1,581603496592⟩]⟩,⟨[⟨(2,4),36344967696,2,4⟩],[]⟩]⟩
+private theorem ready576 : r576.valid (C28ChordBounds.chord 1329258419476695554348334950734102530)=true :=
+  C28LongCover.complete r576 (C28ChordBounds.chord 1329258419476695554348334950734102530) (by decide +kernel) (C28LongCover.check_sound r576 (by decide +kernel))
+theorem value576 : Target.{u} 8 21 4 1329258419476695554348334950734102530 1329258419940924249771054318491533814 :=
+  C24LongNumeric.leaf r576 (by decide) (by decide) (by decide) ready576 (by decide +kernel) (by decide +kernel)
+private def r577 : Rule 8 := ⟨1,36344967696,7,106181136,0,6,[⟨(0,1),581519483280⟩,⟨(0,3),581466145680⟩,⟨(0,4),581516276880⟩,⟨(0,6),580698318480⟩,⟨(1,2),581519485200⟩,⟨(1,4),580666083600⟩,⟨(1,5),581468182800⟩,⟨(2,3),581519512080⟩,⟨(2,4),580702594320⟩,⟨(2,6),580698673680⟩,⟨(3,4),581519880720⟩,⟨(4,5),581524795920⟩,⟨(4,6),580666344720⟩,⟨(5,6),581587710480⟩],[⟨[⟨(0,2),36344967696,0,2⟩,⟨(1,3),36344967696,1,3⟩],[⟨(0,2),(1,3),2,9304312255120⟩]⟩,⟨[⟨(0,5),36341761296,0,2⟩,⟨(1,6),36293665296,1,3⟩],[⟨(0,5),(1,6),2,9305602606480⟩]⟩,⟨[⟨(2,5),36344967696,2,5⟩,⟨(3,6),36344967696,3,6⟩],[⟨(2,5),(3,6),2,9305638408720⟩]⟩,⟨[⟨(3,5),36344967696,3,5⟩],[]⟩]⟩
+private theorem ready577 : r577.valid (C28ChordBounds.chord 1329238137067089541530698365679173634)=true :=
+  C28LongCover.complete r577 (C28ChordBounds.chord 1329238137067089541530698365679173634) (by decide +kernel) (C28LongCover.check_sound r577 (by decide +kernel))
+theorem value577 : Target.{u} 8 21 4 1329238137067089541530698365679173634 1329238137531320598136659168258163186 :=
+  C24LongNumeric.leaf r577 (by decide) (by decide) (by decide) ready577 (by decide +kernel) (by decide +kernel)
+private def r578 : Rule 8 := ⟨1,36344967696,7,124076832,0,7,[⟨(0,2),577459524240⟩,⟨(0,3),581466145680⟩,⟨(0,4),581516276880⟩,⟨(0,6),580698318480⟩,⟨(0,7),576084785040⟩,⟨(2,3),581519512080⟩,⟨(2,4),577457702160⟩,⟨(2,5),577459556880⟩,⟨(2,6),580698673680⟩,⟨(2,7),576938545680⟩,⟨(3,4),581519880720⟩,⟨(3,7),582291382800⟩,⟨(4,5),581524795920⟩,⟨(4,6),580666344720⟩,⟨(4,7),576944812560⟩,⟨(5,6),581587710480⟩,⟨(5,7),577561178640⟩,⟨(6,7),582342685200⟩],[⟨[⟨(0,5),36341761296,0,2⟩,⟨(3,6),36344967696,3,6⟩],[⟨(0,5),(3,6),1,581602252176⟩]⟩,⟨[⟨(3,5),36344967696,3,5⟩],[]⟩]⟩
+private theorem ready578 : r578.valid (C28ChordBounds.chord 1329258419476693193201122312930459650)=true :=
+  C28LongCover.complete r578 (C28ChordBounds.chord 1329258419476693193201122312930459650) (by decide +kernel) (C28LongCover.check_sound r578 (by decide +kernel))
+theorem value578 : Target.{u} 8 21 4 1329258419476693193201122312930459650 1329258419940924249807083115509449202 :=
+  C24LongNumeric.leaf r578 (by decide) (by decide) (by decide) ready578 (by decide +kernel) (by decide +kernel)
+private def r579 : Rule 8 := ⟨1,36344967696,7,106181136,0,6,[⟨(0,1),581519483280⟩,⟨(0,2),581516407440⟩,⟨(0,3),581519352720⟩,⟨(0,4),580666070160⟩,⟨(0,5),581468165520⟩,⟨(0,6),580698318480⟩,⟨(1,2),581519485200⟩,⟨(1,4),580666083600⟩,⟨(1,5),581468182800⟩,⟨(2,3),581519512080⟩,⟨(2,4),580702594320⟩,⟨(2,5),581524665360⟩,⟨(2,6),580698673680⟩,⟨(3,4),581519880720⟩,⟨(3,5),581468509200⟩,⟨(4,5),581524795920⟩,⟨(4,6),580666344720⟩,⟨(5,6),581587710480⟩],[⟨[⟨(1,3),36344967696,1,3⟩],[]⟩,⟨[⟨(1,6),36293665296,1,3⟩],[]⟩,⟨[⟨(3,6),36344967696,3,6⟩],[]⟩]⟩
+private theorem ready579 : r579.valid (C28ChordBounds.chord 1329238137067089541530698365680222210)=true :=
+  C28LongCover.complete r579 (C28ChordBounds.chord 1329238137067089541530698365680222210) (by decide +kernel) (C28LongCover.check_sound r579 (by decide +kernel))
+theorem value579 : Target.{u} 8 21 4 1329238137067089541530698365680222210 1329258419940924249807083115510497778 :=
+  C24LongNumeric.leaf r579 (by decide) (by decide) (by decide) ready579 (by decide +kernel) (by decide +kernel)
+private def r580 : Rule 8 := ⟨1,36344967696,7,140854049,1,8,[⟨(1,2),581519485200⟩,⟨(1,3),581519511840⟩,⟨(1,4),580666083600⟩,⟨(1,5),581468182800⟩,⟨(1,6),580698673440⟩,⟨(1,8),588767262240⟩,⟨(2,3),581519512080⟩,⟨(2,4),580702594320⟩,⟨(2,6),580698673680⟩,⟨(2,8),589055608080⟩,⟨(3,4),581519880720⟩,⟨(3,6),581585621280⟩,⟨(4,5),581524795920⟩,⟨(4,6),580666344720⟩,⟨(4,8),589574910480⟩,⟨(5,6),581587710480⟩,⟨(5,8),589823435280⟩,⟨(6,8),590142001440⟩],[⟨[⟨(2,5),36344967696,2,5⟩,⟨(3,8),36293665296,6,8⟩],[⟨(2,5),(3,8),1,593634890256⟩]⟩,⟨[⟨(3,5),36344967696,3,5⟩],[]⟩]⟩
+private theorem ready580 : r580.valid (C28ChordBounds.chord 1329238137067089541530698365679173638)=true :=
+  C28LongCover.complete r580 (C28ChordBounds.chord 1329238137067089541530698365679173638) (by decide +kernel) (C28LongCover.check_sound r580 (by decide +kernel))
+theorem value580 : Target.{u} 8 21 4 1329238137067089541530698365679173638 1329258419940924249807083115510497782 :=
+  C24LongNumeric.leaf r580 (by decide) (by decide) (by decide) ready580 (by decide +kernel) (by decide +kernel)
+private abbrev r581 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.r291
+private theorem ready581 : r581.valid (C28ChordBounds.chord 1329238137067094263861152163427516418)=true :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.ready291
+theorem value581 : Target.{u} 8 21 4 1329238137067094263861152163427516418 1329258419940927791563929907153863030 :=
+  C24LongNumeric.leaf r581 (by decide) (by decide) (by decide) ready581 (by decide +kernel) (by decide +kernel)
+private def r582 : Rule 8 := ⟨1,36344967696,6,7754802,2,7,[⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(2,7),567784465680⟩,⟨(3,4),581519880720⟩,⟨(3,7),568386466320⟩,⟨(4,5),581524795920⟩,⟨(4,7),582306915600⟩,⟨(5,6),581587710480⟩,⟨(5,7),567781332240⟩,⟨(6,7),582342685200⟩],[⟨[⟨(2,4),36344967696,2,4⟩,⟨(3,5),36344967696,3,5⟩,⟨(3,6),36344967696,3,6⟩],[⟨(2,4),(3,5),2,9304412557840⟩,⟨(2,4),(3,6),2,9305636554000⟩,⟨(3,5),(3,6),1,568432681488⟩]⟩,⟨[⟨(2,5),36344967696,2,5⟩,⟨(4,6),36344967696,4,6⟩],[⟨(2,5),(4,6),2,9305653941520⟩]⟩]⟩
+private theorem ready582 : r582.valid (C28ChordBounds.chord 1329238137067094263861152438305423362)=true :=
+  C28LongCover.complete r582 (C28ChordBounds.chord 1329238137067094263861152438305423362) (by decide +kernel) (C28LongCover.check_sound r582 (by decide +kernel))
+theorem value582 : Target.{u} 8 21 4 1329238137067094263861152438305423362 1329258419940927791563930182031769974 :=
+  C24LongNumeric.leaf r582 (by decide) (by decide) (by decide) ready582 (by decide +kernel) (by decide +kernel)
+private abbrev r583 : Rule 8 :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.r292
+private theorem ready583 : r583.valid (C28ChordBounds.chord 1329238137067094263879166561936998402)=true :=
+  C24Long8Cache13Imported% C28Long8Cache7 Erdos556External.TeamC28Long8.ready292
+theorem value583 : Target.{u} 8 21 4 1329238137067094263879166561936998402 1329258419940927791581944580541251954 :=
+  C24LongNumeric.leaf r583 (by decide) (by decide) (by decide) ready583 (by decide +kernel) (by decide +kernel)
+private def r585 : Rule 8 := ⟨1,36344967696,6,7684896,0,7,[⟨(0,3),581503624080⟩,⟨(0,4),581516276880⟩,⟨(0,5),581501588880⟩,⟨(0,7),567775946640⟩,⟨(2,3),581519512080⟩,⟨(2,5),581501621520⟩,⟨(2,7),582273492240⟩,⟨(3,4),581519880720⟩,⟨(3,5),581504152080⟩,⟨(3,7),568386466320⟩,⟨(4,5),581524795920⟩,⟨(5,7),582326956560⟩],[⟨[⟨(0,2),36344967696,0,2⟩,⟨(4,7),36344967696,4,7⟩],[⟨(0,2),(4,7),1,582578672272⟩]⟩,⟨[⟨(2,4),36344967696,2,4⟩],[]⟩]⟩
+private theorem ready585 : r585.valid (C28ChordBounds.chord 1329238137067095444452772880838819842)=true :=
+  C28LongCover.complete r585 (C28ChordBounds.chord 1329238137067095444452772880838819842) (by decide +kernel) (C28LongCover.check_sound r585 (by decide +kernel))
+theorem value585 : Target.{u} 8 21 4 1329238137067095444452772880838819842 1329258419940928972164558098697814390 :=
+  C24LongNumeric.leaf r585 (by decide) (by decide) (by decide) ready585 (by decide +kernel) (by decide +kernel)
+private def r586 : Rule 8 := ⟨1,36344967696,6,7684896,0,7,[⟨(0,2),581501784720⟩,⟨(0,3),581503624080⟩,⟨(0,4),581516276880⟩,⟨(0,5),581501588880⟩,⟨(0,7),567775946640⟩,⟨(2,3),581519512080⟩,⟨(2,4),581518529040⟩,⟨(2,5),581501817360⟩,⟨(2,7),567831663120⟩,⟨(3,4),581519880720⟩,⟨(3,5),581504152080⟩,⟨(3,7),568386466320⟩,⟨(4,5),581524795920⟩,⟨(4,7),582310244880⟩,⟨(5,7),582326956560⟩],[]⟩
+private theorem ready586 : r586.valid (C28ChordBounds.chord 1329238137067095444461780080093560834)=true :=
+  C28LongCover.complete r586 (C28ChordBounds.chord 1329238137067095444461780080093560834) (by decide +kernel) (C28LongCover.check_sound r586 (by decide +kernel))
+theorem value586 : Target.{u} 8 21 4 1329238137067095444461780080093560834 1329258419940928972173565297952555382 :=
+  C24LongNumeric.leaf r586 (by decide) (by decide) (by decide) ready586 (by decide +kernel) (by decide +kernel)
+private def r587 : Rule 8 := ⟨1,36344967696,8,2271560481,1,8,[⟨(1,2),581519485200⟩,⟨(1,5),567776204400⟩,⟨(1,8),588715939440⟩,⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(2,7),567784465680⟩,⟨(3,4),581519880720⟩,⟨(3,6),568296969840⟩,⟨(3,7),568386466320⟩,⟨(4,5),581524795920⟩,⟨(4,8),589536777840⟩,⟨(5,6),581587710480⟩,⟨(6,7),582342685200⟩,⟨(7,8),590395748880⟩],[⟨[⟨(1,3),36344967696,1,3⟩,⟨(2,4),36344967696,2,4⟩],[⟨(1,3),(2,4),2,9304319080720⟩]⟩,⟨[⟨(1,4),36344967696,1,4⟩,⟨(2,5),36344967696,2,5⟩],[⟨(1,4),(2,5),2,9304411425040⟩]⟩,⟨[⟨(1,6),35485996656,2,4⟩,⟨(2,8),35485996656,5,8⟩],[⟨(1,6),(2,8),2,9492755486320⟩]⟩,⟨[⟨(1,7),35485996656,1,4⟩,⟨(3,5),36344967696,3,5⟩],[⟨(1,7),(3,5),1,567914428688⟩]⟩,⟨[⟨(3,8),35485996656,6,8⟩,⟨(4,6),36344967696,4,6⟩],[⟨(3,8),(4,6),2,9428012410480⟩]⟩,⟨[⟨(4,7),36344967696,4,7⟩,⟨(5,8),36344967696,5,8⟩],[⟨(4,7),(5,8),2,9506500391440⟩]⟩,⟨[⟨(5,7),36344967696,5,7⟩,⟨(6,8),36344967696,6,8⟩],[⟨(5,7),(6,8),2,9511093154320⟩]⟩]⟩
+private theorem ready587 : r587.valid (C28ChordBounds.chord 1329238137067094263861152163427516546)=true :=
+  C28LongCover.complete r587 (C28ChordBounds.chord 1329238137067094263861152163427516546) (by decide +kernel) (C28LongCover.check_sound r587 (by decide +kernel))
+theorem value587 : Target.{u} 8 21 4 1329238137067094263861152163427516546 1329238137531325320503141350701269494 :=
+  C24LongNumeric.leaf r587 (by decide) (by decide) (by decide) ready587 (by decide +kernel) (by decide +kernel)
+private def r588 : Rule 8 := ⟨1,36344967696,8,1985229328,0,7,[⟨(0,1),581519483280⟩,⟨(0,4),581516276880⟩,⟨(0,7),567775946640⟩,⟨(1,2),581519485200⟩,⟨(1,5),567776204400⟩,⟨(1,7),576938187120⟩,⟨(2,3),581519512080⟩,⟨(2,6),581584504080⟩,⟨(2,7),577557972240⟩,⟨(3,4),581519880720⟩,⟨(3,6),568296969840⟩,⟨(3,7),568386466320⟩,⟨(4,5),581524795920⟩,⟨(4,7),576886884720⟩,⟨(5,6),581587710480⟩,⟨(5,7),577561178640⟩,⟨(6,7),582342685200⟩],[⟨[⟨(0,2),36344967696,0,2⟩,⟨(1,3),36344967696,1,3⟩],[⟨(0,2),(1,3),2,9304312255120⟩]⟩,⟨[⟨(0,3),36344967696,0,3⟩,⟨(1,4),36344967696,1,4⟩],[⟨(0,3),(1,4),2,9304319009680⟩]⟩,⟨[⟨(0,5),35485996656,0,3⟩,⟨(1,6),35485996656,2,4⟩],[⟨(0,5),(1,6),2,9305602606480⟩]⟩,⟨[⟨(0,6),35485996656,0,2⟩],[]⟩,⟨[⟨(2,4),36344967696,2,4⟩,⟨(3,5),36344967696,3,5⟩],[⟨(2,4),(3,5),2,9304412557840⟩]⟩,⟨[⟨(2,5),36344967696,2,5⟩,⟨(4,6),36344967696,4,6⟩],[⟨(2,5),(4,6),2,9305653941520⟩]⟩]⟩
+private theorem ready588 : r588.valid (C28ChordBounds.chord 1329258419476697915531576110678802562)=true :=
+  C28LongCover.complete r588 (C28ChordBounds.chord 1329258419476697915531576110678802562) (by decide +kernel) (C28LongCover.check_sound r588 (by decide +kernel))
+theorem value588 : Target.{u} 8 21 4 1329258419476697915531576110678802562 1329258419940928972173565297952555510 :=
+  C24LongNumeric.leaf r588 (by decide) (by decide) (by decide) ready588 (by decide +kernel) (by decide +kernel)
+private abbrev r589 : Rule 8 :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.r335
+private theorem ready589 : r589.valid (C28ChordBounds.chord 1329238137067094263861152300866469890)=true :=
+  C24Long8Cache13Imported% C26Long8Cache7 Erdos556External.TeamC26Long8.ready335
+theorem value589 : Target.{u} 8 21 4 1329238137067094263861152300866469890 1329258419940928972173565160513077734 :=
+  C24LongNumeric.leaf r589 (by decide) (by decide) (by decide) ready589 (by decide +kernel) (by decide +kernel)
+end Erdos556External.TeamC24Long8

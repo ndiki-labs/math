@@ -1,0 +1,29 @@
+module
+import all TeamC48Tables
+
+namespace Erdos556External.TeamC48Data
+
+open TeamC48Rows TeamC48Tables
+open Even47Numerics (order pairs)
+set_option autoImplicit false
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+private theorem row_120 : row 24 values degrees links thresholds widths evidence 120=true := by decide +kernel
+private theorem row_121 : row 24 values degrees links thresholds widths evidence 121=true := by decide +kernel
+private theorem row_122 : row 24 values degrees links thresholds widths evidence 122=true := by decide +kernel
+private theorem row_123 : row 24 values degrees links thresholds widths evidence 123=true := by decide +kernel
+
+theorem slice_30 : FiniteBooleanRows.slice 190 4 (row 24 values degrees links thresholds widths evidence) 30=true := by
+  unfold FiniteBooleanRows.slice
+  apply List.all_eq_true.mpr
+  intro j member
+  have position := List.mem_range.mp member
+  have cases : j=0 ∨ j=1 ∨ j=2 ∨ j=3 := by omega
+  rcases cases with rfl|rfl|rfl|rfl
+  · exact row_120
+  · exact row_121
+  · exact row_122
+  · exact row_123
+
+end Erdos556External.TeamC48Data

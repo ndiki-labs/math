@@ -1,0 +1,110 @@
+version: "v0.4"
+project:
+  name: "Three-colour Ramsey bounds for cycles"
+  description: >-
+    For every integer n at least four, every three-colouring of the edges of
+    the complete graph on 4n − 3 vertices contains a simple monochromatic
+    cycle of length n. For odd n at least five this order is least possible.
+    The formal statements cover the upper bound for both parities and
+    failure at every smaller order for odd lengths.
+  authors: ["Christian Hissibini"]
+  responsible_maintainers: ["Christian Hissibini"]
+  license: "MIT"
+sources:
+  - title: "Three-colour Ramsey bounds for cycles"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25523638"
+    location: "Theorem 1 and Appendix A"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Includes the original Lean 4.34.1 development. This is a module-system port with an explicit Comparator boundary."
+  - title: "Erdős problem 556"
+    type: web discussion
+    id: "https://www.erdosproblems.com/556"
+    relationship: background
+    note: "The question about the three-colour cycle Ramsey bound."
+  - title: "The Three-Colour Ramsey Number of the 9-Cycle"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25518912"
+    relationship: adapts
+    author_endorsement: participated
+    note: "The C9 component and graph lemmas are reused in the general development."
+  - title: "The Three-Colour Ramsey Number of the 11-Cycle"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25519024"
+    relationship: adapts
+    author_endorsement: participated
+    note: "The C11 component includes the general four-block colouring for the odd lower bound."
+  - title: "Even Cycles in Triangle-Free Graphs at Ramsey Density"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25518988"
+    relationship: background
+  - title: "Small Even Cases for Three-Colour Cycle Ramsey Bounds"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25519020"
+    relationship: background
+  - title: "Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle"
+    authors: ["Christian Hissibini"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25519055"
+    relationship: background
+  - title: "D5 graph theory modules in trureturing"
+    type: other
+    id: "https://github.com/the-omega-institute/trureturing/tree/d89d310fc52b31f6be3359832a1ecf46c7c14159/D5"
+    relationship: adapts
+    license: "Apache-2.0"
+    note: "Seven graph modules from the original archive, with source attribution retained. See notices/D5-original.json."
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C55", "05C38"]
+status:
+  scope: >-
+    The diagonal three-colour upper bound for n ≥ 4 and the exact value
+    for odd n ≥ 5. There is no claim of equality for all even n.
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: ThreeColourCycles.upper
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: ThreeColourCycles.odd_exact
+      file: Solution.lean
+      comparator_config: comparator.json
+automation:
+  methods:
+    - method: agent
+      framework: "Episteme (NDIKI Labs)"
+      tool_setup: >-
+        Under Christian Hissibini's direction, Episteme-R coordinated
+        reductions and tracked proof obligations. Episteme's Mathematical
+        Formalizer submitted statements and terms to Lean for checking.
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex relayed the author's instructions and assisted with drafting
+        and translation. For this Lean 4.36 port Codex adapted module
+        boundaries, split long certificate files, updated Lean and Mathlib
+        interfaces, prepared the Comparator project and ran local checks.
+    - method: other
+      tool_setup: >-
+        Other language models supplied informal feedback during the original
+        project. The proof terms are checked by Lean. Model feedback is not
+        a proof rule.
+review:
+  status: "self-assessed"
+  notes: >-
+    The original archive records the author's verification process. This port
+    has a separate build and comparison. No independent mathematical peer
+    review or priority determination is asserted.
+fidelity:
+  divergences: >-
+    Both claims use finite vertex and colour types, a symmetric function and
+    an injective cyclic enumeration. The odd equality uses an upper bound and
+    failure at every smaller order. No extra graph hypothesis is imposed.
+    The build uses Lean 4.36.0 and a corresponding Mathlib release in place
+    of the original Lean 4.34.1 archive. The coverage thresholds used by the
+    formal assembly differ from the ranges used in the written exposition.

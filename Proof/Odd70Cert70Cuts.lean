@@ -1,0 +1,21 @@
+module
+import all Odd70CutNumbers
+import all Erdos556External.FiniteBooleanRows
+
+/-! Christian Hissibini, private. Convex endpoint comparisons for the
+actual post-head separators, for every admissible order and deletion. -/
+namespace Erdos556External.Odd70Cert70Cuts
+
+open FiniteBooleanRows
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+theorem covers : Odd70CutNumbers.verify 70=true := by
+  apply of_slices (width := 8) (by decide)
+  intro j hj
+  change j<34 at hj
+  have cases : j=0 ∨ j=1 ∨ j=2 ∨ j=3 ∨ j=4 ∨ j=5 ∨ j=6 ∨ j=7 ∨ j=8 ∨ j=9 ∨ j=10 ∨ j=11 ∨ j=12 ∨ j=13 ∨ j=14 ∨ j=15 ∨ j=16 ∨ j=17 ∨ j=18 ∨ j=19 ∨ j=20 ∨ j=21 ∨ j=22 ∨ j=23 ∨ j=24 ∨ j=25 ∨ j=26 ∨ j=27 ∨ j=28 ∨ j=29 ∨ j=30 ∨ j=31 ∨ j=32 ∨ j=33 := by omega
+  rcases cases with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl <;> decide +kernel
+
+#print axioms covers
+end Erdos556External.Odd70Cert70Cuts

@@ -1,0 +1,106 @@
+module
+import all Even20ShortNativePaths
+import all Erdos556External.ModerateOddSeed
+
+/-! Christian Hissibini, private candidate. The short path is recruited
+in the complement of the entire seed. Each removed vertex reduces the
+degree lower bound by one and the order by one. The resulting strict
+four-to-one margin costs three times the actual seed order plus one. -/
+namespace Erdos556External.Even18SeedBicycle
+
+open SimpleGraph Erdos556.OddWindows
+open GraphBicycles ActualOddBase ActualCoreComponents ModerateOddSeed
+open TwoPathExtension (Outside degree outsideContacts)
+open scoped Classical
+universe u
+set_option autoImplicit false
+
+theorem short_bicycle {V:Type u} [Fintype V] {δ t:Nat} (G:SimpleGraph V)
+    (minimum : ∀ v, δ ≤ degree G.Adj v) (T : OddBase G t)
+    (dense : Fintype.card V + 4 * (2*t+1) < 5*δ) (stock : 2*t+3 ≤ δ)
+    (connected : ∀ S : Set V, S.ncard < 8 → (G.induce Sᶜ).Connected) :
+    ∃ p : Nat, p ≤ 13 ∧ Nonempty (Bicycle T p) := by
+  classical
+  let D:=InitialShortBicycle.baseVertices T
+  have count:D.ncard=2*t+1:=InitialShortBicycle.baseVertices_card T
+  have seven:D.ncard ≤ 7:=by have h:=T.small;omega
+  have minimum':∀z:↥(Dᶜ),δ-D.ncard ≤ degree (G.induce Dᶜ).Adj z := by
+    intro z
+    have old:=minimum z.val
+    have lost:=degree_after_deletion G D z
+    omega
+  have order:=complement_order D
+  have dense':Fintype.card ↥(Dᶜ) < 5*(δ-D.ncard):=by omega
+  have connected':(G.induce Dᶜ).Connected:=connected D (by omega)
+  let u:=T.path.vertex ⟨0,by omega⟩
+  let v:=T.path.vertex ⟨t,by omega⟩
+  have uv:u≠v := by
+    intro same
+    have indices:=congrArg Fin.val (T.path.injective same)
+    change 0=t at indices
+    have h:=T.positive
+    omega
+  have many (a:V):2 ≤ outsideContacts T.path a := by
+    have split:=TwoPathExtension.degree_split T.path a
+    have contact:=TwoPathExtension.contacts_bound T.path a
+    have min:=minimum a
+    omega
+  let X:={x:Outside T.path // G.Adj u x.val}
+  let Y:={y:Outside T.path // G.Adj v y.val}
+  obtain ⟨x⟩:Nonempty X:=Fintype.card_pos_iff.mp (by exact lt_of_lt_of_le (by decide:0<2) (many u))
+  obtain ⟨y,different⟩:=(seedFact% Erdos556External.InitialShortBicycle.exists_value_ne)
+    (fun y:Y=>y.val.val) (by intro a b same;exact Subtype.ext (Subtype.ext same)) (many v) x.val.val
+  let xD:↥(Dᶜ):=⟨x.val.val,by rintro ⟨i,same⟩;exact x.val.property i same⟩
+  let yD:↥(Dᶜ):=⟨y.val.val,by rintro ⟨i,same⟩;exact y.val.property i same⟩
+  have differentD:xD≠yD:=by intro same;exact different (congrArg Subtype.val same).symm
+  obtain ⟨q,bound,Q,firstQ,lastQ⟩:=Even20ShortNativePaths.between (G.induce Dᶜ) minimum' dense' connected' xD yD
+  have positive:1 ≤ q := by
+    by_contra absent
+    have index:(⟨0,by omega⟩:Fin (q+1))=⟨q,by omega⟩:=Fin.ext (by omega)
+    exact differentD (firstQ.symm.trans ((congrArg Q.vertex index).trans lastQ))
+  let pool:List V:=(Finset.univ:Finset ↥(Dᶜ)).toList.map Subtype.val
+  have outside:∀z∈pool,z∉D := by
+    intro z member
+    obtain ⟨w,_,same⟩:=List.mem_map.mp member
+    exact same ▸ w.property
+  let route:LayerRoutes.Route G.Adj pool q x.val.val y.val.val :=
+    { path:={
+        vertex:=fun i=>(Q.vertex i).val
+        injective:=by intro i j same;exact Q.injective (Subtype.ext same)
+        step:=by intro i;exact Q.step i }
+      starts:=congrArg Subtype.val firstQ
+      ends:=congrArg Subtype.val lastQ
+      inside:=by intro i;exact List.mem_map.mpr ⟨Q.vertex i,by simp,rfl⟩ }
+  have uIn:u∈D:=⟨⟨0,by omega⟩,rfl⟩
+  have vIn:v∈D:=⟨⟨t,by omega⟩,rfl⟩
+  have uFresh:u∉pool:=fun member=>outside u member uIn
+  have vFresh:v∉u::pool := by
+    intro member
+    rcases List.mem_cons.mp member with same|old
+    · exact uv same.symm
+    · exact outside v old vIn
+  let framed:=(route.prepend u uFresh x.property).append v vFresh y.property.symm
+  let B:Bicycle T (q+1+1):=
+    { long:=by omega
+      standard:=framed.path
+      first:=framed.starts
+      last:=framed.ends
+      clean:=by
+        intro i j same
+        have member:=framed.inside i
+        rw [same] at member
+        rcases List.mem_cons.mp member with atV|rest
+        · right
+          have equal:=T.path.injective atV
+          exact congrArg Fin.val equal
+        · rcases List.mem_cons.mp rest with atU|old
+          · left
+            have equal:=T.path.injective atU
+            exact congrArg Fin.val equal
+          · exact False.elim (outside _ old ⟨j,rfl⟩) }
+  exact ⟨q+1+1,by omega,⟨B⟩⟩
+
+#check short_bicycle
+#print axioms short_bicycle
+
+end Erdos556External.Even18SeedBicycle

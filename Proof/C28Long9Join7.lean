@@ -1,0 +1,17 @@
+module
+import all C28Long9Cache10
+import all C28Long9Cache11
+import all C28Long9Cache12
+import all C28Long9Cache2
+import all C28Long9Cache3
+import all C28Long9Cache4
+
+namespace Erdos556External.TeamC28Long9
+open C28LongRuleData C28LongTree
+universe u
+set_option maxRecDepth 18000
+set_option maxHeartbeats 2500000
+
+theorem piece7 : Target.{u} 9 174225901101657560382789293674359106568194 174228559618497442240733640806329415893998 :=
+  (split (by decide) (4,8) (split (by decide) (2,6) (split (by decide) (0,3) (split (by decide) (1,3) (split (by decide) (0,2) (split (by decide) (1,4) (split (by decide) (2,4) (split (by decide) (3,5) (split (by decide) (1,6) (split (by decide) (2,5) (split (by decide) (3,6) (split (by decide) (2,7) (split (by decide) (0,7) value483 value484) value485) value486) (split (by decide) (2,7) value487 value488)) (split (by decide) (2,7) (split (by decide) (0,8) value489 value490) value491)) (split (by decide) (4,6) (split (by decide) (4,9) (split (by decide) (0,7) value492 (split (by decide) (2,8) value493 value494)) (split (by decide) (5,7) value495 value496)) value497)) (split (by decide) (3,9) (split (by decide) (3,7) (split (by decide) (3,5) (split (by decide) (1,6) (split (by decide) (3,8) value498 value499) value500) value501) value502) value503)) (split (by decide) (2,7) (split (by decide) (0,6) (split (by decide) (2,8) (split (by decide) (0,7) (split (by decide) (2,5) (split (by decide) (3,6) (split (by decide) (5,7) value504 value505) value506) value507) value508) value509) value510) value511)) (split (by decide) (1,4) (split (by decide) (1,7) (split (by decide) (3,6) (split (by decide) (3,5) (split (by decide) (4,7) (split (by decide) (1,6) (split (by decide) (4,6) value512 value513) value514) value515) value516) value517) value518) value519)) (split (by decide) (2,7) (split (by decide) (0,2) (split (by decide) (4,6) (split (by decide) (2,4) (split (by decide) (2,5) (split (by decide) (4,7) (split (by decide) (3,5) (split (by decide) (6,9) value520 (split (by decide) (3,8) value521 value522)) (split (by decide) (1,4) (split (by decide) (4,9) value523 value524) value525)) (split (by decide) (5,8) value526 value527)) (split (by decide) (4,9) (split (by decide) (3,6) value528 value529) value530)) (split (by decide) (3,9) (split (by decide) (0,7) (split (by decide) (1,6) (split (by decide) (3,5) value531 value532) value533) value534) value535)) (split (by decide) (0,5) (split (by decide) (5,9) value536 value537) value538)) (split (by decide) (1,6) (split (by decide) (3,6) value539 value540) value541)) (split (by decide) (6,9) value542 value543))) (split (by decide) (2,4) (split (by decide) (4,6) (split (by decide) (4,7) (split (by decide) (4,9) (split (by decide) (1,4) (split (by decide) (0,2) (split (by decide) (1,6) (split (by decide) (2,5) (split (by decide) (6,8) (split (by decide) (6,9) value544 value545) value546) value547) (split (by decide) (5,7) value548 value549)) value550) value551) (split (by decide) (1,7) value552 value553)) value554) value555) value556)) (split (by decide) (0,3) (split (by decide) (3,7) (split (by decide) (4,7) (split (by decide) (1,3) (split (by decide) (0,2) (split (by decide) (0,5) value557 value558) value559) value560) value561) value562) value563)) (split (by decide) (2,7) (split (by decide) (2,9) (split (by decide) (0,7) (split (by decide) (1,7) (split (by decide) (2,5) (split (by decide) (3,6) value564 value565) value566) value567) value568) value569) value570))
+end Erdos556External.TeamC28Long9

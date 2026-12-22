@@ -1,0 +1,32 @@
+module
+import all C39OrdinaryPathNumbers
+
+namespace Erdos556External.C39OrdinaryPathNumbers
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+private def cells149 : Array (Nat×Nat) := #[(11,8), (12,8), (13,8), (14,8), (15,8), (16,8), (17,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (19,8), (20,8), (21,8), (22,8), (21,9)]
+private theorem row149 : Ready 149 := sound (table:=cells149) (by decide +kernel)
+
+private def cells150 : Array (Nat×Nat) := #[(11,8), (12,8), (13,8), (14,8), (15,8), (16,8), (17,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (19,8), (20,8), (21,8), (22,8), (23,8)]
+private theorem row150 : Ready 150 := sound (table:=cells150) (by decide +kernel)
+
+private def cells151 : Array (Nat×Nat) := #[(11,8), (12,8), (13,8), (14,8), (15,8), (16,8), (17,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (19,8), (20,8), (21,8), (22,8), (23,8)]
+private theorem row151 : Ready 151 := sound (table:=cells151) (by decide +kernel)
+
+private def cells152 : Array (Nat×Nat) := #[(11,8), (12,8), (13,8), (14,8), (15,8), (16,8), (17,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (19,8), (20,8), (21,8), (22,8), (23,8)]
+private theorem row152 : Ready 152 := sound (table:=cells152) (by decide +kernel)
+
+private def cells153 : Array (Nat×Nat) := #[(11,8), (12,8), (13,8), (14,8), (15,8), (16,8), (17,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (18,8), (19,8), (20,8), (21,8), (22,8), (21,9)]
+private theorem row153 : Ready 153 := sound (table:=cells153) (by decide +kernel)
+
+theorem ready149 (s : Nat) (lo : 149≤s) (hi : s<154) : Ready s := by
+  have orders : s=149 ∨ s=150 ∨ s=151 ∨ s=152 ∨ s=153 := by omega
+  rcases orders with rfl|rfl|rfl|rfl|rfl
+  · exact row149
+  · exact row150
+  · exact row151
+  · exact row152
+  · exact row153
+
+end Erdos556External.C39OrdinaryPathNumbers

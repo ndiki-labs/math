@@ -1,0 +1,115 @@
+module
+import all C45Q3FanExecute
+import all C45Q3FanScheduleReuse
+import all C32Q3FanSeal
+namespace Erdos556External.C45Q3Four0_2_0100
+
+open Odd29ContactRoutes Odd34FanData Odd31ThreeFanData C36ThreeFanData
+open C45Q3FanExecute C32Q3FanPayment C45Q3FanSchedule
+open C32Q3FanSeal C32Q3Tiles C45Q3FanScheduleReuse
+set_option autoImplicit false
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+universe u
+
+private def E : Odd31ThreeFanData.Edges := routeEdges 2 false true false false
+
+private def W : Cover 3 := ⟨[0, 1, 2, 4],[0, 1, 2, 3, 4],[((0,1),[some 0, none, some 1, some 2, some 3]), ((0,2),[some 0, none, some 2, some 1, some 3]), ((0,4),[some 0, none, some 4, some 1, some 2, some 3]), ((1,2),[some 0, some 1, none, some 2, some 3]), ((1,4),[some 0, some 1, none, some 4, some 3]), ((2,4),[some 0, some 1, some 2, none, some 4, some 3])],[]⟩
+
+private def S : Roads 6 where
+  rows i := ([0, 1, 2, 4][i.val]?)
+    |>.getD 0
+  edges := E
+  mask a b := (([[2, 6, 60, 60], [6, 2, 30, 30], [60, 30, 2, 60], [60, 30, 60, 2]][a.val]?).getD [])[b.val]?.getD 0
+  routes a b d := match a.val,b.val,d with
+    | 0,0,1 => [0]
+    | 0,1,1 => [0, 1]
+    | 0,1,2 => [0, 1]
+    | 0,2,2 => [0, 1, 2]
+    | 0,2,3 => [0, 1, 2]
+    | 0,2,4 => [0, 1, 3, 2]
+    | 0,2,5 => [0, 1, 4, 3, 2]
+    | 0,3,2 => [0, 1, 4]
+    | 0,3,3 => [0, 1, 3, 4]
+    | 0,3,4 => [0, 1, 2, 3, 4]
+    | 0,3,5 => [0, 1, 2, 3, 4]
+    | 1,0,1 => [1, 0]
+    | 1,0,2 => [1, 0]
+    | 1,1,1 => [1]
+    | 1,2,1 => [1, 2]
+    | 1,2,2 => [1, 2]
+    | 1,2,3 => [1, 3, 2]
+    | 1,2,4 => [1, 4, 3, 2]
+    | 1,3,1 => [1, 4]
+    | 1,3,2 => [1, 3, 4]
+    | 1,3,3 => [1, 2, 3, 4]
+    | 1,3,4 => [1, 2, 3, 4]
+    | 2,0,2 => [2, 1, 0]
+    | 2,0,3 => [2, 1, 0]
+    | 2,0,4 => [2, 3, 1, 0]
+    | 2,0,5 => [2, 3, 4, 1, 0]
+    | 2,1,1 => [2, 1]
+    | 2,1,2 => [2, 1]
+    | 2,1,3 => [2, 3, 1]
+    | 2,1,4 => [2, 3, 4, 1]
+    | 2,2,1 => [2]
+    | 2,3,2 => [2, 1, 4]
+    | 2,3,3 => [2, 1, 3, 4]
+    | 2,3,4 => [2, 1, 3, 4]
+    | 2,3,5 => [2, 1, 5, 3, 4]
+    | 3,0,2 => [4, 1, 0]
+    | 3,0,3 => [4, 1, 0]
+    | 3,0,4 => [4, 3, 1, 0]
+    | 3,0,5 => [4, 3, 2, 1, 0]
+    | 3,1,1 => [4, 1]
+    | 3,1,2 => [4, 1]
+    | 3,1,3 => [4, 3, 1]
+    | 3,1,4 => [4, 3, 2, 1]
+    | 3,2,2 => [4, 1, 2]
+    | 3,2,3 => [4, 1, 2]
+    | 3,2,4 => [4, 1, 3, 2]
+    | 3,2,5 => [4, 1, 5, 3, 2]
+    | 3,3,1 => [4]
+    | _,_,_ => []
+
+private abbrev blocks : List Block := [(4, 4), (5, 4), (6, 5)]
+
+private def standard (p : Fin 43) : List (Fin 3) :=
+  match p.val with
+  | 16 => [1, 2, 2]
+  | 17 => [2, 2, 2]
+  | 18 => [0, 1, 1, 1]
+  | 19 => [1, 1, 1, 1]
+  | 20 => [1, 1, 1, 2]
+  | 21 => [1, 1, 2, 2]
+  | 22 => [1, 2, 2, 2]
+  | 23 => [0, 1, 1, 1, 1]
+  | 24 => [1, 1, 1, 1, 1]
+  | 25 => [1, 1, 1, 1, 2]
+  | 26 => [1, 1, 1, 2, 2]
+  | 27 => [1, 1, 2, 2, 2]
+  | 28 => [0, 1, 1, 1, 1, 1]
+  | 29 => [1, 1, 1, 1, 1, 1]
+  | 30 => [1, 1, 1, 1, 1, 2]
+  | 31 => [1, 1, 1, 1, 2, 2]
+  | 32 => [1, 1, 1, 2, 2, 2]
+  | 33 => [0, 1, 1, 1, 1, 1, 1]
+  | 34 => [1, 1, 1, 1, 1, 1, 1]
+  | 35 => [1, 1, 1, 1, 1, 1, 2]
+  | 36 => [1, 1, 1, 1, 1, 2, 2]
+  | 37 => [1, 1, 1, 1, 2, 2, 2]
+  | 38 => [0, 1, 1, 1, 1, 1, 1, 1]
+  | 39 => [1, 1, 1, 1, 1, 1, 1, 1]
+  | 40 => [1, 1, 1, 1, 1, 1, 1, 2]
+  | 41 => [1, 1, 1, 1, 1, 1, 2, 2]
+  | 42 => [1, 1, 1, 1, 1, 2, 2, 2]
+  | _ => []
+
+theorem select : Choice.{u} (routeEdges 2 false true false false) := by
+  let four : W.rows.length=4 := rfl
+  refine Or.inr ⟨W,by decide +kernel,Or.inr ⟨four,?_⟩⟩
+  have sub : ∀ a b,adjacency S.edges a b→link E a b := fun _ _ h=>h
+  exact @C45Q3FanScheduleReuse.pay.{u} E W four S (by decide +kernel) sub
+    (by decide +kernel) blocks (by decide +kernel) standard (by decide +kernel)
+
+end Erdos556External.C45Q3Four0_2_0100

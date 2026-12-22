@@ -1,0 +1,30 @@
+module
+import all TeamC34Tables
+
+namespace Erdos556External.TeamC34Data
+
+open TeamC34Rows TeamC34Tables
+open Even47Numerics (order pairs)
+set_option autoImplicit false
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+theorem slice_0 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 0=true := by decide +kernel
+theorem slice_1 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 1=true := by decide +kernel
+theorem slice_2 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 2=true := by decide +kernel
+theorem slice_3 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 3=true := by decide +kernel
+theorem slice_4 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 4=true := by decide +kernel
+theorem slice_5 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 5=true := by decide +kernel
+theorem slice_6 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 6=true := by decide +kernel
+theorem slice_7 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 7=true := by decide +kernel
+theorem slice_8 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 8=true := by decide +kernel
+theorem slice_9 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 9=true := by decide +kernel
+theorem slice_10 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 10=true := by decide +kernel
+theorem slice_11 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 11=true := by decide +kernel
+theorem slice_12 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 12=true := by decide +kernel
+theorem slice_13 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 13=true := by decide +kernel
+theorem slice_14 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 14=true := by decide +kernel
+theorem slice_15 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 15=true := by decide +kernel
+theorem slice_16 : FiniteBooleanRows.slice 134 4 (row 17 values degrees links thresholds widths evidence) 16=true := by decide +kernel
+
+end Erdos556External.TeamC34Data

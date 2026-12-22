@@ -1,0 +1,30 @@
+module
+import all TeamC38Tables
+
+namespace Erdos556External.TeamC38Data
+
+open TeamC38Rows TeamC38Tables
+open Even47Numerics (order pairs)
+set_option autoImplicit false
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+private theorem row_148 : row 19 values degrees links thresholds widths evidence 148=true := by decide +kernel
+private theorem row_149 : row 19 values degrees links thresholds widths evidence 149=true := by decide +kernel
+
+theorem slice_37 : FiniteBooleanRows.slice 150 4 (row 19 values degrees links thresholds widths evidence) 37=true := by
+  unfold FiniteBooleanRows.slice
+  apply List.all_eq_true.mpr
+  intro j member
+  have position := List.mem_range.mp member
+  have cases : j=0 ∨ j=1 ∨ j=2 ∨ j=3 := by omega
+  change (if 4*37+j<150 then row 19 values degrees links thresholds widths evidence (4*37+j) else true)=true
+  rcases cases with rfl|rfl|rfl|rfl
+  · rw [show 4*37+0=148 by rfl,ite_eq_left (by decide : 148<150)]
+    exact row_148
+  · rw [show 4*37+1=149 by rfl,ite_eq_left (by decide : 149<150)]
+    exact row_149
+  · rw [show 4*37+2=150 by rfl,ite_eq_right (by decide : ¬150<150)]
+  · rw [show 4*37+3=151 by rfl,ite_eq_right (by decide : ¬151<150)]
+
+end Erdos556External.TeamC38Data

@@ -1,29 +1,24 @@
 # NDIKI Labs · Mathématiques
 
-Christian Hissibini · NDIKI Labs
+[English](../README.md) · [Catalogue des publications](CONTENTS.md) · [Preuves formelles](../lean/fr/README.md) · [Historique](history.md)
 
-[English](../README.md)
+Ce dépôt rassemble les travaux de recherche en mathématiques de NDIKI Labs. La collection est classée par domaine. Pour chaque question de recherche, elle réunit les articles, les notes techniques et les preuves formelles qui s’y rapportent.
 
-## Problème d’Erdős nº 556
+## Parcourir les domaines
 
-[**Nombres de Ramsey tricolores des cycles**](../erdos-556-ramsey-cycles/fr/README.md) · [DOI 10.5281/zenodo.25523638](https://doi.org/10.5281/zenodo.25523638)
-
-Pour tout entier $n\ge 4$, toute coloration à trois couleurs des arêtes de $K_{4n-3}$ contient un cycle monochromatique de longueur $n$. Pour $n$ impair à partir de 5, la borne est optimale.
-
-[PDF français](../erdos-556-ramsey-cycles/fr/MANUSCRIT.pdf) · [LaTeX](../erdos-556-ramsey-cycles/fr/MANUSCRIT.tex) · [English PDF](../erdos-556-ramsey-cycles/MANUSCRIPT.pdf) · [LaTeX](../erdos-556-ramsey-cycles/MANUSCRIPT.tex)
-
-[Énoncés Lean](../erdos-556-ramsey-cycles/lean/Verify556.lean) · [Vérification à partir des sources](../erdos-556-ramsey-cycles/lean/GUIDE.md) · [Archive Lean 4.34.1](../erdos-556-ramsey-cycles/lean/sources-lean-556.tar.gz)
-
-## Travaux associés
-
-| Travail | Français | Anglais | DOI |
+| Domaine | Sujet de recherche | Collection | Preuves formelles |
 | --- | --- | --- | --- |
-| [The Three-Colour Ramsey Number of the 9-Cycle](../erdos-556-ramsey-c9/README.md) | [PDF](../erdos-556-ramsey-c9/fr/MANUSCRIT.pdf) · [TeX](../erdos-556-ramsey-c9/fr/MANUSCRIT.tex) | [PDF](../erdos-556-ramsey-c9/MANUSCRIPT.pdf) · [TeX](../erdos-556-ramsey-c9/MANUSCRIPT.tex) | [10.5281/zenodo.25518912](https://doi.org/10.5281/zenodo.25518912) |
-| [The Three-Colour Ramsey Number of the 11-Cycle](../erdos-556-ramsey-c11/README.md) | [PDF](../erdos-556-ramsey-c11/fr/MANUSCRIT.pdf) · [TeX](../erdos-556-ramsey-c11/fr/MANUSCRIT.tex) | [PDF](../erdos-556-ramsey-c11/MANUSCRIPT.pdf) · [TeX](../erdos-556-ramsey-c11/MANUSCRIPT.tex) | [10.5281/zenodo.25519024](https://doi.org/10.5281/zenodo.25519024) |
-| [Even Cycles in Triangle-Free Graphs at Ramsey Density](../erdos-556-even-triangle-free/README.md) | [PDF](../erdos-556-even-triangle-free/fr/MANUSCRIT.pdf) · [TeX](../erdos-556-even-triangle-free/fr/MANUSCRIT.tex) | [PDF](../erdos-556-even-triangle-free/MANUSCRIPT.pdf) · [TeX](../erdos-556-even-triangle-free/MANUSCRIPT.tex) | [10.5281/zenodo.25518988](https://doi.org/10.5281/zenodo.25518988) |
-| [Proof Materials for the Three-Colour Ramsey Number of the 13-Cycle](../erdos-556-ramsey-c13/README.md) | [PDF](../erdos-556-ramsey-c13/fr/MANUSCRIT.pdf) · [TeX](../erdos-556-ramsey-c13/fr/MANUSCRIT.tex) | [PDF](../erdos-556-ramsey-c13/MANUSCRIPT.pdf) · [TeX](../erdos-556-ramsey-c13/MANUSCRIPT.tex) | [10.5281/zenodo.25519055](https://doi.org/10.5281/zenodo.25519055) |
-| [Small Even Cases for Three-Colour Cycle Ramsey Bounds](../erdos-556-small-even-cases/README.md) | [PDF](../erdos-556-small-even-cases/fr/MANUSCRIT.pdf) · [TeX](../erdos-556-small-even-cases/fr/MANUSCRIT.tex) | [PDF](../erdos-556-small-even-cases/MANUSCRIPT.pdf) · [TeX](../erdos-556-small-even-cases/MANUSCRIPT.tex) | [10.5281/zenodo.25519020](https://doi.org/10.5281/zenodo.25519020) |
+| Combinatoire | [Théorie de Ramsey des cycles](CONTENTS.md#théorie-de-ramsey-des-cycles) | 4 prépublications · 2 notes techniques | [3 formalisations Lean 4](../lean/fr/README.md#théorie-de-ramsey-des-cycles) |
 
-Les dossiers C9 et C11 contiennent les preuves Lean 4. La vérification de C11 utilise le dossier C9 voisin. Pour citer un résultat, choisir le DOI de la version utilisée.
+## Lire et vérifier
 
-[Licence](../LICENSE)
+- Le [catalogue des publications](CONTENTS.md) donne accès à chaque texte, à ses sources et à son identifiant pérenne. Chaque dossier contient le PDF anglais et sa source LaTeX. Le sous-dossier `fr/` réunit le PDF français et sa source.
+- L’[index des preuves formelles](../lean/fr/README.md) relie chaque théorème à son énoncé Lean et à son guide de vérification. Les fichiers de preuve et les éventuels certificats de calcul accompagnent le texte correspondant.
+
+## Versions et citations
+
+L’[historique des publications](history.md) recense les versions archivées. Lorsqu’une prépublication paraît en revue, les deux références figurent dans la même notice. Pour citer un résultat, reprendre les auteurs, le titre et le DOI de la version consultée.
+
+## Licences
+
+Les textes et les données de recherche originaux sont sous licence CC BY 4.0 et le code original sous licence MIT. Pour les éléments tiers, consulter la [licence](../LICENSE) et les mentions propres à chaque dossier.

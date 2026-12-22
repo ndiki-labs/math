@@ -1,16 +1,14 @@
 cff-version: 1.2.0
 title: "NDIKI Labs Mathematics"
-message: "Please cite the specific paper or proof materials and the version used."
+message: "For a mathematical result, please cite the authors and version DOI listed in the publication catalogue."
 type: dataset
 authors:
   - family-names: "Hissibini"
     given-names: "Christian"
     affiliation: "NDIKI Labs"
-repository-code: "https://github.com/ndiki-labs/math-publications"
+repository-code: "https://github.com/ndiki-labs/math"
 keywords:
-  - ramsey-theory
-  - graph-theory
-  - erdos-problems
-  - formal-verification
-  - lean4
-  - episteme
+  - mathematics
+  - mathematical-research
+  - formal-proofs
+  - reproducible-research

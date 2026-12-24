@@ -22,6 +22,7 @@ open C13Order49JointShoreRoutes (Same)
 open C13BipartiteBlock (StableCap)
 open scoped BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 set_option maxRecDepth 16384
 
 macro "thresholdContact%" name:ident : term =>

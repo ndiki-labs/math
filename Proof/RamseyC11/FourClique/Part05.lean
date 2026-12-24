@@ -4,6 +4,8 @@ import all RamseyC11.FourClique.Part03
 import all RamseyC11.FourClique.Part04
 import all RamseyC11.CliqueEarChecking
 
+import all RamseyC11.FourClique.Part05Segment001
+import all RamseyC11.FourClique.Part05Segment002
 import all RamseyC11.FourClique.Part05Segment003
 
 

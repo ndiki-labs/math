@@ -78,8 +78,8 @@ theorem contains (G : Graph 23) (linked : G.IsTwoConnected) (dense : 112≤G.edg
   have capSmall : G.edgeCountIn out≤C8SmallExteriorCap.cap norm.length := by
     rw [normLen]
     exact C8SmallExteriorCap.actual G out nd (by omega) absent
-  have profileIn : norm∈catalogue (contactCap m) (23-m) 0 := by
-    have lim (c : Nat) (mem : c∈contacts) : c≤contactCap m := by
+  have profileIn : norm∈catalogue (C8Order23Geometry.contactCap m) (23-m) 0 := by
+    have lim (c : Nat) (mem : c∈contacts) : c≤C8Order23Geometry.contactCap m := by
       obtain ⟨v,hv,rfl⟩ := List.mem_map.mp mem
       exact contact_bound G f lo once rim longest absent (away v hv)
     have use := C8ExteriorProfile.profile _ contacts lim

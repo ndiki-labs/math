@@ -134,7 +134,7 @@ theorem recruit_fan_class {N m g b t h L u D : Nat}
         have absent := (mem_missing colour other W (bad i) j).mp hj
         apply (mem_contacts colour wanted W (bad i) j).mpr
         exact (cutPalette side _ (badSide i) j).resolve_right absent
-      have count := ((List.nodup_finRange g).filter (fun j => decide (colour (bad i) (W j)≠other))).length_le_of_subset subset
+      have count := (List.Nodup.length_le_of_subset ((List.nodup_finRange g).filter (fun j => decide (colour (bad i) (W j)≠other)))) subset
       exact Nat.le_trans count (contactCap i)
     exact ⟨bad,injective,badSide,contactCap,defectCap⟩
   let anchors := fun side => Classical.choose (each side)

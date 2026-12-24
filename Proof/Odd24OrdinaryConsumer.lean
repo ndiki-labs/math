@@ -14,6 +14,7 @@ import all Even22OrdinaryShort
 namespace Erdos556External.Odd24OrdinaryConsumer
 open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension Odd24OrdinaryLongNumbers
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "c53OrdinaryHistory%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Even22OrdinaryShort name.getId))

@@ -22,6 +22,7 @@ macro "odd73TriangleEightFact%" name:ident : term =>
 
 private abbrev Band := (odd73TriangleEightFact% Erdos556External.ShortOutsideEight.Band)
 
+set_option maxHeartbeats 0 in
 theorem shorten_eight {V:Type u} [Fintype V] {p q δ:Nat} (G:SimpleGraph V)
     (minimumDegree:∀v,δ ≤ TwoPathExtension.degree G.Adj v)
     (margin:Fintype.card V+6 ≤ 4*δ) (pathLong : 12≤p) (stock : p+15≤2*δ)

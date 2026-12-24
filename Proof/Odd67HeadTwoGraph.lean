@@ -23,6 +23,7 @@ open Odd67Cuts (headSurplus headSurplus_bounds)
 open SeparatorGeometry (ComponentPath)
 open ActualCoreComponents
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 private noncomputable abbrev d {m : Nat} {colour : Erdos556.EdgeColouring (8*m+1)}
     {sym : ∀ x y,colour x y=colour y x} {c : Fin 3}

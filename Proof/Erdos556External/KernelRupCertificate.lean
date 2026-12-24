@@ -1,5 +1,5 @@
 module
-import Std.Sat.CNF.Basic
+import Std
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! Private structural RUP certificate checker, chosen for the C5 obligation.
@@ -10,6 +10,25 @@ namespace Erdos556External.KernelRupCertificate
 set_option autoImplicit false
 abbrev Literal := Nat × Bool
 abbrev Clause := List Literal
+
+/-- The C5 certificates store each clause as a list of edge labels and
+signs, as in the Lean 4.34.1 archive. Keeping that representation local
+allows the proof to read the original table without a conversion. -/
+structure CycleFormula where
+  clauses : Array Clause
+
+def CycleFormula.evalClause (a : Nat → Bool) (xs : Clause) : Bool :=
+  xs.any fun x => a x.1 == x.2
+
+def CycleFormula.eval (a : Nat → Bool) (f : CycleFormula) : Bool :=
+  f.clauses.all (CycleFormula.evalClause a)
+
+def CycleFormula.Sat (a : Nat → Bool) (f : CycleFormula) : Prop :=
+  f.eval a = true
+
+def CycleFormula.Unsat (f : CycleFormula) : Prop :=
+  ∀ a : Nat → Bool, f.eval a = false
+
 
 def negate (lit : Literal) : Literal := (lit.1,!lit.2)
 
@@ -164,7 +183,7 @@ theorem check_contradiction (formula : Array Clause) (certificate : List Step)
         exact ih _ next a (model_push formula step.clause a model learned)
     · simp [check,passed] at accepted
 
-theorem check_sound (cnf : Std.Sat.CNF Nat) (certificate : List Step)
+theorem check_sound (cnf : CycleFormula) (certificate : List Step)
     (accepted : check cnf.clauses certificate = true) : cnf.Unsat := by
   intro a
   apply Bool.eq_false_of_ne_true

@@ -16,6 +16,7 @@ macro "weightedFourLedger%" : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.TwoPathExtension
     `Erdos556External.TwoPathExtension.four_sets_bound))
 
+set_option maxHeartbeats 1200000 in
 theorem recruit {V : Type u} [Fintype V] {p q a : Nat} (G : SimpleGraph V)
     (P : Path G.Adj (p+1)) (Q : Path G.Adj (q+1)) (apart : ∀ i j,P.vertex i≠Q.vertex j)
     (noDetour : ¬OutsideExtension P Q) (qLong : 7≤q) (wide : 4≤a)

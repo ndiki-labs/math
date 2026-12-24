@@ -107,7 +107,7 @@ theorem recruit {n : Nat} (G : Graph n) (part : Fin n→Bool)
             intro y hy
             have edge : G.adj a y=true := (List.mem_filter.mp hy).2
             exact List.mem_filter.mpr ⟨absent y hy,by simpa using (proper a y edge).symm⟩
-          have estimate := (tDistinct.filter (fun b=>G.adj a b)).length_le_of_subset subset
+          have estimate := (List.Nodup.length_le_of_subset (tDistinct.filter (fun b=>G.adj a b))) subset
           change near.length≤_ at estimate
           omega
         obtain ⟨x,hx,fresh⟩ := new

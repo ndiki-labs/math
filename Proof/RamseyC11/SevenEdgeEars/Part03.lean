@@ -1,6 +1,8 @@
 module
 import all RamseyC11.CliqueEarChecking
 
+import all RamseyC11.SevenEdgeEars.Part03Segment001
+import all RamseyC11.SevenEdgeEars.Part03Segment002
 import all RamseyC11.SevenEdgeEars.Part03Segment003
 
 

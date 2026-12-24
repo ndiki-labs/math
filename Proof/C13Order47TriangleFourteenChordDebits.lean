@@ -13,6 +13,7 @@ open C13Order45MaxChord (Pick candidates)
 open C12ShortCircumference (relation)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 def relevant (c : Nat) : Prop := c∈([6, 7, 13, 14, 20, 21, 27, 28, 34, 35, 41, 42, 48, 49, 56] : List Nat)
 instance (c : Nat) : Decidable (relevant c) := by unfold relevant;infer_instance

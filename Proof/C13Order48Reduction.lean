@@ -27,6 +27,7 @@ set_option maxRecDepth 16384
 macro "order48Plain%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `C13HeavyMixedBudget name.getId))
 
+set_option maxHeartbeats 0 in
 theorem twoPentagons (G : Graph 48) (r : Rim G 5)
     (short : MissingShorterOdd G 5) (dense : floorAt 48≤G.edgeCount)
     (stable : StableCap (relation G) 20) (avoid : ¬G.ContainsCycle 13) :

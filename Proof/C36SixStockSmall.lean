@@ -72,6 +72,7 @@ private def five : List StockPlan := [
   ⟨[1, 2, 3, 4, 5], [1, 6, 15], [((1,5), [some 0, some 2, some 3, some 1, none, some 5, some 4, some 6])]⟩
 ]
 
+set_option maxHeartbeats 0 in
 private def six : List (Finset (Fin 16) × StockPlan) := [
   ( {}, ⟨[0, 1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [((0,4), [some 0, none, some 4, some 1, some 2, some 3, some 5, some 6]), ((0,5), [some 0, none, some 5, some 1, some 2, some 3, some 4, some 6]), ((1,5), [some 0, some 1, none, some 5, some 2, some 3, some 4, some 6])]⟩),
   ( {1}, ⟨[0, 1, 2, 3, 4, 5], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [((0,4), [some 0, none, some 4, some 1, some 2, some 3, some 5, some 6]), ((0,5), [some 0, none, some 5, some 1, some 2, some 3, some 4, some 6]), ((1,5), [some 0, some 1, none, some 5, some 2, some 3, some 4, some 6])]⟩),

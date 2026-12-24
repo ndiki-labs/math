@@ -10,6 +10,7 @@ open scoped Classical BigOperators
 set_option autoImplicit false
 universe u
 
+set_option maxHeartbeats 0 in
 theorem exclude {V : Type u} [Fintype V] {p δ : Nat} (G : SimpleGraph V)
     (minimum : ∀ x,δ≤degree G.Adj x) (margin : Fintype.card V+9≤4*δ) (stock : 45≤δ)
     (P : Path G.Adj (p+1)) (Q : Path G.Adj 4)

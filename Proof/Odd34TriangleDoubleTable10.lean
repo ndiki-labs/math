@@ -39,6 +39,7 @@ inductive Result (q : Nat) where
   | impossible (cert : Certificate q (q+1+2))
   | transfer (source : Fin (q+1)) (close : Fin 4→Certificate q (q+1+3))
 
+set_option maxHeartbeats 0 in
 def data : (q : Nat)→Nat→Nat→Nat→Result q
   | 5,5,21,0 => .transfer 3 (fun r=>[.detour2 (fun i=>[0,1,2,6,8,3,4,5][i.val]),.detour2 (fun i=>[0,1,2,3,8,7,4,5][i.val]),.detour2 (fun i=>[0,1,8,3,2,7,4,5][i.val]),.triangle 3 2 8][r.val])
   | 5,5,37,0 => .transfer 3 (fun r=>[.detour2 (fun i=>[0,1,2,6,8,3,4,5][i.val]),.detour1 (fun i=>[0,1,2,3,8,7,5][i.val]),.detour1 (fun i=>[0,1,8,3,2,7,5][i.val]),.triangle 3 2 8][r.val])

@@ -1,4 +1,5 @@
 module
+import all Init.Data.List.SplitOn.Basic
 import all RamseyC11.BlockBounds.Part01
 
 section
@@ -64,6 +65,7 @@ private theorem rootedPair_incompatible {G : Graph n}
         · exact ha
         · exact hb)
 
+set_option maxHeartbeats 12000000 in
 private def tailRootData : Nat → Nat → List Nat
   | 12, 4 => [
       32, 69, 0, 22, 83, 108, 0, 82, 57, 0, 17, 48, 31, 0, 70, 95, 45, 0, 23, 4,

@@ -3996,9 +3996,9 @@ private theorem SevenCliqueCore.exterior_cap {G : Graph n} (E : SevenCliqueCore 
   exact E.seed.profile_le_cap E.valid p apart
 
 private theorem SevenCliqueCore.degree_eq {G : Graph n} (E : SevenCliqueCore G) (i : Fin 10) :
-    G.degreeIn (labelList E.label) (E.label i) = coreDegree E.code i := by
+    G.degreeIn (labelList E.label) (E.label i) = K7EarCertificates.coreDegree E.code i := by
   classical
-  unfold Graph.degreeIn labelList coreDegree
+  unfold Graph.degreeIn labelList K7EarCertificates.coreDegree
   rw [List.countP_map]
   apply List.countP_congr
   intro j _

@@ -151,7 +151,7 @@ theorem near_bound {m : Nat} (large : 6≤m) (colour : Erdos556.EdgeColouring (8
       (List.filter_sublist.trans List.erase_sublist) independent fewer
     have mon : (A.filter (fun w=>decide (touched w))).length≤
         (W.filter (fun w=>decide (touched w))).length :=
-      (ndA.filter _).length_le_of_subset (fun w hw =>
+      (List.Nodup.length_le_of_subset (ndA.filter _)) (fun w hw =>
         List.mem_filter.mpr ⟨subA (List.mem_filter.mp hw).1,(List.mem_filter.mp hw).2⟩)
     have deleted := (List.perm_cons_erase zIn).countP_eq (fun w=>decide (touched w))
     simp only [List.countP_cons,List.countP_eq_length_filter] at deleted

@@ -3,6 +3,18 @@ import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.EightEdgeEars.Part04
 import all RamseyC11.EightEdgeEars.Part05
 
+import all RamseyC11.EightEdgeEars.Part06Segment001
+import all RamseyC11.EightEdgeEars.Part06Segment002
+import all RamseyC11.EightEdgeEars.Part06Segment003
+import all RamseyC11.EightEdgeEars.Part06Segment004
+import all RamseyC11.EightEdgeEars.Part06Segment005
+import all RamseyC11.EightEdgeEars.Part06Segment006
+import all RamseyC11.EightEdgeEars.Part06Segment007
+import all RamseyC11.EightEdgeEars.Part06Segment008
+import all RamseyC11.EightEdgeEars.Part06Segment009
+import all RamseyC11.EightEdgeEars.Part06Segment010
+import all RamseyC11.EightEdgeEars.Part06Segment011
+import all RamseyC11.EightEdgeEars.Part06Segment012
 import all RamseyC11.EightEdgeEars.Part06Segment013
 
 

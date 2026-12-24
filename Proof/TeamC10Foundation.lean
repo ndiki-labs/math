@@ -477,7 +477,8 @@ theorem cycle {n r k base t budget : Nat} (G : Graph n) {A S B : Finset (Fin n)}
   have degree (v : V) : K.degree v=G.degreeIn W.toList v.val := by
     rw [←card_neighborSet_eq_degree]
     refine Eq.trans ?_ (family_degree G W.toList W.nodup_toList v)
-    exact Fintype.card_congr (Equiv.refl _)
+    unfold Erdos556External.TwoPathExtension.degree
+    exact congrArg (@Fintype.card _) (Subsingleton.elim _ _)
   have enoughA (v : V) (inX : v∈X) : base ≤ K.degree v := by
     have d0 := onA v.val ((xMem _).mp inX)
     rw [degree,C40SpliceRanking.degree_card]

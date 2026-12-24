@@ -3,6 +3,10 @@ import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.EightEdgeEars.Part04
 import all RamseyC11.EightEdgeEars.Part05
 
+import all RamseyC11.EightEdgeEars.Part06Segment001
+import all RamseyC11.EightEdgeEars.Part06Segment002
+import all RamseyC11.EightEdgeEars.Part06Segment003
+import all RamseyC11.EightEdgeEars.Part06Segment004
 import all RamseyC11.EightEdgeEars.Part06Segment005
 
 

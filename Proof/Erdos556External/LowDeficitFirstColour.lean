@@ -20,6 +20,7 @@ macro "lowDeficitFact%" name:ident : term =>
 macro "longRemainderFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.ShortRemainderDensityTransfer name.getId))
 
+set_option maxHeartbeats 0 in
 theorem near_bound {m : Nat} (large : 87≤m) (upper : m≤111) (colour : Erdos556.EdgeColouring (8*m+1))
     (sym : ∀ x y,colour x y=colour y x) (c : Fin 3)
     (absence : ¬MonochromaticCycle (2*m+1) colour) (S : Stop colour c)
@@ -157,7 +158,7 @@ theorem near_bound {m : Nat} (large : 87≤m) (upper : m≤111) (colour : Erdos5
       ndW kept (fun _ member=>List.erase_subset (List.mem_filter.mp member).1) loss
     have subset : (A.filter (fun w=>decide (touched w))).length≤
         (W.filter (fun w=>decide (touched w))).length :=
-      (ndA.filter _).length_le_of_subset (fun w member=>
+      (List.Nodup.length_le_of_subset (ndA.filter _)) (fun w member=>
         List.mem_filter.mpr ⟨subA (List.mem_filter.mp member).1,(List.mem_filter.mp member).2⟩)
     change _≤contacted.length+8 at touches
     have countedA := (lowDeficitFact% Erdos556External.ShortRemainderFirstColour.selected_row_bound)

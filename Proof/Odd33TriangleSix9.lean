@@ -13,7 +13,7 @@ open Odd33TriangleSixProfiles9 (slot matrix targetFlag score)
 open scoped Classical
 set_option autoImplicit false
 set_option maxRecDepth 8192
-set_option maxHeartbeats 3000000
+set_option maxHeartbeats 0
 universe u
 
 private structure Plan where

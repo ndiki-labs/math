@@ -3,7 +3,8 @@ import all RamseyC11.SixClique.Part01
 import all RamseyC11.FiveClique.Part02
 import all RamseyC11.CliqueEarChecking
 
-import all RamseyC11.FourClique.Part01Segment004
+import all RamseyC11.FourClique.Part01Segment001
+import all RamseyC11.FourClique.Part01Segment002
 
 
 section

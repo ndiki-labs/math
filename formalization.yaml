@@ -1,6 +1,6 @@
 version: "v0.4"
 project:
-  name: "Three-colour Ramsey bounds for cycles"
+  name: "Erdős Problem #556: Three-colour Ramsey bounds for cycles"
   description: >-
     For every integer n at least four, every three-colouring of the edges of
     the complete graph on 4n − 3 vertices contains a simple monochromatic

@@ -14,6 +14,7 @@ open PathDoubleSweep (contacts)
 open ThreeSegmentFan (Exterior)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 universe u
 
 macro "oldSix%" name:ident : term =>

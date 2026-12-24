@@ -4,6 +4,21 @@ import all RamseyC11.CliqueEarChecking
 import all RamseyC11.FiveClique.Part02
 import all RamseyC11.TriangleFree.Part01
 
+import all RamseyC11.EightEdgeEars.Part04Segment001
+import all RamseyC11.EightEdgeEars.Part04Segment002
+import all RamseyC11.EightEdgeEars.Part04Segment003
+import all RamseyC11.EightEdgeEars.Part04Segment004
+import all RamseyC11.EightEdgeEars.Part04Segment005
+import all RamseyC11.EightEdgeEars.Part04Segment006
+import all RamseyC11.EightEdgeEars.Part04Segment007
+import all RamseyC11.EightEdgeEars.Part04Segment008
+import all RamseyC11.EightEdgeEars.Part04Segment009
+import all RamseyC11.EightEdgeEars.Part04Segment010
+import all RamseyC11.EightEdgeEars.Part04Segment011
+import all RamseyC11.EightEdgeEars.Part04Segment012
+import all RamseyC11.EightEdgeEars.Part04Segment013
+import all RamseyC11.EightEdgeEars.Part04Segment014
+import all RamseyC11.EightEdgeEars.Part04Segment015
 import all RamseyC11.EightEdgeEars.Part04Segment016
 
 

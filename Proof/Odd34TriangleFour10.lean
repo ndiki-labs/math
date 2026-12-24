@@ -66,6 +66,7 @@ theorem outside_count {V : Type u} [Fintype V] {p q δ : Nat}
   have low := minimum (Q.vertex j)
   omega
 
+set_option maxHeartbeats 0 in
 private theorem route {V : Type u} {p : Nat} (G : SimpleGraph V)
     (P : Path G.Adj (p+1)) (Q : Path G.Adj 5) (apart : ∀ i j,P.vertex i≠Q.vertex j)
     (x y : Exterior P Q apart) (distinct : x≠y) (x1 : G.Adj (Q.vertex 1) x.val.val)

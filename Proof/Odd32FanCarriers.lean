@@ -7,6 +7,7 @@ open PathDoubleSweep (contacts)
 set_option autoImplicit false
 universe u
 
+set_option maxHeartbeats 1200000 in
 private theorem forward {V : Type u} {p : Nat} (G : SimpleGraph V)
     (P : Path G.Adj (p+1)) (x y z u v : V) (noStandard : ¬Extends P)
     (xo : ∀ i,P.vertex i≠x) (yo : ∀ i,P.vertex i≠y) (zo : ∀ i,P.vertex i≠z)

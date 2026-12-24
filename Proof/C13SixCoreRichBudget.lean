@@ -15,6 +15,7 @@ open C13SixReturnCredit (credit at_least)
 open C12ShortCircumference (relation)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 set_option maxRecDepth 16384
 
 private theorem four {n : Nat} {G : Graph n} {H L : Finset (Fin n)} {a : Fin n}

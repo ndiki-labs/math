@@ -1,7 +1,6 @@
 module
 import all RamseyC11.CliqueEarChecking
 
-import all RamseyC11.SevenEdgeEars.Part01Segment005
 
 
 section

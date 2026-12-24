@@ -12,6 +12,7 @@ namespace Erdos556External.Odd59FirstCeiling
 
 open RamseyC9 SimpleGraph EdgeDeficitBudget ShortRemainderDense LowDeficitRemainder
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 private theorem selected_weight {V : Type} (xs : List V) (f : V→Nat) (k : Nat) :
     k*(xs.filter (fun v=>decide (k≤f v))).length≤(xs.map f).sum := by
@@ -245,7 +246,7 @@ theorem near_bound {m : Nat} (large : 59≤m) (upper : m≤64) (colour : Erdos55
     have kept : good.Nodup := (ndW.erase z).filter _
     have subset : (A.filter (fun w=>decide (touched w))).length≤
         (W.filter (fun w=>decide (touched w))).length :=
-      (ndA.filter _).length_le_of_subset (fun w member=>
+      (List.Nodup.length_le_of_subset (ndA.filter _)) (fun w member=>
         List.mem_filter.mpr ⟨subA (List.mem_filter.mp member).1,(List.mem_filter.mp member).2⟩)
     have countedA := (lowerHeadDeficitFact% Erdos556External.ShortRemainderFirstColour.selected_row_bound)
       A (G.degreeIn (pool sides)) touched countA countZero

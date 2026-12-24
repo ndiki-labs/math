@@ -834,9 +834,9 @@ private theorem SeedHost.exterior_degree {G : Graph n} (E : SeedHost G) (x : Fin
   rfl
 
 private theorem SeedHost.degree_eq {G : Graph n} (E : SeedHost G) (i : Fin 10) :
-    G.degreeIn (labelList E.label) (E.label i) = coreDegree E.code i := by
+    G.degreeIn (labelList E.label) (E.label i) = K6EarCores.coreDegree E.code i := by
   classical
-  unfold Graph.degreeIn labelList coreDegree
+  unfold Graph.degreeIn labelList K6EarCores.coreDegree
   rw [List.countP_map]
   apply List.countP_congr
   intro j _

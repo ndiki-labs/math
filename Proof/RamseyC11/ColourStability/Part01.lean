@@ -3117,12 +3117,12 @@ private theorem opposite_neighbour_counts (paint : TwoColouring n)
     (paint.graph hsym c).neighbourCountOn side x +
       (paint.graph hsym (!c)).neighbourCountOn side x = m := by
   classical
-  rw [Graph.neighbourCountOn_eq_countP, Graph.neighbourCountOn_eq_countP]
+  rw [RamseyC9.Graph.neighbourCountOn_eq_countP, RamseyC9.Graph.neighbourCountOn_eq_countP]
   have hp : (paint.graph hsym (!c)).neighbourProfile side x =
       fun j => !(paint.graph hsym c).neighbourProfile side x j := by
     funext j
     cases h : paint x (side j) <;> cases c <;>
-      simp [Graph.neighbourProfile, TwoColouring.graph, hfresh j, h]
+      simp [RamseyC9.Graph.neighbourProfile, TwoColouring.graph, hfresh j, h]
   rw [hp]
   simpa using (List.length_eq_countP_add_countP
     ((paint.graph hsym c).neighbourProfile side x) (l := List.finRange m)).symm

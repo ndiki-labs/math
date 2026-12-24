@@ -40,6 +40,7 @@ private def reversed {V : Type u} {q : Nat} (G : SimpleGraph V) (Q : Path G.Adj 
     rw [first,last] at edge
     exact edge⟩
 
+set_option maxHeartbeats 0 in
 private theorem no_nine {V : Type u} [Fintype V] {p δ : Nat} (G : SimpleGraph V)
     (minimumDegree : ∀ v,δ≤TwoPathExtension.degree G.Adj v)
     (margin : Fintype.card V+4≤4*δ) (pathLong : 11≤p) (strong : 34≤δ) (roof : p≤37)

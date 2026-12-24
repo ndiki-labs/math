@@ -38,7 +38,7 @@ theorem dense_colour (colour : Erdos556.EdgeColouring 19) (symm : ∀ u v,colour
         · have reverse : ¬a<b := not_lt_of_ge (x ▸ y ▸ Fin.le_of_lt ord)
           simpa [hole,reverse] using (Prod.ext y.symm x.symm : e=(b,a))
       simpa using eq
-    exact (edgePairs19_nodup.filter _).length_le_of_subset one
+    exact (List.Nodup.length_le_of_subset (edgePairs19_nodup.filter _)) one
   let count (c : Fin 3) (L : List (Fin 19 × Fin 19)) := L.countP fun e=>decide (paint e=c)
   have total (L : List (Fin 19 × Fin 19)) :
       count red L+count green L+(L.filter bad).length=L.length := by

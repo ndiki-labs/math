@@ -59,6 +59,7 @@ private def Valid (D : Plan) : Prop :=
 private instance (D : Plan) : Decidable (Valid D) := by unfold Valid StrictMono; infer_instance
 
 
+set_option maxHeartbeats 0 in
 def leafPlans : List Plan := [
   ⟨{1,2,3,5,6,7}, 0, [1, 2, 3, 4, 6], [3, 4, 2, 1, 0, 6], [((1,6),[some 0,some 6,none,some 1,some 2,some 3,some 5]),((2,6),[some 0,some 6,none,some 2,some 3,some 4,some 5]),((3,6),[some 0,some 6,none,some 3,some 2,some 4,some 5]),((4,6),[some 0,some 6,none,some 4,some 2,some 3,some 5])]⟩,
   ⟨{1,3,4,5,7,8,10}, 0, [1, 2, 3, 4, 6], [2, 1, 4, 3, 0, 6], [((1,6),[some 0,some 6,none,some 1,some 2,some 3,some 4,some 5]),((2,6),[some 0,some 6,none,some 2,some 1,some 4,some 5]),((3,6),[some 0,some 6,none,some 3,some 2,some 1,some 4,some 5]),((4,6),[some 0,some 6,none,some 4,some 1,some 2,some 5])]⟩,

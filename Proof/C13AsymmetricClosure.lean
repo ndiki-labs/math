@@ -62,7 +62,7 @@ theorem cycle (colour : EdgeColouring 49) (symm : ∀ x y,colour x y=colour y x)
       have heavy : 2≤(neighbours X colour green h).length := by omega
       exact data.2.1 (by simp [V,data.1,heavy])
     apply le_trans _ atMost
-    apply (nd.filter _).length_le_of_subset
+    apply (List.Nodup.length_le_of_subset (nd.filter _))
     intro x hx
     have edge : x∈A0 ∧ colour h x=green := by simpa [neighbours] using hx
     have belongs : x∈X := List.mem_append_left P.T (inside edge.1)

@@ -4,7 +4,6 @@ import all RamseyC11.CliqueEarChecking
 import all RamseyC11.FiveClique.Part02
 import all RamseyC11.TriangleFree.Part01
 
-import all RamseyC11.EightEdgeEars.Part04Segment009
 
 
 section
@@ -2008,7 +2007,7 @@ structure RawPath (m : Nat) where
   support : Nat
 
 def RawPath.checked (w : RawPath m) : Bool :=
-  originalPathCheck (packedGraph w.support) w.length w.first w.last w.word
+  _root_.RamseyC11.CliqueProfiles.checkWord (packedGraph w.support) w.length w.first w.last w.word
 
 def RawPath.certify (w : RawPath m) (ok : w.checked = true) : WordWitness m :=
   ⟨w.word, w.length, w.first, w.last, w.support, ok⟩

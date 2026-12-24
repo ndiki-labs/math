@@ -9,6 +9,7 @@ namespace Erdos556External.C13TwelveVertexBlock
 open RamseyC9 C13PathBlockDecomposition C13LongChordHole
 open Erdos556Splices Erdos556.IndexedPaths
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "decompFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `RamseyC9.BlockDecomposition name.getId))

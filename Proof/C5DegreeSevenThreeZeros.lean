@@ -9,7 +9,7 @@ open RamseyC12 C12ShortCircumference C5ArrangeMatching
 open C5NeighbourhoodReserve C5NeighbourhoodBudget C5ExteriorSideCounts C5ThreeZeroProfiles
 open scoped BigOperators
 set_option autoImplicit false
-set_option maxHeartbeats 400000
+set_option maxHeartbeats 0
 
 theorem excluded (G : Graph 17) (v : Fin 17) (avoid : ¬ G.ContainsCycle 5)
     (dense : 46 ≤ G.edgeCount)
@@ -144,9 +144,15 @@ theorem excluded (G : Graph 17) (v : Fin 17) (avoid : ¬ G.ContainsCycle 5)
           (H.symmetric eab) ebc eac
     · exact path a b c ab ac bc named eab eac
         (H.symmetric (forced c a b cz az bz ac.symm bc.symm ab (fun edge => eac (H.symmetric edge))))
-  · exact path a c b ac ab bc.symm (by rw [named]; ext x; simp only [Finset.mem_insert, Finset.mem_singleton]; tauto)
-      (forced a b c az bz cz ab ac bc eab) eab
-      (H.symmetric (forced b a c bz az cz ab.symm bc ac (fun edge => eab (H.symmetric edge))))
+  · have namedACB : Z = {a,c,b} := by
+      rw [named]
+      ext x
+      simp only [Finset.mem_insert, Finset.mem_singleton]
+      tauto
+    have edgeAC : H.Adj a c := forced a b c az bz cz ab ac bc eab
+    have edgeBC : H.Adj b c := forced b a c bz az cz ab.symm bc ac (fun edge => eab (H.symmetric edge))
+    have edgeCB : H.Adj c b := H.symmetric edgeBC
+    exact path a c b ac ab bc.symm namedACB edgeAC eab edgeCB
 
 end Erdos556External.C5DegreeSevenThreeZeros
 

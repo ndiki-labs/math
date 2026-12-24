@@ -2,7 +2,6 @@ module
 import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.EightEdgeEars.Part06
 
-import all RamseyC11.EightEdgeEars.Part10Segment011
 
 
 section

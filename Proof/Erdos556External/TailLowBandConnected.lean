@@ -195,6 +195,7 @@ open scoped Classical
 set_option autoImplicit false
 universe u v
 
+set_option maxHeartbeats 0 in
 theorem allocate_chain {N : Nat} (m : Nat) (positive : 0 < m)
     (vertices : List (Fin N)) (verticesDistinct : vertices.Nodup)
     (colour : EdgeColouring N) (symmetric : ∀ x y,colour x y=colour y x) (c : Fin 3)

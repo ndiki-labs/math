@@ -127,7 +127,7 @@ theorem recruit {N m : Nat} (seven : 7≤m) (many : 8*m+1≤N)
       have info : z∈stock ∧ colour w z=green := by simpa [neighbours] using hz
       simpa [neighbours] using And.intro (inside info.1) info.2
     have wGreen : (neighbours stock colour green w).length≤1 :=
-      Nat.le_trans ((stockND.filter _).length_le_of_subset sub) small
+      Nat.le_trans ((List.Nodup.length_le_of_subset (stockND.filter _)) sub) small
     have yGreen := CliqueForestRedPools.no_green_count colour green stock y (fun a ha => greenFree y hy a (inside ha))
     have budget := CliqueForestRedPools.common_red_budget colour red green blue rg rb gb stock w y
       (blueCap w (firstInside hw)) (blueCap y (lastInside hy))

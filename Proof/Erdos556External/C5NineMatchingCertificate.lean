@@ -1,5 +1,5 @@
 module
-import Std.Tactic.BVDecide.LRAT.Checker
+import all Erdos556External.KernelRupCertificate
 import all Erdos556.Statement
 
 /-! Christian Hissibini, private candidate. A Boolean variable records
@@ -7,7 +7,8 @@ the first colour of an allowed edge of the complete multipartite graph
 with shores 2,2,2,2,1. Every clause comes from an actual pentagon. -/
 namespace Erdos556External.C5NineMatchingCertificate
 
-open Erdos556 Std.Sat
+open Erdos556
+open KernelRupCertificate (Clause CycleFormula)
 set_option autoImplicit false
 
 def Allowed (a b : Fin 9) : Prop := a.val/2≠b.val/2
@@ -49,17 +50,17 @@ private theorem assignment_at_edge (colour : EdgeColouring 9)
     rw [Nat.min_comm,Nat.max_comm]
   rw [swap,ordered_index colour b a (by omega),sym b a]
 
-def clause (w : Witness) (sign : Bool) : CNF.Clause Nat :=
+def clause (w : Witness) (sign : Bool) : Clause :=
   (List.finRange 5).map fun i => (edgeNumber (w.val i) (w.val (next i)),sign)
 
-def formula (cycles : Array Witness) : CNF Nat :=
+def formula (cycles : Array Witness) : CycleFormula :=
   ⟨(cycles.toList.flatMap fun w => [clause w false,clause w true]).toArray⟩
 
 private theorem clause_satisfied (colour : EdgeColouring 9) (w : Witness) (sign : Bool)
     (witness : ∃ i, assignment colour (edgeNumber (w.val i) (w.val (next i)))=sign) :
-    (clause w sign).eval (assignment colour)=true := by
+    CycleFormula.evalClause (assignment colour) (clause w sign)=true := by
   obtain ⟨i,same⟩ := witness
-  simp only [clause,CNF.Clause.eval,List.any_map,List.any_eq_true]
+  simp only [clause,CycleFormula.evalClause,List.any_map,List.any_eq_true]
   exact ⟨i,List.mem_finRange _,by simp [same]⟩
 
 theorem of_unsat (cycles : Array Witness) (unsat : (formula cycles).Unsat) : TwoColourBound := by
@@ -71,11 +72,11 @@ theorem of_unsat (cycles : Array Witness) (unsat : (formula cycles).Unsat) : Two
     apply Classical.byContradiction
     intro noWitness
     exact absent ⟨w,c,fun i => Classical.byContradiction fun ne => noWitness ⟨i,ne⟩⟩
-  have negative (w : Witness) : (clause w false).eval (assignment colour)=true := by
+  have negative (w : Witness) : CycleFormula.evalClause (assignment colour) (clause w false)=true := by
     obtain ⟨i,ne⟩ := witness w 0
     apply clause_satisfied
     exact ⟨i,by simp only [assignment_at_edge colour symmetrical,ne,decide_false]⟩
-  have positive (w : Witness) : (clause w true).eval (assignment colour)=true := by
+  have positive (w : Witness) : CycleFormula.evalClause (assignment colour) (clause w true)=true := by
     obtain ⟨i,ne⟩ := witness w 1
     have notTwo := missing _ _ (w.property.2 i)
     have options : ∀ c : Fin 3, c≠1 → c≠2 → c=0 := by decide
@@ -83,7 +84,7 @@ theorem of_unsat (cycles : Array Witness) (unsat : (formula cycles).Unsat) : Two
     apply clause_satisfied
     exact ⟨i,by simp only [assignment_at_edge colour symmetrical,zero,decide_true]⟩
   have model : (formula cycles).Sat (assignment colour) := by
-    simp only [CNF.Sat,CNF.eval,formula,List.all_toArray,List.all_flatMap,List.all_eq_true]
+    simp only [CycleFormula.Sat,CycleFormula.eval,formula,List.all_toArray,List.all_flatMap,List.all_eq_true]
     intro w _ C mem
     simp only [List.mem_cons,List.not_mem_nil,or_false] at mem
     rcases mem with rfl | rfl

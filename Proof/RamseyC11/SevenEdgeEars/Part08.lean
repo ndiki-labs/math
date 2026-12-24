@@ -4,6 +4,10 @@ import all RamseyC11.SevenEdgeEars.Part01
 import all RamseyC11.SevenEdgeEars.Part02
 import all RamseyC11.SevenEdgeEars.Part03
 
+import all RamseyC11.SevenEdgeEars.Part08Segment001
+import all RamseyC11.SevenEdgeEars.Part08Segment002
+import all RamseyC11.SevenEdgeEars.Part08Segment003
+import all RamseyC11.SevenEdgeEars.Part08Segment004
 import all RamseyC11.SevenEdgeEars.Part08Segment005
 
 

@@ -150,7 +150,7 @@ theorem component_of_side {V : Type u} [Finite V] (G : SimpleGraph V)
   have stay (x y : ↥(Qᶜ)) (reach : J.Reachable (includeSide x) (includeSide y)) :
       L.Reachable x y := by
     obtain ⟨walk⟩ := reach
-    let T : Set ↥(Sᶜ) := fun v => H.connectedComponentMk (forget v)=C
+    let T : Set ↥(Sᶜ) := {v | H.connectedComponentMk (forget v)=C}
     have all (v : ↥(Sᶜ)) (visit : v∈walk.support) : v∈T := by
       have initialSegment := (walk.takeUntil v visit).reachable.map forget
       exact (ConnectedComponent.sound initialSegment).symm.trans (retained x)

@@ -97,7 +97,7 @@ theorem options_in_graph {n : Nat} (G : Graph n) (R S : Rim G 5)
     exact Bool.false_ne_true (none.symm.trans reverse)
   have number : (∑ i,(row (F i)).card)=count R S := by
     rw [symmetric R S]
-    unfold count
+    unfold C13PentagonCutMatching.count
     exact Finset.sum_congr rfl (fun i _=>congrArg Finset.card (shape i))
   obtain ⟨seven,eight⟩ := budgets F adjacent
   rw [number] at seven eight

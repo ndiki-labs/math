@@ -3,7 +3,7 @@ import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.EightEdgeEars.Part04
 import all RamseyC11.EightEdgeEars.Part05
 
-import all RamseyC11.EightEdgeEars.Part06Segment010
+import all RamseyC11.EightEdgeEars.Part06Segment006
 
 
 section

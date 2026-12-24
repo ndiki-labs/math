@@ -1,6 +1,7 @@
 module
 import all RamseyC11.TriangleSevenEarLifts
 
+import all RamseyC11.SevenEdgeEars.Part04Segment001
 import all RamseyC11.SevenEdgeEars.Part04Segment002
 
 

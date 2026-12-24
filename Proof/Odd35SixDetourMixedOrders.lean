@@ -12,6 +12,7 @@ private structure Record where
   direct : List (Fin 10)
   gain : List ((Fin 4×Fin 4)×List (Fin 10))
 
+set_option maxHeartbeats 0 in
 private def catalog : List Record := [
   ⟨{0,1,2,3,4},[],[
     ((0,1),[0,1,9,3,2,4,5,6]),

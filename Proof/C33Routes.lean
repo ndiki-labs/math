@@ -41,7 +41,7 @@ open PathDoubleSweep (contacts)
 open ThreeSegmentFan (Exterior)
 open scoped Classical BigOperators
 set_option autoImplicit false
-set_option maxHeartbeats 12000000
+set_option maxHeartbeats 0
 universe u
 
 macro "c33ThreeFanFact%" name:ident : term =>
@@ -347,6 +347,7 @@ open ThreeSegmentFan (Exterior)
 open Odd35LowPattern Odd34FanData Odd31ThreeFanData
 open scoped Classical
 set_option autoImplicit false
+set_option maxHeartbeats 0
 universe u
 
 macro "c33ThreeHistorical%" name:ident : term =>
@@ -429,6 +430,7 @@ namespace Erdos556External.C33ThreeDetour
 
 open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension
 set_option autoImplicit false
+set_option maxHeartbeats 0
 universe u
 
 theorem extend {V : Type u} [Fintype V] {p δ surplus links : Nat} (G : SimpleGraph V)
@@ -457,6 +459,7 @@ open ThreeSegmentFan (Exterior)
 open scoped Classical
 universe u
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "c33OrdinaryEightFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.ShortOutsideEight name.getId))
@@ -779,6 +782,7 @@ open SimpleGraph Erdos556 RamseyC9 Erdos556.OddWindows
 open GraphBicycles ActualOddBase ActualCoreComponents
 open PathExtension TwoPathExtension Even47Bicycle
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 theorem close_detour {V : Type} [Fintype V] {δ p q span : Nat} (G : SimpleGraph V)
     (minimum : ∀ v,δ≤degree G.Adj v) (margin : Fintype.card V+1≤4*δ)
@@ -839,6 +843,7 @@ namespace Erdos556External.C33Departure
 
 open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension
 set_option autoImplicit false
+set_option maxHeartbeats 0
 universe u
 
 theorem route_or_small_components {V : Type u} [Fintype V] {s d links p : Nat}
@@ -886,6 +891,7 @@ section
 namespace Erdos556External.C33OrdinaryAdvance
 open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "c33OrdinaryShort%" : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Even22OrdinaryShort
@@ -937,6 +943,7 @@ section
 namespace Erdos556External.C33OrdinaryShortDetours
 open SimpleGraph Erdos556.OddWindows PathExtension TwoPathExtension
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 private def Budget (s : Nat) : Prop :=
   let d := Odd16Ramp.minimumDegree 16 s

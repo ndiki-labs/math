@@ -79,6 +79,7 @@ private def Valid (D : Plan) : Prop :=
 private instance (D : Plan) : Decidable (Valid D) := by unfold Valid StrictMono; infer_instance
 
 
+set_option maxHeartbeats 0 in
 def leafPlans : List Plan := [
   ⟨{1,2,3,5,7,10}, 0, [1, 2, 3, 4, 6], [2, 3, 4, 1, 0, 6], [((1,6),[some 0,some 6,none,some 1,some 2,some 4,some 5]),((2,6),[some 0,some 6,none,some 2,some 1,some 4,some 5]),((3,6),[some 0,some 6,none,some 3,some 2,some 4,some 5]),((4,6),[some 0,some 6,none,some 4,some 1,some 2,some 5])]⟩,
   ⟨{1,3,7,8,9,10}, 1, [2, 3, 4, 5, 6], [5, 4, 3, 2, 1, 6], [((2,6),[some 0,some 1,some 6,none,some 2,some 3,some 4,some 5]),((3,6),[some 0,some 1,some 6,none,some 3,some 4,some 5]),((4,6),[some 0,some 3,some 1,some 6,none,some 4,some 5]),((5,6),[some 0,some 3,some 2,some 1,some 6,none,some 5])]⟩,
@@ -399,7 +400,7 @@ macro "oldFiveIncidence%" name:ident : term =>
 macro "fanLedger%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.TwoPathExtension name.getId))
 
-set_option maxHeartbeats 2500000 in
+set_option maxHeartbeats 0 in
 theorem recruit {V : Type u} [Fintype V] {p δ surplus : Nat} (G : SimpleGraph V)
     (minimum : ∀ x,δ≤degree G.Adj x) (margin : Fintype.card V+surplus≤4*δ) (six : 6≤surplus) (long : 14≤p) (floor : 27≤δ) (stock : 39≤δ+surplus) (roof : p≤35)
     (P : Path G.Adj (p+1)) (Q : Path G.Adj (5+1)) (apart : ∀ i j,P.vertex i≠Q.vertex j)

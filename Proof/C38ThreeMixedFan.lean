@@ -28,6 +28,7 @@ private theorem plans (mirror joined : Bool) : Result6 (core mirror joined) := b
 macro "c38ThreeMixedFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Odd31ThreeDetour10 name.getId))
 
+set_option maxHeartbeats 0 in
 private theorem actual {V : Type u} (G : SimpleGraph V) {p : Nat}
     (P : Path G.Adj (p+1)) (Q : Path G.Adj 4) (apart : ∀ i j,P.vertex i≠Q.vertex j)
     (b c : Exterior P Q apart) (mirror joined : Bool)

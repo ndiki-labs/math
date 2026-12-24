@@ -1,4 +1,4 @@
-# Three-colour Ramsey bounds for cycles
+# Erdős Problem #556: Three-colour Ramsey bounds for cycles
 
 Christian Hissibini · NDIKI Labs
 

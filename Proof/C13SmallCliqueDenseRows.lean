@@ -18,6 +18,7 @@ open C13PartitionEdgeLedger (directed symmetric)
 open C12ShortCircumference (relation)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 set_option maxRecDepth 16384
 
 def fixed (a : Fin 3) (q : Fin 12) : Nat :=

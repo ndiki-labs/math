@@ -109,7 +109,7 @@ theorem model_of_rows (initial : Array Clause) (steps : Array Step)
           simpa using (List.all_eq_true.mp rowCheck.1 i mem)
         exact prior i (by omega) C present
 
-theorem unsat_of_rows (cnf : Std.Sat.CNF Nat) (steps : Array Step)
+theorem unsat_of_rows (cnf : CycleFormula) (steps : Array Step)
     (allRows : (List.range steps.size).all (checkRow cnf.clauses steps) = true)
     (empty : (table cnf.clauses steps)[cnf.clauses.size + (steps.size-1)]? = some []) :
     cnf.Unsat := by
@@ -124,7 +124,7 @@ theorem unsat_of_rows (cnf : Std.Sat.CNF Nat) (steps : Array Step)
   have impossible := model_of_rows cnf.clauses steps allRows a base _ [] empty
   simp [ClauseModel] at impossible
 
-theorem unsat_of_verified_lookups (cnf : Std.Sat.CNF Nat) (steps : Array Step)
+theorem unsat_of_verified_lookups (cnf : CycleFormula) (steps : Array Step)
     (stepAt : Nat → Option Step) (clauseAt : Nat → Option Clause)
     (stepExact : ∀ (i : Nat), stepAt i = steps[i]?)
     (clauseExact : ∀ (i : Nat), clauseAt i = (table cnf.clauses steps)[i]?)

@@ -30,6 +30,7 @@ instance (blocks : List Block) (paid : Nat) (normal : Fin 43→List (Fin blocks.
   unfold Schedule
   infer_instance
 
+set_option maxHeartbeats 0 in
 theorem pay {E : Edges} {W : Cover 3} (four : W.rows.length=4)
     (S : Roads 6) (rowEq : ∀ i : Fin 4,S.rows i=W.atRow (Fin.cast four.symm i))
     (minimal : ∀ a b,adjacency S.edges a b→link E a b) (bounded : charged E W≤16)

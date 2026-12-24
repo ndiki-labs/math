@@ -154,7 +154,7 @@ theorem build {m : Nat} (lower : 291≤m) (upper : m≤700)
           by_contra ne
           exact absent (fan j ne)
         simpa using same
-      have count:=((List.nodup_finRange (g m p)).filter (fun j=>decide (colour (anchors i) (W j)≠other))).length_le_of_subset subset
+      have count:=(List.Nodup.length_le_of_subset ((List.nodup_finRange (g m p)).filter (fun j=>decide (colour (anchors i) (W j)≠other)))) subset
       simpa only [FanPathReturns.missing,List.length_cons,List.length_nil] using count
   let anchors:=fun side=>Classical.choose (each side)
   have spec:=fun side=>Classical.choose_spec (each side)

@@ -6,6 +6,7 @@ import all RamseyC11.FourClique.Part12
 import all RamseyC11.FourClique.Part05
 import all RamseyC11.FourClique.Part07
 
+import all RamseyC11.FourClique.Part13Segment001
 import all RamseyC11.FourClique.Part13Segment002
 
 

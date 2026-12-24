@@ -1,6 +1,9 @@
 module
 import all RamseyC11.FourClique.Part10
 
+import all RamseyC11.FourClique.Part12Segment001
+import all RamseyC11.FourClique.Part12Segment002
+import all RamseyC11.FourClique.Part12Segment003
 import all RamseyC11.FourClique.Part12Segment004
 
 

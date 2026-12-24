@@ -7,6 +7,7 @@ open PathDoubleSweep (contacts)
 set_option autoImplicit false
 universe u
 
+set_option maxHeartbeats 1200000 in
 theorem two_vertices {V : Type u} {edge : V → V → Prop} {q : Nat}
     (T : Path edge (q+1)) (x y : V) (different : x≠y)
     (freshX : ∀ k,T.vertex k≠x) (freshY : ∀ k,T.vertex k≠y)

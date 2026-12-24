@@ -9,6 +9,7 @@ open Erdos556 RamseyC9 BipartiteLayerTransport ActualBipartiteLayers
 open SaturatedExterior ExteriorPartitionBudget OddFixedActualLayerStop188
 open EdgeDeficitBudget LowDeficitRemainder OddCutBudgetArithmetic188
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "lowerHeadDeficitFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.ShortRemainderFirstColour name.getId))
@@ -147,7 +148,7 @@ theorem near_bound {m : Nat} (large : 72≤m) (upper : m≤111) (colour : Erdos5
       ndW kept (fun _ member=>List.erase_subset (List.mem_filter.mp member).1) loss
     have subset : (A.filter (fun w=>decide (touched w))).length≤
         (W.filter (fun w=>decide (touched w))).length :=
-      (ndA.filter _).length_le_of_subset (fun w member=>
+      (List.Nodup.length_le_of_subset (ndA.filter _)) (fun w member=>
         List.mem_filter.mpr ⟨subA (List.mem_filter.mp member).1,(List.mem_filter.mp member).2⟩)
     change _≤contacted.length+8 at touches
     have countedA := (lowerHeadDeficitFact% Erdos556External.ShortRemainderFirstColour.selected_row_bound)

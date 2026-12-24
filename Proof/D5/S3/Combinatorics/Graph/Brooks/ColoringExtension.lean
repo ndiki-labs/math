@@ -128,7 +128,8 @@ private theorem hasOddCycle_of_odd_length {u : V} (w : G.Walk u u) (hodd : Odd w
 
 /-- **A graph is `2`-colorable iff it contains no odd cycle.** -/
 private theorem colorable_two_iff_not_hasOddCycle : G.Colorable 2 ↔ ¬G.HasOddCycle := by
-  rw [two_colorable_iff_forall_loop_even]
+  change G.IsBipartite ↔ ¬G.HasOddCycle
+  rw [isBipartite_iff_forall_walk_even_length]
   constructor
   · rintro h ⟨v, c, _, hodd⟩
     exact (Nat.not_odd_iff_even.2 (h v c)) hodd

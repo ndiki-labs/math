@@ -81,7 +81,7 @@ theorem cap {n m limit : Nat} (G : Graph n) (f : Fin m → Fin n)
   have caps := sum cell.plan.rows (List.Subset.refl _)
   have distinct : (C8RimCover.chords m).Nodup :=
     ((adaptBlock% RamseyC9.edgePairs_nodup) m).filter _
-  have transfer := (distinct.filter paid).length_le_of_subset
+  have transfer := (List.Nodup.length_le_of_subset (distinct.filter paid))
     (show (C8RimCover.chords m).filter paid⊆(written cell.plan).filter paid from fun _ mem=>
       List.mem_filter.mpr ⟨covered (List.mem_filter.mp mem).1,(List.mem_filter.mp mem).2⟩)
   rw [←List.countP_eq_length_filter,←List.countP_eq_length_filter] at transfer

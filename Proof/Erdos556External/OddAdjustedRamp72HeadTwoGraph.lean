@@ -18,6 +18,7 @@ open OddAdaptiveSeparator OddAdaptiveTwoCutFrontier ActualOddBase
 open OddAdjustedRamp72HeadTwoNumbers AdaptiveCutCaps
 open OddAdjustedRamp72Cuts (headSurplus headSurplus_bounds)
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 private noncomputable abbrev d {m : Nat} {colour : Erdos556.EdgeColouring (8*m+1)}
     {sym : ∀ x y,colour x y=colour y x} {c : Fin 3}

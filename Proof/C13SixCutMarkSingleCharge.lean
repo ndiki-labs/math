@@ -13,6 +13,7 @@ open C13PartitionEdgeLedger (symmetric)
 open C12ShortCircumference (relation)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 set_option maxRecDepth 16384
 
 macro "oldMarkNeighbours%" : term =>

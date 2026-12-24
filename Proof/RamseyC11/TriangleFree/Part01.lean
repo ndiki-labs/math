@@ -2298,7 +2298,7 @@ private theorem checked_bridge {s : Profile} (ok : check s=true) (b : crossEdges
       blocked s.code p q 1=true ∧ blocked s.code p q 4=true) ∧
     (∀ p∈highMarks s.code, ∀ q∈highMarks s.code, ∀ r∈highMarks s.code,
       orientation p=orientation q → orientation p≠orientation r →
-      tableHasCycle (mixingEdge s.code p q r) 11=true) := by
+      PentagonPairProfiles.tableHasCycle (mixingEdge s.code p q r) 11=true) := by
   have good := (Bool.and_eq_true_iff.mp ok).2
   simp only [b, bne_self_eq_false,Bool.false_or] at good
   obtain ⟨paths,cycles⟩ := Bool.and_eq_true_iff.mp good
@@ -2346,7 +2346,7 @@ private theorem no_exterior_triple_of_mixed {G : Graph n} {C D : G.ShortestOddCy
     (freshX : ∀ i, x≠pairLabels C.cycle D.cycle i)
     (freshY : ∀ i, y≠pairLabels C.cycle D.cycle i)
     (freshZ : ∀ i, z≠pairLabels C.cycle D.cycle i)
-    (test : tableHasCycle (mixingEdge q px.mark py.mark pz.mark) 11=true) : False := by
+    (test : PentagonPairProfiles.tableHasCycle (mixingEdge q px.mark py.mark pz.mark) 11=true) : False := by
   classical
   let f := pairLabels C.cycle D.cycle
   let t (i : Fin 3) := if i=0 then x else if i=1 then y else z
@@ -2385,7 +2385,7 @@ private theorem no_exterior_triple_of_mixed {G : Graph n} {C D : G.ShortestOddCy
     · exact G.symmetric (matchEdge _ _ e)
     · exact matchEdge _ _ e
     · contradiction
-  exact avoid (tableHasCycle_sound v vi keeps (by decide) test)
+  exact avoid (PentagonPairProfiles.tableHasCycle_sound v vi keeps (by decide) test)
 
 
 private def NoExteriorPath {G : Graph n} (D R : List (Fin n)) (d : Nat) : Prop :=

@@ -142,7 +142,7 @@ private def Good (k : Nat) (d : Fin 10) (L : Word 10) : Prop :=
     ∀ e∈extra k L,e∈edgePairs 10 ∧ OppositeShore e
 
 private instance (k : Nat) (d : Fin 10) (L : Word 10) : Decidable (Good k d L) := by
-  unfold Good Function.Injective
+  unfold Good
   infer_instance
 
 private def apart (k : Nat) (X Y : Word 10) : Prop :=

@@ -44,7 +44,7 @@ theorem count {N : Nat} (colour : EdgeColouring N) (symm : ∀ x y,colour x y=co
     have redZero := CliqueForestRedPools.no_green_count colour red T h none
     have cap (c : Fin 3) :
         (neighbours T colour c h).length≤(neighbours A colour c h).length := by
-      apply (tND.filter _).length_le_of_subset
+      apply (List.Nodup.length_le_of_subset (tND.filter _))
       intro z hz
       have info : z∈T ∧ colour h z=c := by simpa [neighbours] using hz
       simpa [neighbours] using And.intro (tData z info.1).1 info.2

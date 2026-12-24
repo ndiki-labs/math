@@ -14,6 +14,7 @@ namespace Erdos556External.Odd61DominantCeiling
 
 open RamseyC9 SimpleGraph EdgeDeficitBudget ShortRemainderDense LowDeficitRemainder
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 open Erdos556 RamseyC9 BipartiteLayerTransport ActualBipartiteLayers
 open SaturatedExterior ExteriorPartitionBudget OddFixedActualLayerStop188

@@ -2,6 +2,20 @@ module
 import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.CliqueEarChecking
 
+import all RamseyC11.EightEdgeEars.Part03Segment001
+import all RamseyC11.EightEdgeEars.Part03Segment002
+import all RamseyC11.EightEdgeEars.Part03Segment003
+import all RamseyC11.EightEdgeEars.Part03Segment004
+import all RamseyC11.EightEdgeEars.Part03Segment005
+import all RamseyC11.EightEdgeEars.Part03Segment006
+import all RamseyC11.EightEdgeEars.Part03Segment007
+import all RamseyC11.EightEdgeEars.Part03Segment008
+import all RamseyC11.EightEdgeEars.Part03Segment009
+import all RamseyC11.EightEdgeEars.Part03Segment010
+import all RamseyC11.EightEdgeEars.Part03Segment011
+import all RamseyC11.EightEdgeEars.Part03Segment012
+import all RamseyC11.EightEdgeEars.Part03Segment013
+import all RamseyC11.EightEdgeEars.Part03Segment014
 import all RamseyC11.EightEdgeEars.Part03Segment015
 
 

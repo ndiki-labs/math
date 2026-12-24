@@ -41,7 +41,7 @@ theorem excludes (M : Shortest G f 6) (long : 11≤M.length) (brief : M.length�
   classical
   let H := marked G f W
   let L := W\H
-  let U := live G (f:=f) W
+  let U := C13SixActiveChain.live G (f:=f) W
   let slotsUsed := ∑ x∈W,(slots M x).card
   let fee := ∑ x∈W,((slots M x).card+(if 0<(attachments G f x).card then 1 else 0))
   let e := G.edgeCountIn W.toList
@@ -52,7 +52,7 @@ theorem excludes (M : Shortest G f 6) (long : 11≤M.length) (brief : M.length�
   change 392≤fixed 11 H.card j t+fee+e at dense
   change H.card=3 at count
   have feeExact : fee=slotsUsed+U.card := by
-    unfold fee slotsUsed U live
+    unfold fee slotsUsed U C13SixActiveChain.live
     simp only [Finset.sum_add_distrib,←Finset.sum_filter,Finset.sum_const,Nat.nsmul_eq_mul,Nat.mul_one]
   have rows := C13SixFourExcess.paid M long W out off
   change slotsUsed≤3*W.card+4 at rows

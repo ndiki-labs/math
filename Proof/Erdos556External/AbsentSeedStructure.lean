@@ -118,7 +118,7 @@ theorem from_absent_seed {N : Nat} (colour : EdgeColouring N)
         · exact good
         · exact False.elim ((of_decide_eq_true notOther) bad)
       exact List.mem_filter.mpr ⟨aIn,by simpa using good⟩
-    have count := (aDistinct.filter (fun a => decide (colour x a≠other))).length_le_of_subset subset
+    have count := (List.Nodup.length_le_of_subset (aDistinct.filter (fun a => decide (colour x a≠other)))) subset
     omega
   have covered : host⊆A++P colour c A host++Q colour c A host := by
     intro x hx

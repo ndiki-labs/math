@@ -35,7 +35,7 @@ theorem contradiction (colour : EdgeColouring 49) (symm : ∀ x y,colour x y=col
       P.noGreenAT t (List.mem_append_right _ (tIn ht)) a (List.mem_append_left _ (aIn ha)) (tNeA t ht a ha)
     have zero := CliqueForestRedPools.no_green_count colour green M t greenNone
     have bCap : (neighbours M colour blue t).length≤(neighbours A0 colour blue t).length := by
-      apply (mND.filter _).length_le_of_subset
+      apply (List.Nodup.length_le_of_subset (mND.filter _))
       intro x hx
       have data : x∈M ∧ colour t x=blue := by simpa [neighbours] using hx
       simpa [neighbours] using And.intro (mIn data.1) data.2

@@ -63,7 +63,7 @@ private noncomputable def toGraph {V : Type*} {G : SimpleGraph V} (K : Kernel G)
     intro u v edge
     rcases edge with ⟨⟨low,high⟩|⟨low,high⟩,known⟩
     · exact direction K low high known
-    exact (direction K low high (by simpa [code,min_comm,max_comm] using known)).symm
+    exact (direction K low high (by simpa [C13F0Paths.code,min_comm,max_comm] using known)).symm
 
 private theorem labels_injective {V : Type*} {G : SimpleGraph V} (K : Kernel G) :
     Function.Injective (toGraph K) := by

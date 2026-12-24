@@ -1,6 +1,8 @@
 module
 import all RamseyC11.K5EarCertificate
 
+import all RamseyC11.FiveClique.Part02Segment001
+import all RamseyC11.FiveClique.Part02Segment002
 import all RamseyC11.FiveClique.Part02Segment003
 
 

@@ -289,6 +289,7 @@ open Erdos556External.PathExtension
 open Erdos556External.PathRouting
 universe u
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 theorem between {V:Type u} {edge:V → V → Prop} {q:Nat}
     (symm:∀x y,edge x y → edge y x) (Q:Path edge (q+1))

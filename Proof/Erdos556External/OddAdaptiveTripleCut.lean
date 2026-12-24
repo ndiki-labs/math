@@ -14,6 +14,7 @@ open SimpleGraph Erdos556 RamseyC9 VariableHereditaryCore VariableInitialPaths
 open EvenThreeGroups
 set_option autoImplicit false
 
+set_option maxHeartbeats 0 in
 private theorem ordered_groups_impossible {m C : Nat} (large : 128≤m) (offset : 15≤C) (room : 2*C+1≤m)
     {colour : Erdos556.EdgeColouring (8*m+1)} {sym : ∀ x y,colour x y=colour y x} {c : Fin 3}
     (absent : ¬MonochromaticCycle (2*m+1) colour) (H : Core m C colour sym c)

@@ -6,6 +6,7 @@ open RamseyC9 SimpleGraph
 open ActualCoreComponents ShortRemainderDense EdgeDeficitBudget
 set_option autoImplicit false
 
+set_option maxHeartbeats 0 in
 theorem exact_cycle {N : Nat} (G : Graph N) (U : List (Fin N)) (once : U.Nodup)
     (size : U.length=61) (perfect : (missing G).edgeCountIn U=0)
     (x z : Fin N) (apart : x≠z) (xo : x∉U) (zo : z∉U) (xz : G.Adj x z)

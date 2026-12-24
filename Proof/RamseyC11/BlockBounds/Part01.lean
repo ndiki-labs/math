@@ -1,4 +1,5 @@
 module
+import all Init.Data.List.SplitOn.Basic
 import all RamseyC11.ColourStability.Part01
 import all RamseyC9.BrandtNine
 import all RamseyC9.DenseBlock
@@ -898,6 +899,7 @@ theorem edgePairs_nodup (n : Nat) : (edgePairs n).Nodup := by
     obtain ⟨b, _, rfl⟩ := List.mem_map.mp hy
     exact hne (congrArg Prod.fst he)
 
+set_option maxHeartbeats 2400000 in
 private def chordPackingData : Nat → Nat → List Nat
   | 26, 2 => [
       624, 415, 0, 598, 414, 0, 597, 390, 0, 572, 413, 0, 571, 387, 0, 570, 363, 0, 546, 412, 0, 545, 386, 0, 544, 364, 0, 543, 336, 0, 520, 411,

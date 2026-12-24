@@ -17,6 +17,7 @@ set_option autoImplicit false
 macro "threeGroupFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.EvenThreeGroups name.getId))
 
+set_option maxHeartbeats 0 in
 theorem cycle {m surplus : Nat} (large : 87≤m) (offset : 10≤surplus) (room : 2*surplus+1≤m)
     {colour : Erdos556.EdgeColouring (8*m+1)} {sym : ∀ x y,colour x y=colour y x} {c : Fin 3}
     (absence : ¬MonochromaticCycle (2*m+1) colour) (K : Core m surplus colour sym c)

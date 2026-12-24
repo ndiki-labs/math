@@ -33,7 +33,7 @@ private theorem pick {n : Nat} (G : Graph n) (xs banned : List (Fin n)) (nd : xs
     obtain ⟨mem,edge⟩ := neighbour_mem.mp known
     by_contra excluded
     exact no ⟨w,mem,edge,excluded⟩
-  have cap := (nd.filter (fun w=>decide (G.Adj v w))).length_le_of_subset sub
+  have cap := (List.Nodup.length_le_of_subset (nd.filter (fun w=>decide (G.Adj v w)))) sub
   change (neighbours G xs v).length ≤ banned.length at cap
   rw [neighbour_len] at cap
   omega

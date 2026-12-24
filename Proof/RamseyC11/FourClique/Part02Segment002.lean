@@ -2,7 +2,6 @@ module
 import all RamseyC11.CliqueEarChecking
 import all RamseyC11.FourClique.Part01
 
-import all RamseyC11.FourClique.Part02Segment001
 
 
 section

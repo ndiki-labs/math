@@ -210,7 +210,7 @@ theorem from_unique_blue_and_green {N : Nat} (colour : Erdos556.EdgeColouring N)
       · exact List.mem_append_left _ (List.mem_filter.mpr ⟨member,decide_eq_true blueEdge⟩)
       · have greenEdge := (CleanedBluePalette.remaining_two_colours c d blue _ cd cb db blueEdge).resolve_left notRed
         exact List.mem_append_right _ (List.mem_filter.mpr ⟨member,decide_eq_true greenEdge⟩)
-    have count := (ad.filter _).length_le_of_subset subset
+    have count := (List.Nodup.length_le_of_subset (ad.filter _)) subset
     rw [List.length_append] at count
     simpa only [defects,List.countP_eq_length_filter] using count
   have rowBound (w) (hw : w∈W) : defects colour c A w≤2 := by

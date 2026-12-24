@@ -30,6 +30,7 @@ open ThreeSegmentFan (Exterior)
 open scoped Classical
 universe u
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 macro "c35OrdinaryEightFact%" name:ident : term =>
   pure (Lean.mkIdent (Lean.mkPrivateNameCore `Erdos556External.ShortOutsideEight name.getId))

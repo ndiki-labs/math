@@ -51,6 +51,7 @@ instance (E : Edges) (S : Roads 6) (left base : Nat) (m : Mark) :
   unfold markChecked
   infer_instance
 
+set_option maxHeartbeats 0 in
 def tilesChecked (E : Edges) (S : Roads 6) (columns left cap : Nat) (ordinary : Bool)
     (cells : List Cell) : Prop :=
   let tiles := cells.map Cell.tile
@@ -82,6 +83,7 @@ private theorem blocked_by {V : Type u} {p : Nat} (G : SimpleGraph V)
   exact absent (bridge_detour P T apart i j (by omega) (by dsimp [n];omega) (by dsimp [n];omega)
     (fromT.symm ▸ first.symm) (toT.symm ▸ last))
 
+set_option maxHeartbeats 0 in
 theorem use_table {V : Type u} {p left cap : Nat} (G : SimpleGraph V)
     (P : Path G.Adj (p+1)) (label : Fin 6→V) (once : Function.Injective label)
     (away : ∀ i a,P.vertex i≠label a) (absent : ¬Extends P) (E : Edges)

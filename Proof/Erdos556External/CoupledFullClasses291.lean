@@ -22,7 +22,7 @@ theorem contacts_le_missing {N k : Nat} (colour : EdgeColouring N) (c other : Fi
     apply (mem_missing colour c W x j).mpr
     intro equal
     exact different (equal.symm.trans ((mem_contacts colour other W x j).mp hj))
-  exact ((List.nodup_finRange k).filter _).length_le_of_subset subset
+  exact (List.Nodup.length_le_of_subset ((List.nodup_finRange k).filter _)) subset
 
 theorem from_rounds {N m p : Nat} {colour : EdgeColouring N} {wanted other : Fin 3}
     {W : Fin (g m p) → Fin N} {supports : Bool → List (Fin N)}

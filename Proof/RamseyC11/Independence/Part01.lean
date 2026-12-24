@@ -4,6 +4,11 @@ import all RamseyC11.ColourStability.Part01
 import all RamseyC11.Independence.Part01Segment001
 
 
+section
+namespace RamseyC11
+
+open RamseyC9
+
 private def firstGroup (mode : Fin 12) : Nat :=
   if mode.val < 6 then mode.val else
     ([2,2,2,3,3,4] : List Nat)[mode.val-6]?.getD 0

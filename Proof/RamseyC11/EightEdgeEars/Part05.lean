@@ -2,6 +2,22 @@ module
 import all RamseyC11.EightEdgeEars.Part01
 import all RamseyC11.EightEdgeEars.Part04
 
+import all RamseyC11.EightEdgeEars.Part05Segment001
+import all RamseyC11.EightEdgeEars.Part05Segment002
+import all RamseyC11.EightEdgeEars.Part05Segment003
+import all RamseyC11.EightEdgeEars.Part05Segment004
+import all RamseyC11.EightEdgeEars.Part05Segment005
+import all RamseyC11.EightEdgeEars.Part05Segment006
+import all RamseyC11.EightEdgeEars.Part05Segment007
+import all RamseyC11.EightEdgeEars.Part05Segment008
+import all RamseyC11.EightEdgeEars.Part05Segment009
+import all RamseyC11.EightEdgeEars.Part05Segment010
+import all RamseyC11.EightEdgeEars.Part05Segment011
+import all RamseyC11.EightEdgeEars.Part05Segment012
+import all RamseyC11.EightEdgeEars.Part05Segment013
+import all RamseyC11.EightEdgeEars.Part05Segment014
+import all RamseyC11.EightEdgeEars.Part05Segment015
+import all RamseyC11.EightEdgeEars.Part05Segment016
 import all RamseyC11.EightEdgeEars.Part05Segment017
 
 

@@ -13,6 +13,7 @@ open SimpleGraph Erdos556 VariableHereditaryCore VariableInitialPaths
 open OddAdaptiveSeparator OddAdaptiveTwoCutFrontier Odd095TwoCutCertificate
 open SeparatorGeometry (ComponentPath)
 set_option autoImplicit false
+set_option maxHeartbeats 0
 
 private theorem path_of_deficit {V : Type} [Fintype V] (G : SimpleGraph V)
     (small : Gᶜ.edgeSet.ncard+4≤Fintype.card V) {x y : V} {q : Nat}

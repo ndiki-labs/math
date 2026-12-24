@@ -6,7 +6,7 @@ namespace Erdos556External.Odd33TriangleDoubleTable9
 open Odd34TriangleCertificates10 FiniteBooleanRows
 set_option autoImplicit false
 set_option maxRecDepth 8192
-set_option maxHeartbeats 4000000
+set_option maxHeartbeats 0
 
 def path (q i j : Nat) : Bool := decide (i<q+1 ∧ j<q+1 ∧ (i+1=j ∨ j+1=i))
 

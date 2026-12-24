@@ -16,6 +16,7 @@ open C12ShortCircumference (relation edge_count)
 open C13SixNearCutBudget (inducedExterior exteriorEmbedding)
 open scoped Classical BigOperators
 set_option autoImplicit false
+set_option maxHeartbeats 0
 set_option maxRecDepth 16384
 
 private theorem localBound {n : Nat} (G : RamseyC9.Graph n) (room : n≤29)

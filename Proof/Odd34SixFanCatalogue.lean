@@ -5,6 +5,7 @@ namespace Erdos556External.Odd34SixFanCertificate
 open Odd35LowPattern Odd34FanData Odd34FanRule
 set_option autoImplicit false
 
+set_option maxHeartbeats 0 in
 def directs : List (DirectRule 6) := [
   ⟨[(0,1),(1,7),(2,3),(2,4),(3,7),(4,5),(5,6),(1,0),(7,1),(3,2),(4,2),(7,3),(5,4),(6,5)], [0, 1, 7, 3, 2, 4, 5, 6]⟩,
   ⟨[(0,1),(1,2),(2,3),(3,5),(4,5),(4,7),(6,7),(1,0),(2,1),(3,2),(5,3),(5,4),(7,4),(7,6)], [0, 1, 2, 3, 5, 4, 7, 6]⟩,
@@ -71,6 +72,7 @@ def directs : List (DirectRule 6) := [
   ⟨[(0,1),(1,7),(2,3),(2,8),(3,4),(4,7),(6,8),(1,0),(7,1),(3,2),(8,2),(4,3),(7,4),(8,6)], [0, 1, 7, 4, 3, 2, 8, 6]⟩
 ]
 
+set_option maxHeartbeats 0 in
 def payments : List (PayRule 6) := [
   ⟨[(0,1),(1,2),(2,3),(2,7),(3,4),(4,5),(4,7),(5,6),(6,7),(1,0),(2,1),(3,2),(7,2),(4,3),(5,4),(7,4),(6,5),(7,6)], ⟨[0, 1, 3, 5, 7], [0, 1, 2, 3, 4, 5, 6, 7], [((0,1),[some 0,none,some 1,some 2,some 3,some 4,some 5,some 6]),((0,3),[some 0,none,some 3,some 2,some 7,some 4,some 5,some 6]),((0,5),[some 0,none,some 5,some 4,some 3,some 2,some 7,some 6]),((0,7),[some 0,none,some 7,some 2,some 3,some 4,some 5,some 6]),((1,3),[some 0,some 1,none,some 3,some 2,some 7,some 4,some 5,some 6]),((1,5),[some 0,some 1,none,some 5,some 4,some 3,some 2,some 7,some 6]),((1,7),[some 0,some 1,none,some 7,some 2,some 3,some 4,some 5,some 6]),((3,5),[some 0,some 1,some 2,some 3,none,some 5,some 4,some 7,some 6]),((3,7),[some 0,some 1,some 2,some 3,none,some 7,some 4,some 5,some 6]),((5,7),[some 0,some 1,some 2,some 3,some 4,some 5,none,some 7,some 6])], []⟩⟩,
   ⟨[(0,1),(0,7),(1,2),(2,3),(2,7),(2,8),(3,4),(4,5),(5,6),(6,8),(1,0),(7,0),(2,1),(3,2),(7,2),(8,2),(4,3),(5,4),(6,5),(8,6)], ⟨[0, 1, 5, 7, 8], [1, 0, 7, 2, 8, 6, 5], [((0,1),[some 0,none,some 1,some 2,some 3,some 4,some 5,some 6]),((0,5),[some 0,none,some 5,some 4,some 3,some 2,some 8,some 6]),((0,7),[some 0,none,some 7,some 2,some 3,some 4,some 5,some 6]),((0,8),[some 0,none,some 8,some 2,some 3,some 4,some 5,some 6]),((1,5),[some 0,some 1,none,some 5,some 4,some 3,some 2,some 8,some 6]),((1,7),[some 0,some 1,none,some 7,some 2,some 3,some 4,some 5,some 6]),((1,8),[some 0,some 1,none,some 8,some 2,some 3,some 4,some 5,some 6]),((5,7),[some 0,some 7,none,some 5,some 4,some 3,some 2,some 8,some 6]),((5,8),[some 0,some 1,some 2,some 3,some 4,some 5,none,some 8,some 6]),((7,8),[some 0,some 7,none,some 8,some 2,some 3,some 4,some 5,some 6])], []⟩⟩,

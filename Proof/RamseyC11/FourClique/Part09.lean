@@ -2,6 +2,7 @@ module
 import all RamseyC11.FourClique.Part07
 import all RamseyC11.TriangleFree.Part01
 
+import all RamseyC11.FourClique.Part09Segment001
 import all RamseyC11.FourClique.Part09Segment002
 
 

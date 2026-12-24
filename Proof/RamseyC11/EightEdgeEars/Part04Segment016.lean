@@ -4,7 +4,7 @@ import all RamseyC11.CliqueEarChecking
 import all RamseyC11.FiveClique.Part02
 import all RamseyC11.TriangleFree.Part01
 
-import all RamseyC11.EightEdgeEars.Part04Segment015
+import all RamseyC11.EightEdgeEars.Part04Segment010
 
 
 section

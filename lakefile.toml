@@ -16,6 +16,7 @@ name = "Solution"
 [[lean_lib]]
 name = "Proof"
 srcDir = "Proof"
+moreLeanArgs = ["-j1", "-DElab.async=false"]
 globs = [
   "ActualMantelCore",
   "AuditC49Triangle",

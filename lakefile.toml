@@ -7294,5 +7294,15 @@ globs = [
   "TrustAudit",
   "WeightedMissingData",
   "WeightedMissingGeometry",
-  "WeightedWindowSplice"
+  "WeightedWindowSplice",
+  "EpistemePortable.Branch01",
+  "EpistemePortable.Branch02",
+  "EpistemePortable.Branch03",
+  "EpistemePortable.Branch04",
+  "EpistemePortable.Branch05",
+  "EpistemePortable.Branch06",
+  "EpistemePortable.Branch07",
+  "EpistemePortable.Branch08",
+  "EpistemePortable.BranchKnown",
+  "EpistemePortable.Statement"
 ]
